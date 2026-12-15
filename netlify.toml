@@ -1,0 +1,5 @@
+# Pubblica solo i file del sito: sorgenti/, README e file di lavoro restano fuori.
+# Se aggiungi una nuova cartella o un nuovo tipo di file pubblico, inseriscilo nel comando.
+[build]
+  command = "rm -rf dist && mkdir dist && cp -R *.html assets blog servizi robots.txt sitemap.xml llms.txt dist/"
+  publish = "dist"

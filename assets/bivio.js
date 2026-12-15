@@ -134,12 +134,12 @@
   function dl(ev, p){ var o = {event: ev}; for(var k in (p||{})) o[k] = p[k]; window.dataLayer.push(o); }
   function where(el){ var s = el.closest('section,header,footer,.mbar,.mnav,.toc,.art-cta'); return s ? (s.id || String(s.className).split(' ')[0]) : 'pagina'; }
   var PAGE_TYPE = (function(p){ return /\/servizi\/index\.html$|\/servizi\/$/.test(p) ? 'servizi' : /\/servizi\//.test(p) ? 'servizio' : /\/blog\/index\.html$|\/blog\/$/.test(p) ? 'blog' : /\/blog\//.test(p) ? 'articolo' : 'home'; })(location.pathname);
-  var SERVICE = PAGE_TYPE === 'servizio' ? (location.pathname.match(/\/servizi\/([a-z0-9-]+)\.html$/) || [])[1] || '' : '';
+  var SERVICE = PAGE_TYPE === 'servizio' ? (location.pathname.match(/\/servizi\/([a-z0-9-]+?)(?:\.html)?\/?$/) || [])[1] || '' : '';
   document.addEventListener('click', function(e){
     var a = e.target.closest && e.target.closest('a'); if(!a) return;
     var h = a.getAttribute('href') || '', txt = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 80);
     if(/#consulenza$/.test(h)) dl('cta_click', {cta_text: txt, cta_location: where(a), cta_destination: 'consulenza', page_type: PAGE_TYPE});
-    else if(/all-upside-challenge\.html/.test(h)) dl('cta_click', {cta_text: txt, cta_location: where(a), cta_destination: 'all-upside-challenge', page_type: PAGE_TYPE});
+    else if(/all-upside-challenge(?:\.html)?(?:[?#]|$)/.test(h)) dl('cta_click', {cta_text: txt, cta_location: where(a), cta_destination: 'all-upside-challenge', page_type: PAGE_TYPE});
     else if(/^tel:/.test(h)) dl('contact_click', {contact_method: 'telefono'});
     else if(/wa\.me|api\.whatsapp/.test(h)) dl('contact_click', {contact_method: 'whatsapp'});
     else if(/^mailto:/.test(h)) dl('contact_click', {contact_method: 'email'});
@@ -295,9 +295,11 @@
       .then(function(r){ if(!r.ok) throw new Error('http'); done(true); })
       .catch(function(err){
         if(err && err.message==='http'){ fail(); return; }
-        // Se si è offline l'invio è fallito. Altrimenti il servizio ha ricevuto la richiesta
-        // ma non ha permesso di leggere la risposta (CORS): la consideriamo inviata, senza duplicarla.
-        if(navigator.onLine === false){ fail(); return; }
+        // Con Netlify Forms (stesso dominio) un errore di rete significa che l'invio non è confermato:
+        // si chiede di riprovare, senza registrare il lead.
+        // Solo con un servizio esterno l'errore può dipendere dalla risposta non leggibile (CORS).
+        var external = /^https?:\/\//.test(ENDPOINT) && ENDPOINT.indexOf(location.origin + '/') !== 0;
+        if(!external || navigator.onLine === false){ fail(); return; }
         done(true);
       });
   }
