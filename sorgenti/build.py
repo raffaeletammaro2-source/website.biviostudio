@@ -8,6 +8,9 @@ from articles2 import ARTICLES_2
 B = os.path.dirname(os.path.abspath(__file__))
 OUT = os.environ.get("BIVIO_OUT", os.path.dirname(B))
 BASE = "https://biviostudio.it/"
+# All Upside Challenge: True = candidature aperte, False = posti esauriti (avviso di blocco e modulo per la lista d'attesa).
+# Prima di riaprirla aggiorna posti e scadenza in sorgenti/all-upside-challenge.html e in questo file.
+CHALLENGE_OPEN = False
 SRC = open(os.path.join(B, "source_home.html"), encoding="utf-8").read()
 ARTICLES = sorted(ARTICLES_1 + ARTICLES_2, key=lambda a: a["date"], reverse=True)
 ART_BY_SLUG = {a["slug"]: a for a in ARTICLES}
@@ -540,6 +543,66 @@ for a in ARTICLES:
     write(path, page(head(a["seo"], a["desc"], path, R, ld, "article"), body))
 
 # ======================================================= ALL UPSIDE CHALLENGE
+WAIT_CSS = """
+/* Posti esauriti: barra fissa, riquadro di blocco e lista d'attesa */
+.wbar{display:flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:8px 16px;margin-bottom:14px;background:var(--ambra);color:var(--grafite);font-size:15px;font-weight:700;line-height:1.3;text-decoration:none;text-align:center}
+.wbar b{font-weight:800}
+.wbar u{text-underline-offset:3px}
+.wbar svg{flex-shrink:0}
+.hdr,.hdr.on{padding-top:0}
+.hero{padding-top:140px;padding-bottom:70px}
+@media (min-width:981px){.hero h1{font-size:clamp(40px,4.4vw,60px);margin:18px 0 18px}.lock{margin-top:24px}.hero-cta{margin-top:24px}.visual{max-width:400px}.cue{display:none}}
+.lock{margin-top:30px;max-width:560px;border:2px solid var(--ambra);border-radius:18px;padding:22px 24px;background:rgba(255,197,61,.07)}
+.lock-t{display:flex;align-items:center;gap:12px;font-family:var(--sora);font-weight:800;font-size:clamp(21px,2.2vw,27px);line-height:1.2;color:var(--ambra)}
+.lock-t svg{flex-shrink:0}
+.lock p{margin-top:10px;color:var(--chiaro);font-size:16px}
+.lock p strong{color:var(--carta)}
+.taken{display:flex;gap:10px;margin:16px 0 0;padding:0;list-style:none}
+.taken li{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;min-height:42px;border-radius:10px;background:rgba(245,241,234,.08);color:var(--chiaro);font-size:13px;font-weight:700}
+.taken i{display:block;width:14px;height:14px;flex-shrink:0}
+.seats-big i{opacity:.28;animation:none!important}
+@media (max-width:980px){.hero{padding-top:140px}.visual{max-width:190px;margin-top:0}}
+@media (max-width:640px){.wbar{font-size:14px}.visual{max-width:130px}.lock{padding:18px 16px;margin-top:24px}.hero-cta{margin-top:22px}.taken{gap:6px}.taken li{gap:6px;font-size:12px}}
+</style>"""
+LOCK = '<svg width="{0}" height="{0}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>'
+
+def waitlist_texts(rp):
+    """Landing con i posti esauriti: avviso di blocco in evidenza e modulo per la lista d'attesa."""
+    arr = ' <span class="arr" aria-hidden="true">→</span></a>'
+    wait = 'href="#candidatura">Entra in lista d\'attesa'
+    rp('</style>\n</head>', WAIT_CSS + '\n</head>')
+    rp('Fattura di più, senza rincorrere clienti. Costruiamo il sistema che porta potenziali clienti alla tua attività: ci paghi solo se sei soddisfatto e vuoi continuare. Solo 3 posti fino a fine 2026.',
+       'All Upside Challenge: 3 posti su 3 assegnati, candidature bloccate. Entra in lista d\'attesa: se si libera un posto, ti scriviamo.')
+    rp('È gratis: ci paghi solo se sei soddisfatto e vuoi continuare. Solo 3 posti fino a fine 2026.',
+       '3 posti su 3 assegnati. Per ora si entra solo dalla lista d\'attesa.')
+    rp('Vai al form di candidatura', 'Vai alla lista d\'attesa')
+    rp('<header class="hdr" id="hdr">\n', '<header class="hdr" id="hdr">\n  <a class="wbar" href="#candidatura">' + LOCK.format(18) + '<span><b>Candidature bloccate: 3 posti su 3 assegnati.</b> <u>Lista d\'attesa</u></span></a>\n')
+    rp('</span>Solo 3 posti</div>', '</span>0 posti liberi</div>')
+    rp('href="#candidatura">Candidati</a>', 'href="#candidatura">Lista d\'attesa</a>')
+    rp('<div class="hero-cta in d4">', '<div class="lock in d4"><div class="lock-t">' + LOCK.format(28) + 'Candidature bloccate</div><p><strong>I posti erano 3. Sono tutti assegnati.</strong> Per ora l\'unico modo per entrare è la lista d\'attesa.</p><ul class="taken"><li><i class="s-c"></i>Assegnato</li><li><i class="s-q"></i>Assegnato</li><li><i class="s-s"></i>Assegnato</li></ul></div>\n      <div class="hero-cta in d4">')
+    rp('href="#candidatura">Candidati alla challenge' + arr, wait + arr, 2)
+    rp('</svg>Ci paghi solo se sei soddisfatto</p>', '</svg>Se si libera un posto, avvisiamo chi è in lista</p>')
+    rp('      <div class="badge in d5"><span class="seats" aria-hidden="true"><i class="s-c"></i><i class="s-q"></i><i class="s-s"></i></span>SOLO 3 POSTI FINO A FINE 2026</div>\n', '')
+    rp('SOLO 3 POSTI FINO A FINE 2026', '3 POSTI SU 3 ASSEGNATI')
+    rp('<h3>Solo 3 posti fino a fine 2026.</h3>', '<h3>3 posti. Tutti assegnati.</h3>')
+    rp('Per farlo bene seguiamo poche aziende alla volta.</p>', 'Per farlo bene nella challenge entrano solo 3 aziende, non una di più. Finché non si libera un posto, non entra nessuno.</p>')
+    rp('aria-label="3 posti disponibili"', 'aria-label="3 posti su 3 assegnati"')
+    rp('Candidati.<br><span class="or">Il resto lo costruiamo noi.</span>', 'I posti sono finiti.<br><span class="or">La lista d\'attesa è aperta.</span>')
+    rp('Lasciaci i tuoi dati: ti scriviamo su WhatsApp per fissare la call di selezione.', 'Lasciaci i tuoi dati. Se si libera un posto, ti scriviamo su WhatsApp per fissare la call di selezione.')
+    rp('</svg>Candidarti non costa nulla</li>', '</svg>Entrare in lista non costa nulla</li>')
+    rp('</svg>Nessun impegno: la call serve a conoscerci</li>', '</svg>Nessun impegno: se ti chiamiamo, decidi tu</li>')
+    rp('</svg>Ci paghi solo se sei soddisfatto e vuoi continuare</li>', '</svg>La lista non garantisce il posto: passa sempre dalla selezione</li>')
+    rp('<h3>La tua candidatura</h3>', '<h3>Entra in lista d\'attesa</h3>')
+    rp('id="send">Invia la candidatura ', 'id="send">Entra in lista d\'attesa ')
+    rp("nodeValue='Invia la candidatura '", "nodeValue='Entra in lista d\\'attesa '")
+    rp('<h3>Candidatura ricevuta!</h3>', '<h3>Sei in lista d\'attesa.</h3>')
+    rp('<p>Grazie. Ti scriviamo su WhatsApp per fissare la call di selezione.</p>', '<p>Se si libera un posto, ti scriviamo su WhatsApp per fissare la call di selezione.</p>')
+    rp('<summary>Perché solo 3 posti?', '<summary>Posso ancora candidarmi?')
+    rp('<p class="ans">Perché costruiamo un sistema completo per ogni azienda: landing, tracciamenti, contenuti, campagne e automazioni. Per farlo bene possiamo seguirne poche alla volta, fino a fine 2026.',
+       '<p class="ans">No, al momento le candidature sono bloccate: i 3 posti sono tutti assegnati. Costruiamo un sistema completo per ogni azienda e per farlo bene ne seguiamo poche alla volta. Puoi entrare in lista d\'attesa: se si libera un posto, ti scriviamo su WhatsApp per la call di selezione.')
+    rp('I posti sono 3 fino a fine 2026. Candidati ora e prenota la tua call di selezione.', 'I 3 posti sono assegnati. Se se ne libera uno, scriviamo a chi è in lista.')
+    rp('href="#candidatura">Candidati · solo 3 posti' + arr, wait + arr)
+
 def build_aus():
     s = open(os.path.join(B, "all-upside-challenge.html"), encoding="utf-8").read()
     path = "all-upside-challenge.html"
@@ -547,13 +610,14 @@ def build_aus():
         nonlocal s
         assert s.count(a) == n, (a[:60], s.count(a))
         s = s.replace(a, c)
+    if not CHALLENGE_OPEN: waitlist_texts(rp)
     faqs = re.findall(r'<summary>(.*?)<span class="pm".*?<p class="ans">(.*?)</p>', s, re.S)
     ld = [
       {"@context": "https://schema.org", "@type": "Service", "name": "All Upside Challenge", "url": BASE + path,
        "description": "Costruiamo e lanciamo il sistema che porta potenziali clienti alla tua attività: landing page, tracciamenti, Meta Ads, contenuti, CRM e automazioni WhatsApp. Ci paghi solo se sei soddisfatto e vuoi continuare; tu copri solo il budget pubblicitario.",
        "provider": {"@id": ORG_ID, "@type": "ProfessionalService", "name": "bivio.studio", "url": BASE},
        "areaServed": {"@type": "Country", "name": "Italia"}, "inLanguage": "it-IT",
-       "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "availability": "https://schema.org/LimitedAvailability", "validThrough": "2026-12-31",
+       "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", **({"availability": "https://schema.org/LimitedAvailability", "validThrough": "2026-12-31"} if CHALLENGE_OPEN else {"availability": "https://schema.org/SoldOut"}),
                   "description": "Il lavoro si paga solo se il cliente è soddisfatto e decide di continuare. Budget pubblicitario a carico del cliente."}},
       faq_ld([(html.unescape(q), html.unescape(a)) for q, a in faqs]),
       crumbs_ld([("Home", ""), ("All Upside Challenge", path)]),
@@ -622,11 +686,15 @@ var PREVIEW = location.protocol === 'file:' || /claude|anthropic/i.test(location
     rp("if(!CONFIG.endpoint){ setTimeout(done,900); return; }", "if(!CONFIG.endpoint || PREVIEW){ setTimeout(done,900); return; }\n    if(data['bot-field']){ done(); return; }")
     rp("fetch(CONFIG.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})",
        "var body=new URLSearchParams(); Object.keys(data).forEach(function(k){ body.append(k, data[k]); });\n    fetch(CONFIG.endpoint,{method:'POST',headers:{'Accept':'application/json'},body:body})")
+    if not CHALLENGE_OPEN:
+        # Stesso modulo Netlify (notifiche invariate): il campo tipo_richiesta distingue la lista d'attesa
+        rp('<input type="hidden" name="pagina" value="All Upside Challenge">', '<input type="hidden" name="pagina" value="All Upside Challenge">\n        <input type="hidden" name="tipo_richiesta" value="Lista d\'attesa">')
+        rp("form_name:'all-upside-challenge',", "form_name:'all-upside-challenge', lead_type:'lista_attesa',", 2)
     write(path, s)
     return s
 
 # ======================================================= SEO files
-urls = [("", "1.0", "2026-10-27"), ("all-upside-challenge.html", "0.9", "2026-11-05"), ("servizi/index.html", "0.9", "2026-10-27"), ("blog/index.html", "0.7", ARTICLES[0]["date"])]
+urls = [("", "1.0", "2026-10-27"), ("all-upside-challenge.html", "0.9", "2026-11-05" if CHALLENGE_OPEN else "2026-12-15"), ("servizi/index.html", "0.9", "2026-10-27"), ("blog/index.html", "0.7", ARTICLES[0]["date"])]
 urls += [(f"servizi/{s}.html", "0.9", "2026-10-27") for s in ORDER]
 urls += [(f"blog/{a['slug']}.html", "0.6", a["date"]) for a in ARTICLES]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod><priority>{p}</priority></url>\n" for u, p, d in urls) + "</urlset>\n"
@@ -634,7 +702,10 @@ write("sitemap.xml", sm)
 write("robots.txt", f"User-agent: *\nAllow: /\n\n# Crawler dei motori di ricerca e degli assistenti AI ammessi (GEO)\nUser-agent: GPTBot\nAllow: /\nUser-agent: OAI-SearchBot\nAllow: /\nUser-agent: ClaudeBot\nAllow: /\nUser-agent: PerplexityBot\nAllow: /\nUser-agent: Google-Extended\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n")
 llms = f"# bivio.studio\n\n> Growth Marketing Agency che opera in tutta Italia. Aiuta PMI ed e-commerce a crescere con un metodo in tre fasi: Struttura (processi, CRM, dati, automazioni e AI), Community (social media e contenuti) e Performance (Meta Ads, Google Ads, e-commerce). Offre una consulenza gratuita di analisi.\n\nContatti: tel. 081 185 22008, info@biviostudio.it. Area servita: tutta Italia.\n\n## Servizi\n\n"
 llms += "".join(f"- [{SERVICE_BY_SLUG[s]['h1']}]({BASE}servizi/{s}.html): {SERVICE_BY_SLUG[s]['card']}\n" for s in ORDER)
-llms += f"\n## Iniziative\n\n- [All Upside Challenge]({BASE}all-upside-challenge.html): sistema completo di acquisizione clienti (landing page, tracciamenti, Meta Ads, contenuti, CRM e automazioni WhatsApp) costruito gratuitamente: il cliente paga solo se soddisfatto e copre il budget pubblicitario. Solo 3 posti fino a fine 2026.\n"
+if CHALLENGE_OPEN:
+    llms += f"\n## Iniziative\n\n- [All Upside Challenge]({BASE}all-upside-challenge.html): sistema completo di acquisizione clienti (landing page, tracciamenti, Meta Ads, contenuti, CRM e automazioni WhatsApp) costruito gratuitamente: il cliente paga solo se soddisfatto e copre il budget pubblicitario. Solo 3 posti fino a fine 2026.\n"
+else:
+    llms += f"\n## Iniziative\n\n- [All Upside Challenge]({BASE}all-upside-challenge.html): i 3 posti sono tutti assegnati e le candidature sono bloccate. È aperta la lista d'attesa.\n"
 llms += "\n## Blog\n\n" + "".join(f"- [{a['title']}]({BASE}blog/{a['slug']}.html): {a['desc']}\n" for a in ARTICLES)
 write("llms.txt", llms)
 build_aus()
