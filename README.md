@@ -38,6 +38,13 @@ Dopo una modifica, rigenera tutte le pagine dalla cartella principale del repo:
 python3 sorgenti/build.py
 ```
 
+## All Upside Challenge: aprire e chiudere le candidature
+
+In `sorgenti/build.py` imposta `CHALLENGE_OPEN` e rigenera:
+
+- `False` (attuale): posti esauriti. La landing resta raggiungibile senza modulo, i pulsanti portano alla consulenza gratuita e il link sparisce da menu e footer.
+- `True`: tornano modulo, link e testi originali. Prima aggiorna posti e scadenza.
+
 ## Da completare prima della messa online
 
 - **Dominio**: gli URL canonici, la sitemap e i dati strutturati usano `https://biviostudio.it/`, senza `www` e senza `.html`, come gli indirizzi serviti da Netlify. Se il dominio è diverso, cambia `BASE` in `sorgenti/build.py` e rigenera.

@@ -8,6 +8,9 @@ from articles2 import ARTICLES_2
 B = os.path.dirname(os.path.abspath(__file__))
 OUT = os.environ.get("BIVIO_OUT", os.path.dirname(B))
 BASE = "https://biviostudio.it/"
+# All Upside Challenge: True = candidature aperte, False = posti esauriti (niente modulo, niente link nel menu).
+# Prima di riaprirla aggiorna posti e scadenza in sorgenti/all-upside-challenge.html e in questo file.
+CHALLENGE_OPEN = False
 SRC = open(os.path.join(B, "source_home.html"), encoding="utf-8").read()
 ARTICLES = sorted(ARTICLES_1 + ARTICLES_2, key=lambda a: a["date"], reverse=True)
 ART_BY_SLUG = {a["slug"]: a for a in ARTICLES}
@@ -107,6 +110,8 @@ def svc_url(root, slug): return f"{root}servizi/{slug}.html"
 def art_url(root, slug): return f"{root}blog/{slug}.html"
 def home_url(root): return f"{root}index.html" if root else "index.html"
 
+def aus_link(root): return f'<a href="{root}all-upside-challenge.html">All Upside Challenge</a>' if CHALLENGE_OPEN else ""
+
 def nav(root, cur=""):
     hu = home_url(root)
     anchor = (lambda a: f"#{a}") if not root else (lambda a: f"{hu}#{a}")
@@ -133,8 +138,8 @@ def nav(root, cur=""):
         <li><a href="{anchor('perchi')}">Per chi</a></li>
         <li><a href="{root}blog/index.html"{ac('blog')}>Blog</a></li>
         <li><a href="{anchor('faq')}">FAQ</a></li>
-        <li><a class="hot" href="{root}all-upside-challenge.html"{ac('aus')}><i aria-hidden="true"></i>All Upside Challenge</a></li>
-      </ul>
+{f'''        <li><a class="hot" href="{root}all-upside-challenge.html"{ac('aus')}><i aria-hidden="true"></i>All Upside Challenge</a></li>
+''' if CHALLENGE_OPEN else ''}      </ul>
     </nav>
     <div class="nav-r">
       <a class="btn sm" href="#consulenza">Consulenza<span class="long">&nbsp;gratuita</span> <span class="arr">→</span></a>
@@ -143,7 +148,7 @@ def nav(root, cur=""):
   </div>
 </header>
 <div class="mnav" id="mnav" hidden>
-  <div class="big"><a href="{hu}">Home</a><a href="{root}servizi/index.html">I servizi</a><a href="{root}all-upside-challenge.html">All Upside Challenge</a><a href="{root}blog/index.html">Blog</a><a href="{anchor('metodo')}">Metodo</a><a href="{anchor('faq')}">FAQ</a></div>
+  <div class="big"><a href="{hu}">Home</a><a href="{root}servizi/index.html">I servizi</a>{aus_link(root)}<a href="{root}blog/index.html">Blog</a><a href="{anchor('metodo')}">Metodo</a><a href="{anchor('faq')}">FAQ</a></div>
   {mcols}
 </div>
 """
@@ -164,7 +169,7 @@ def footer(root):
     </div>
     <div>
       <h4>Esplora</h4>
-      <div class="fl"><a href="{root}servizi/index.html">Tutti i servizi</a><a href="{root}all-upside-challenge.html">All Upside Challenge</a><a href="{hu}#metodo">Il metodo</a><a href="{hu}#perchi">Per chi lavoriamo</a><a href="{root}blog/index.html">Blog</a><a href="#consulenza">Consulenza gratuita</a></div>
+      <div class="fl"><a href="{root}servizi/index.html">Tutti i servizi</a>{aus_link(root)}<a href="{hu}#metodo">Il metodo</a><a href="{hu}#perchi">Per chi lavoriamo</a><a href="{root}blog/index.html">Blog</a><a href="#consulenza">Consulenza gratuita</a></div>
     </div>
     <div>
       <h4>Contatti</h4>
@@ -540,6 +545,40 @@ for a in ARTICLES:
     write(path, page(head(a["seo"], a["desc"], path, R, ld, "article"), body))
 
 # ======================================================= ALL UPSIDE CHALLENGE
+CLOSED_CARD = """<div class="fhead" style="text-align:center;padding:18px 6px">
+        <h3 style="font-size:28px;margin-bottom:12px">Posti esauriti</h3>
+        <p class="sub">Al momento non accettiamo nuove candidature alla All Upside Challenge. Se vuoi capire come portare più clienti alla tua attività, partiamo da una consulenza gratuita.</p>
+        <a class="btn btn-p" href="index.html#consulenza">Prenota la consulenza <span class="arr" aria-hidden="true">→</span></a>
+      </div>"""
+
+def close_texts(rp):
+    """Testi della landing quando le candidature sono chiuse."""
+    cta = 'href="index.html#consulenza">'
+    arr = ' <span class="arr" aria-hidden="true">→</span></a>'
+    rp('Fattura di più, senza rincorrere clienti. Costruiamo il sistema che porta potenziali clienti alla tua attività: ci paghi solo se sei soddisfatto e vuoi continuare. Solo 3 posti fino a fine 2026.',
+       'I posti della All Upside Challenge sono esauriti. Vuoi più clienti per la tua attività? Prenota una consulenza gratuita con bivio.studio.')
+    rp('È gratis: ci paghi solo se sei soddisfatto e vuoi continuare. Solo 3 posti fino a fine 2026.',
+       'I posti sono esauriti. Prenota una consulenza gratuita con bivio.studio.')
+    rp('Vai al form di candidatura', 'Vai allo stato delle candidature')
+    rp('</span>Solo 3 posti</div>', '</span>Posti esauriti</div>')
+    rp('href="#candidatura">Candidati</a>', cta + 'Consulenza gratuita</a>')
+    rp('href="#candidatura">Candidati alla challenge' + arr, cta + 'Prenota la consulenza gratuita' + arr, 2)
+    rp('</svg>Ci paghi solo se sei soddisfatto</p>', '</svg>Analisi gratuita, senza impegno</p>')
+    rp('SOLO 3 POSTI FINO A FINE 2026', 'POSTI ESAURITI', 2)
+    rp('<h3>Solo 3 posti fino a fine 2026.</h3>', '<h3>Posti esauriti.</h3>')
+    rp('Per farlo bene seguiamo poche aziende alla volta.</p>', 'Per farlo bene seguiamo poche aziende alla volta: al momento non accettiamo nuove candidature.</p>')
+    rp('<div class="seats-big" aria-label="3 posti disponibili" role="img">', '<div class="seats-big" aria-label="Nessun posto disponibile" role="img" style="opacity:.3">')
+    rp('Candidati.<br><span class="or">Il resto lo costruiamo noi.</span>', 'Candidature chiuse.<br><span class="or">Possiamo parlarne lo stesso.</span>')
+    rp('Lasciaci i tuoi dati: ti scriviamo su WhatsApp per fissare la call di selezione.', 'I posti della challenge sono tutti assegnati. La consulenza gratuita, invece, è sempre aperta.')
+    rp('</svg>Candidarti non costa nulla</li>', '</svg>La call di analisi non costa nulla</li>')
+    rp('</svg>Nessun impegno: la call serve a conoscerci</li>', '</svg>Nessun impegno: serve a capire da dove partire</li>')
+    rp('</svg>Ci paghi solo se sei soddisfatto e vuoi continuare</li>', '</svg>Se vuoi proseguire, prepariamo una proposta su misura</li>')
+    rp('<summary>Perché solo 3 posti?', '<summary>Posso ancora candidarmi?')
+    rp('Per farlo bene possiamo seguirne poche alla volta, fino a fine 2026.', 'Per farlo bene possiamo seguirne poche alla volta.')
+    rp('<p class="ans">Perché costruiamo un sistema completo', '<p class="ans">No, al momento i posti sono esauriti. Costruiamo un sistema completo')
+    rp('I posti sono 3 fino a fine 2026. Candidati ora e prenota la tua call di selezione.', 'I posti della challenge sono esauriti, ma puoi prenotare una consulenza gratuita.')
+    rp('href="#candidatura">Candidati · solo 3 posti' + arr, cta + 'Prenota la consulenza' + arr)
+
 def build_aus():
     s = open(os.path.join(B, "all-upside-challenge.html"), encoding="utf-8").read()
     path = "all-upside-challenge.html"
@@ -547,13 +586,14 @@ def build_aus():
         nonlocal s
         assert s.count(a) == n, (a[:60], s.count(a))
         s = s.replace(a, c)
+    if not CHALLENGE_OPEN: close_texts(rp)
     faqs = re.findall(r'<summary>(.*?)<span class="pm".*?<p class="ans">(.*?)</p>', s, re.S)
     ld = [
       {"@context": "https://schema.org", "@type": "Service", "name": "All Upside Challenge", "url": BASE + path,
        "description": "Costruiamo e lanciamo il sistema che porta potenziali clienti alla tua attività: landing page, tracciamenti, Meta Ads, contenuti, CRM e automazioni WhatsApp. Ci paghi solo se sei soddisfatto e vuoi continuare; tu copri solo il budget pubblicitario.",
        "provider": {"@id": ORG_ID, "@type": "ProfessionalService", "name": "bivio.studio", "url": BASE},
        "areaServed": {"@type": "Country", "name": "Italia"}, "inLanguage": "it-IT",
-       "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "availability": "https://schema.org/LimitedAvailability", "validThrough": "2026-12-31",
+       "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", **({"availability": "https://schema.org/LimitedAvailability", "validThrough": "2026-12-31"} if CHALLENGE_OPEN else {"availability": "https://schema.org/SoldOut"}),
                   "description": "Il lavoro si paga solo se il cliente è soddisfatto e decide di continuare. Budget pubblicitario a carico del cliente."}},
       faq_ld([(html.unescape(q), html.unescape(a)) for q, a in faqs]),
       crumbs_ld([("Home", ""), ("All Upside Challenge", path)]),
@@ -622,11 +662,18 @@ var PREVIEW = location.protocol === 'file:' || /claude|anthropic/i.test(location
     rp("if(!CONFIG.endpoint){ setTimeout(done,900); return; }", "if(!CONFIG.endpoint || PREVIEW){ setTimeout(done,900); return; }\n    if(data['bot-field']){ done(); return; }")
     rp("fetch(CONFIG.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})",
        "var body=new URLSearchParams(); Object.keys(data).forEach(function(k){ body.append(k, data[k]); });\n    fetch(CONFIG.endpoint,{method:'POST',headers:{'Accept':'application/json'},body:body})")
+    if not CHALLENGE_OPEN:
+        # Il modulo sparisce dalla pagina: al suo posto l'avviso di chiusura
+        s, n = re.subn(r'<div class="fhead">.*?</form>\s*<div class="ok".*?</div>\s*<h3>.*?</p>\s*</div>', lambda m: CLOSED_CARD, s, flags=re.S)
+        assert n == 1 and "<form" not in s
+        rp("form=document.getElementById('form');", "form=document.getElementById('form');\n  if(!form) return; // candidature chiuse")
+        rp("  f.addEventListener('input'", "  if(f) f.addEventListener('input'")
+        rp("    if(h === '#candidatura') dataLayer.push", "    if(/#consulenza$/.test(h)) dataLayer.push({event:'cta_click', cta_text:t, cta_location:loc, cta_destination:'consulenza', page_type:'landing'});\n    else if(h === '#candidatura') dataLayer.push")
     write(path, s)
     return s
 
 # ======================================================= SEO files
-urls = [("", "1.0", "2026-10-27"), ("all-upside-challenge.html", "0.9", "2026-11-05"), ("servizi/index.html", "0.9", "2026-10-27"), ("blog/index.html", "0.7", ARTICLES[0]["date"])]
+urls = [("", "1.0", "2026-10-27"), ("all-upside-challenge.html", "0.9", "2026-11-05" if CHALLENGE_OPEN else "2026-12-15"), ("servizi/index.html", "0.9", "2026-10-27"), ("blog/index.html", "0.7", ARTICLES[0]["date"])]
 urls += [(f"servizi/{s}.html", "0.9", "2026-10-27") for s in ORDER]
 urls += [(f"blog/{a['slug']}.html", "0.6", a["date"]) for a in ARTICLES]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod><priority>{p}</priority></url>\n" for u, p, d in urls) + "</urlset>\n"
@@ -634,7 +681,10 @@ write("sitemap.xml", sm)
 write("robots.txt", f"User-agent: *\nAllow: /\n\n# Crawler dei motori di ricerca e degli assistenti AI ammessi (GEO)\nUser-agent: GPTBot\nAllow: /\nUser-agent: OAI-SearchBot\nAllow: /\nUser-agent: ClaudeBot\nAllow: /\nUser-agent: PerplexityBot\nAllow: /\nUser-agent: Google-Extended\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n")
 llms = f"# bivio.studio\n\n> Growth Marketing Agency che opera in tutta Italia. Aiuta PMI ed e-commerce a crescere con un metodo in tre fasi: Struttura (processi, CRM, dati, automazioni e AI), Community (social media e contenuti) e Performance (Meta Ads, Google Ads, e-commerce). Offre una consulenza gratuita di analisi.\n\nContatti: tel. 081 185 22008, info@biviostudio.it. Area servita: tutta Italia.\n\n## Servizi\n\n"
 llms += "".join(f"- [{SERVICE_BY_SLUG[s]['h1']}]({BASE}servizi/{s}.html): {SERVICE_BY_SLUG[s]['card']}\n" for s in ORDER)
-llms += f"\n## Iniziative\n\n- [All Upside Challenge]({BASE}all-upside-challenge.html): sistema completo di acquisizione clienti (landing page, tracciamenti, Meta Ads, contenuti, CRM e automazioni WhatsApp) costruito gratuitamente: il cliente paga solo se soddisfatto e copre il budget pubblicitario. Solo 3 posti fino a fine 2026.\n"
+if CHALLENGE_OPEN:
+    llms += f"\n## Iniziative\n\n- [All Upside Challenge]({BASE}all-upside-challenge.html): sistema completo di acquisizione clienti (landing page, tracciamenti, Meta Ads, contenuti, CRM e automazioni WhatsApp) costruito gratuitamente: il cliente paga solo se soddisfatto e copre il budget pubblicitario. Solo 3 posti fino a fine 2026.\n"
+else:
+    llms += f"\n## Iniziative\n\n- [All Upside Challenge]({BASE}all-upside-challenge.html): posti esauriti, al momento non si accettano candidature. Resta disponibile la consulenza gratuita.\n"
 llms += "\n## Blog\n\n" + "".join(f"- [{a['title']}]({BASE}blog/{a['slug']}.html): {a['desc']}\n" for a in ARTICLES)
 write("llms.txt", llms)
 build_aus()
