@@ -42,8 +42,8 @@ python3 sorgenti/build.py
 
 In `sorgenti/build.py` imposta `CHALLENGE_OPEN` e rigenera:
 
-- `False` (attuale): posti esauriti. La landing resta raggiungibile senza modulo, i pulsanti portano alla consulenza gratuita e il link sparisce da menu e footer.
-- `True`: tornano modulo, link e testi originali. Prima aggiorna posti e scadenza.
+- `False` (attuale): posti esauriti. La landing resta nel menu, mostra l'avviso di blocco e il modulo raccoglie la lista d'attesa (campo `tipo_richiesta` = "Lista d'attesa").
+- `True`: tornano candidature e testi originali. Prima aggiorna posti e scadenza.
 
 ## Da completare prima della messa online
 
