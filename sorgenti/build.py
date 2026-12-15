@@ -81,8 +81,9 @@ ORG = {
 # Immagine di anteprima per le condivisioni (1200x630, modello in sorgenti/og.html)
 def og_image(name, alt):
     u = f"{BASE}assets/{name}"
+    tipo = "image/jpeg" if name.endswith(".jpg") else "image/png"
     return f'''<meta property="og:image" content="{u}">
-<meta property="og:image:type" content="image/png">
+<meta property="og:image:type" content="{tipo}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{E(alt)}">
@@ -90,6 +91,10 @@ def og_image(name, alt):
 
 def head(title, desc, path, root, ld, ogtype="website"):
     url = BASE + path
+    # Se esiste assets/blog/<slug>-anteprima.jpg (1200x630) l'articolo usa la sua immagine
+    nome = "blog/" + path.split("/")[-1].replace(".html", "") + "-anteprima.jpg"
+    propria = path.startswith("blog/") and os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", nome))
+    og = og_image(nome, title) if propria else og_image("og-home.png", "bivio.studio: prima il sistema, poi la crescita.")
     lds = "\n".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
     return f"""<title>{E(title)}</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -102,7 +107,7 @@ def head(title, desc, path, root, ld, ogtype="website"):
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{url}">
-{og_image("og-home.png", "bivio.studio: prima il sistema, poi la crescita.")}
+{og}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#14161B">
 {FONTS}
