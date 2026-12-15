@@ -13,4 +13,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://www.biviostudio.it/sitemap.xml
+Sitemap: https://biviostudio.it/sitemap.xml

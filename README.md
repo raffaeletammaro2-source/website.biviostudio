@@ -16,7 +16,8 @@ assets/bivio.js         Animazioni, menu e modulo a step
 sitemap.xml             Sitemap per i motori di ricerca
 robots.txt              Accesso a motori di ricerca e crawler AI
 llms.txt                Scheda dell'agenzia per gli assistenti AI
-sorgenti/               Generatore del sito (non serve pubblicarlo)
+sorgenti/               Generatore del sito (non viene pubblicato)
+netlify.toml            Pubblica solo i file del sito, copiandoli in dist/
 ```
 
 Il sito non ha dipendenze né build obbligatoria: si pubblica così com'è su qualsiasi hosting statico (GitHub Pages, Netlify, Vercel, hosting tradizionale).
@@ -39,7 +40,7 @@ python3 sorgenti/build.py
 
 ## Da completare prima della messa online
 
-- **Dominio**: gli URL canonici, la sitemap e i dati strutturati usano `https://www.biviostudio.it/`. Se il dominio è diverso, cambia `BASE` in `sorgenti/build.py` e rigenera.
+- **Dominio**: gli URL canonici, la sitemap e i dati strutturati usano `https://biviostudio.it/`, senza `www` e senza `.html`, come gli indirizzi serviti da Netlify. Se il dominio è diverso, cambia `BASE` in `sorgenti/build.py` e rigenera.
 - **Moduli (Netlify Forms)**: i moduli sono due, `consulenza` (home, servizi, blog) e `all-upside-challenge` (landing della challenge). Entrambi sono già configurati per Netlify (`data-netlify="true"`, campo nascosto `form-name`, honeypot anti-spam). Su Netlify attiva *Site configuration → Forms → Enable form detection*, poi rifai il deploy. Le notifiche si impostano in *Forms → Form notifications*.
 - **Altri servizi**: in alternativa, in `sorgenti/bivio.js` inserisci l'indirizzo del webhook (Make, Zapier) o del servizio di invio (Web3Forms, Formspree) nella variabile `ENDPOINT`, e per Web3Forms la chiave in `ACCESS_KEY`. Poi rigenera con `python3 sorgenti/build.py`. Finché `ENDPOINT` è vuota, il modulo mostra il riepilogo ma non invia la richiesta. I dati arrivano come modulo standard (form-urlencoded), con un campo per ogni domanda.
 - **Immagine di anteprima** per le condivisioni social (`og:image`).

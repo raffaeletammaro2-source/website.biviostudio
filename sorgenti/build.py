@@ -7,7 +7,7 @@ from articles2 import ARTICLES_2
 
 B = os.path.dirname(os.path.abspath(__file__))
 OUT = os.environ.get("BIVIO_OUT", os.path.dirname(B))
-BASE = "https://www.biviostudio.it/"
+BASE = "https://biviostudio.it/"
 SRC = open(os.path.join(B, "source_home.html"), encoding="utf-8").read()
 ARTICLES = sorted(ARTICLES_1 + ARTICLES_2, key=lambda a: a["date"], reverse=True)
 ART_BY_SLUG = {a["slug"]: a for a in ARTICLES}
@@ -251,7 +251,14 @@ def page(headpart, body, full=True):
         return headpart + body
     return f'<!doctype html>\n<html lang="it">\n<head>\n{HEAD_TOP}<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n{headpart}</head>\n<body>\n{GTM_BODY}{body}</body>\n</html>\n'
 
+# Gli indirizzi assoluti (canonical, sitemap, dati strutturati, llms.txt) devono coincidere
+# con quelli serviti da Netlify: senza www, senza .html e senza index.html.
+def public_urls(t):
+    t = re.sub(re.escape(BASE) + r"((?:[\w-]+/)*)index\.html", lambda m: BASE + m[1], t)
+    return re.sub(re.escape(BASE) + r"((?:[\w-]+/)*[\w-]+)\.html", lambda m: BASE + m[1], t)
+
 def write(path, txt):
+    txt = public_urls(txt)
     open(os.path.join(OUT, path), "w", encoding="utf-8").write(txt)
 
 # ======================================================= HOME
