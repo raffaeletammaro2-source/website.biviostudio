@@ -1,0 +1,20 @@
+<!doctype html>
+<!-- Modello delle immagini di anteprima (1200x630). Aprire con ?v=home o ?v=challenge e salvare in assets/og-home.png e assets/og-challenge.png -->
+<html lang="it"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&family=Sora:wght@400;700;800&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1200px;height:630px;background:#14161B;color:#F5F1EA;font-family:Manrope;position:relative;overflow:hidden}
+.t{position:absolute;left:72px;top:64px;bottom:64px;width:690px;display:flex;flex-direction:column;justify-content:space-between}
+.wm{font:400 38px Sora;letter-spacing:-.02em}.wm b{font-weight:400;color:#FF5B1F}
+h1{font:800 78px/1.04 Sora;letter-spacing:-.035em}h1 span{color:#FF5B1F;display:block}
+p{font-size:27px;font-weight:500;color:#C9C6C0;line-height:1.35}
+svg{position:absolute;right:56px;top:108px;width:414px;height:414px}
+</style></head><body>
+<div class="t"><div class="wm"><b>bivio</b>.studio</div><h1 id="h"></h1><p id="p"></p></div>
+<svg viewBox="20 30 740 740"><path d="M430 440 L40 440 A390 390 0 0 1 430 50 Z" fill="#7C5CFF"/><rect x="540" y="550" width="196" height="196" rx="22" fill="#FFC53D"/><circle cx="430" cy="440" r="305" fill="#FF5B1F"/><g stroke="#F5F1EA" stroke-width="26" fill="none"><path d="M398 632 V300"/><circle cx="493" cy="523" r="80"/><path d="M398 490 C390 430 340 395 300 352"/></g><path d="M350 314 H447 L398 255 Z" fill="#F5F1EA"/><path d="M256 315 L333 324 L262 390 Z" fill="#F5F1EA"/></svg>
+<script>
+var c=/challenge/.test(location.search);
+h.innerHTML=c?'Fattura di più, <span>senza rincorrere clienti.</span>':'Prima il sistema, <span>poi la crescita.</span>';
+p.textContent=c?'All Upside Challenge':'Growth Marketing Agency per PMI ed e-commerce';
+</script></body></html>

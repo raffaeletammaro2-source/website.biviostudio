@@ -43,7 +43,7 @@ python3 sorgenti/build.py
 - **Dominio**: gli URL canonici, la sitemap e i dati strutturati usano `https://biviostudio.it/`, senza `www` e senza `.html`, come gli indirizzi serviti da Netlify. Se il dominio è diverso, cambia `BASE` in `sorgenti/build.py` e rigenera.
 - **Moduli (Netlify Forms)**: i moduli sono due, `consulenza` (home, servizi, blog) e `all-upside-challenge` (landing della challenge). Entrambi sono già configurati per Netlify (`data-netlify="true"`, campo nascosto `form-name`, honeypot anti-spam). Su Netlify attiva *Site configuration → Forms → Enable form detection*, poi rifai il deploy. Le notifiche si impostano in *Forms → Form notifications*.
 - **Altri servizi**: in alternativa, in `sorgenti/bivio.js` inserisci l'indirizzo del webhook (Make, Zapier) o del servizio di invio (Web3Forms, Formspree) nella variabile `ENDPOINT`, e per Web3Forms la chiave in `ACCESS_KEY`. Poi rigenera con `python3 sorgenti/build.py`. Finché `ENDPOINT` è vuota, il modulo mostra il riepilogo ma non invia la richiesta. I dati arrivano come modulo standard (form-urlencoded), con un campo per ogni domanda.
-- **Immagine di anteprima** per le condivisioni social (`og:image`).
+- **Immagini di anteprima** (`og:image`): `assets/og-home.png` per tutte le pagine e `assets/og-challenge.png` per la landing. Il modello è `sorgenti/og.html`.
 
 ## Tracciamento (Google Tag Manager)
 
