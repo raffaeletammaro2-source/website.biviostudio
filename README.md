@@ -10,7 +10,7 @@ all-upside-challenge.html  Landing della All Upside Challenge (con modulo di can
 servizi/index.html      L'ecosistema dei 10 servizi
 servizi/*.html          Pagine dei singoli servizi
 blog/index.html         Elenco articoli con filtri
-blog/*.html             20 articoli (2 per servizio)
+blog/*.html             Articoli (almeno 2 per servizio)
 assets/bivio.css        Stili condivisi
 assets/bivio.js         Animazioni, menu e modulo a step
 sitemap.xml             Sitemap per i motori di ricerca
@@ -27,7 +27,7 @@ Il sito non ha dipendenze né build obbligatoria: si pubblica così com'è su qu
 Testi di servizi e articoli si trovano in `sorgenti/`:
 
 - `services.py` — le 10 pagine servizio (testi, FAQ, problemi, servizi collegati)
-- `articles1.py`, `articles2.py` — gli articoli del blog
+- `articles1.py`, `articles2.py`, `articles3.py` — gli articoli del blog (i nuovi vanno in `articles3.py`, in alto)
 - `source_home.html` — le sezioni della home
 - `extra.css`, `bivio.js` — stili aggiuntivi e script
 - `all-upside-challenge.html` — la landing della challenge; `build.py` aggiunge SEO, link al sito e collegamento a Netlify Forms
@@ -50,7 +50,7 @@ In `sorgenti/build.py` imposta `CHALLENGE_OPEN` e rigenera:
 - **Dominio**: gli URL canonici, la sitemap e i dati strutturati usano `https://biviostudio.it/`, senza `www` e senza `.html`, come gli indirizzi serviti da Netlify. Se il dominio è diverso, cambia `BASE` in `sorgenti/build.py` e rigenera.
 - **Moduli (Netlify Forms)**: i moduli sono due, `consulenza` (home, servizi, blog) e `all-upside-challenge` (landing della challenge). Entrambi sono già configurati per Netlify (`data-netlify="true"`, campo nascosto `form-name`, honeypot anti-spam). Su Netlify attiva *Site configuration → Forms → Enable form detection*, poi rifai il deploy. Le notifiche si impostano in *Forms → Form notifications*.
 - **Altri servizi**: in alternativa, in `sorgenti/bivio.js` inserisci l'indirizzo del webhook (Make, Zapier) o del servizio di invio (Web3Forms, Formspree) nella variabile `ENDPOINT`, e per Web3Forms la chiave in `ACCESS_KEY`. Poi rigenera con `python3 sorgenti/build.py`. Finché `ENDPOINT` è vuota, il modulo mostra il riepilogo ma non invia la richiesta. I dati arrivano come modulo standard (form-urlencoded), con un campo per ogni domanda.
-- **Immagini di anteprima** (`og:image`): `assets/og-home.png` per tutte le pagine e `assets/og-challenge.png` per la landing. Il modello è `sorgenti/og.html`.
+- **Immagini di anteprima** (`og:image`): `assets/og-home.png` per tutte le pagine e `assets/og-challenge.png` per la landing. Il modello è `sorgenti/og.html`. Un articolo usa un'immagine propria se esiste `assets/blog/<slug>-anteprima.jpg` (1200x630).
 
 ## Tracciamento (Google Tag Manager)
 
