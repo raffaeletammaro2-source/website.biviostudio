@@ -4,6 +4,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from services import SERVICES, SERVICE_BY_SLUG, ORDER, PHASES
 from articles1 import ARTICLES_1
 from articles2 import ARTICLES_2
+from articles3 import ARTICLES_3
 
 B = os.path.dirname(os.path.abspath(__file__))
 OUT = os.environ.get("BIVIO_OUT", os.path.dirname(B))
@@ -12,8 +13,11 @@ BASE = "https://biviostudio.it/"
 # Prima di riaprirla aggiorna posti e scadenza in sorgenti/all-upside-challenge.html e in questo file.
 CHALLENGE_OPEN = False
 SRC = open(os.path.join(B, "source_home.html"), encoding="utf-8").read()
-ARTICLES = sorted(ARTICLES_1 + ARTICLES_2, key=lambda a: a["date"], reverse=True)
+ARTICLES = sorted(ARTICLES_1 + ARTICLES_2 + ARTICLES_3, key=lambda a: a["date"], reverse=True)
 ART_BY_SLUG = {a["slug"]: a for a in ARTICLES}
+def svc_articles(s):
+    """Articoli di un servizio: prima quelli nuovi (dal più recente), poi quelli elencati in services.py."""
+    return [a["slug"] for a in ARTICLES if a["service"] == s["slug"] and a["slug"] not in s["articles"]] + s["articles"]
 MESI = ["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"]
 def itdate(d): y,m,g = d.split("-"); return f"{int(g)} {MESI[int(m)-1]} {y}"
 E = lambda s: html.escape(s, quote=True)
@@ -345,7 +349,7 @@ for s in SERVICES:
     steps = "".join(f'<div class="st reveal"><div class="n">{i+1:02d}</div><h3>{E(t)}</h3><p>{E(d)}</p></div>' for i, (t, d) in enumerate(s["steps"]))
     perchi = "".join(f'<li>{TICK}<span>{E(x)}</span></li>' for x in s["perchi"])
     rel = "".join(f'<a href="{svc_url(R, r)}">{E(SERVICE_BY_SLUG[r]["name"])} <small>{PHASES[SERVICE_BY_SLUG[r]["phase"]]["short"]} →</small></a>' for r in s["related"])
-    posts = "".join(post_card(R, ART_BY_SLUG[a]) for a in s["articles"])
+    posts = "".join(post_card(R, ART_BY_SLUG[a]) for a in svc_articles(s)[:3])
     pc = p["color"] if s["phase"] != "affiancamento" else "#FF5B1F"
     big_shape = shape(s["phase"], 360, "ph-shape")
     body = DEFS + nav(R, "servizi") + f'''<section class="phero" id="top">
@@ -490,7 +494,7 @@ for a in ARTICLES:
     summ = "".join(f"<li>{E(x)}</li>" for x in a["summary"])
     faqs = "".join(f'<h3>{E(q)}</h3><p>{E(an)}</p>' for q, an in a["faq"])
     # correlati: l'altro articolo dello stesso servizio + 1 per servizio collegato
-    rel = [x for x in s["articles"] if x != a["slug"]] + [SERVICE_BY_SLUG[r]["articles"][0] for r in s["related"][:2]]
+    rel = ([x for x in svc_articles(s) if x != a["slug"]][:2] + [SERVICE_BY_SLUG[r]["articles"][0] for r in s["related"][:2]])[:3]
     relcards = "".join(post_card(R, ART_BY_SLUG[x]) for x in rel)
     body = DEFS + '<div class="read-prog" aria-hidden="true"></div>' + nav(R, "blog") + f'''<section class="phero art-head" id="top">
   <div class="wrap">

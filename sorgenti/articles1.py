@@ -447,7 +447,7 @@ ARTICLES_1 = [
 <h2>I segnali che indicano poca professionalità</h2>
 <ul>
 <li>Promesse di un numero preciso di follower in poco tempo.</li>
-<li>Prezzi molto bassi senza indicazione di cosa è incluso.</li>
+<li>Prezzi molto bassi senza indicazione di cosa è incluso. Qui trovi <a href="quanto-costa-un-social-media-manager.html">quanto costa un social media manager</a>.</li>
 <li>Nessuna strategia scritta, solo un elenco di post.</li>
 <li>Richiesta di password personali invece dell'accesso tramite Business Manager.</li>
 </ul>

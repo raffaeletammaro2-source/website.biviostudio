@@ -10,7 +10,7 @@ all-upside-challenge.html  Landing della All Upside Challenge (con modulo di can
 servizi/index.html      L'ecosistema dei 10 servizi
 servizi/*.html          Pagine dei singoli servizi
 blog/index.html         Elenco articoli con filtri
-blog/*.html             20 articoli (2 per servizio)
+blog/*.html             Articoli (almeno 2 per servizio)
 assets/bivio.css        Stili condivisi
 assets/bivio.js         Animazioni, menu e modulo a step
 sitemap.xml             Sitemap per i motori di ricerca
@@ -27,7 +27,7 @@ Il sito non ha dipendenze né build obbligatoria: si pubblica così com'è su qu
 Testi di servizi e articoli si trovano in `sorgenti/`:
 
 - `services.py` — le 10 pagine servizio (testi, FAQ, problemi, servizi collegati)
-- `articles1.py`, `articles2.py` — gli articoli del blog
+- `articles1.py`, `articles2.py`, `articles3.py` — gli articoli del blog (i nuovi vanno in `articles3.py`, in alto)
 - `source_home.html` — le sezioni della home
 - `extra.css`, `bivio.js` — stili aggiuntivi e script
 - `all-upside-challenge.html` — la landing della challenge; `build.py` aggiunge SEO, link al sito e collegamento a Netlify Forms

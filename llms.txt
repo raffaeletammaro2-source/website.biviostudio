@@ -23,6 +23,7 @@ Contatti: tel. 081 185 22008, info@biviostudio.it. Area servita: tutta Italia.
 
 ## Blog
 
+- [Quanto costa un social media manager al mese?](https://biviostudio.it/blog/quanto-costa-un-social-media-manager): Da 300 a 1.500 euro al mese per un freelance, da 2.000 in su per un'agenzia. Cosa comprende il prezzo, le spese escluse e come confrontare i preventivi.
 - [Come aumentare il tasso di conversione di un e-commerce: 9 interventi](https://biviostudio.it/blog/aumentare-tasso-conversione-ecommerce): Nove interventi pratici per aumentare il tasso di conversione di un e-commerce: velocità, schede prodotto, fiducia, carrello, checkout e email automatiche.
 - [Tracciamento delle conversioni con GA4, Tag Manager e Consent Mode v2](https://biviostudio.it/blog/tracciamento-conversioni-ga4-tag-manager-consent-mode): Come impostare correttamente il tracciamento delle conversioni con Google Analytics 4, Google Tag Manager e Consent Mode v2, evitando gli errori più comuni.
 - [Intelligenza artificiale in azienda: 6 attività da affidare subito all'AI](https://biviostudio.it/blog/intelligenza-artificiale-in-azienda-attivita-da-automatizzare): Sei usi concreti dell'intelligenza artificiale per PMI in marketing, vendita e assistenza clienti, con indicazioni su strumenti, limiti e privacy.
