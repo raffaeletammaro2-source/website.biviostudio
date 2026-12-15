@@ -7,7 +7,7 @@ ARTICLES_3 = [
 "title": "Quanto costa un social media manager al mese?",
 "seo": "Quanto costa un social media manager al mese? | bivio.studio",
 "desc": "Da 300 a 1.500 euro al mese per un freelance, da 2.000 in su per un'agenzia. Cosa comprende il prezzo, le spese escluse e come confrontare i preventivi.",
-"date": "2026-12-15", "read": 5,
+"date": "2026-12-15", "read": 6,
 "summary": [
   "Un freelance costa in genere da 300 a 1.500 euro al mese, un'agenzia da 2.000 euro in su (Cronoshare, gennaio 2026).",
   "Chi lavora a canale chiede spesso da 400 a 800 euro al mese per ogni profilo gestito (Money.it, maggio 2026).",
@@ -28,6 +28,12 @@ ARTICLES_3 = [
 <tr><td>Dipendente</td><td>Circa 27.500 euro lordi l'anno</td><td>Chi pubblica ogni giorno e ha lavoro per un ruolo fisso</td></tr>
 </tbody></table></div>
 <p class="fonte">Fonti: Cronoshare, 9 gennaio 2026, per la gestione mensile e l'agenzia. <a href="https://www.money.it/Quanto-guadagna-social-media-manager" target="_blank" rel="noopener">Money.it</a>, 21 maggio 2026, per canale, ore e stipendio.</p>
+<h2>E bivio.studio, quanto costa?</h2>
+<p>I 2.000 euro della tabella sono un dato di mercato, non il nostro listino. Però siamo sinceri: il nostro obiettivo è arrivarci. E anche superarli.</p>
+<p>Di certo non con tre post a settimana e un "Buon lunedì" con la foto del caffè. A quella cifra, il buongiorno dovremmo venire a dartelo di persona. Con i cornetti.</p>
+<p>Vogliamo arrivarci facendo crescere il lavoro insieme a te. Si parte da quello che ti serve oggi, spesso i social. Poi, quando i numeri lo giustificano, si aggiungono campagne, sito, e-commerce e gestione dei contatti. Il nostro compenso sale quando sale quello che ti facciamo guadagnare.</p>
+<p>Sta già succedendo: rinnovo dopo rinnovo, i nostri clienti scelgono di investire di più con noi, e lo fanno volentieri. Ci piacerebbe dire che è per la simpatia. In realtà hanno guardato i conti.</p>
+<p>Nessuna agenzia seria può garantirti un fatturato. Può però mostrarti ogni mese cosa ha prodotto il tuo investimento. Così, al momento del rinnovo, la domanda "quanto mi costa?" lascia il posto a una più interessante: "quanto mi è tornato indietro?".</p>
 <h2>Perché due preventivi per lo stesso lavoro sono così diversi</h2>
 <p>Di solito non descrivono lo stesso lavoro. Programmare dodici post con le foto che mandi tu richiede poche ore. Ideare dodici contenuti, girarli e montarli ne richiede molte di più.</p>
 <p>Il prezzo sale con cinque cose:</p>
