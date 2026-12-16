@@ -23,6 +23,7 @@ Contatti: tel. 081 185 22008, info@biviostudio.it. Area servita: tutta Italia.
 
 ## Blog
 
+- [Quanto costa un sito web per un'azienda?](https://biviostudio.it/blog/quanto-costa-un-sito-web): Da 500 a 2.000 euro per un sito vetrina, da 1.500 in su per un e-commerce. Le spese annuali, cosa cambia con l'AI e i rischi per la sicurezza.
 - [Quanto costa un social media manager al mese?](https://biviostudio.it/blog/quanto-costa-un-social-media-manager): Da 300 a 1.500 euro al mese per un freelance, da 2.000 in su per un'agenzia. Cosa comprende il prezzo, le spese escluse e come confrontare i preventivi.
 - [Come aumentare il tasso di conversione di un e-commerce: 9 interventi](https://biviostudio.it/blog/aumentare-tasso-conversione-ecommerce): Nove interventi pratici per aumentare il tasso di conversione di un e-commerce: velocità, schede prodotto, fiducia, carrello, checkout e email automatiche.
 - [Tracciamento delle conversioni con GA4, Tag Manager e Consent Mode v2](https://biviostudio.it/blog/tracciamento-conversioni-ga4-tag-manager-consent-mode): Come impostare correttamente il tracciamento delle conversioni con Google Analytics 4, Google Tag Manager e Consent Mode v2, evitando gli errori più comuni.
