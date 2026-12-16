@@ -226,6 +226,7 @@ ARTICLES_1 = [
 </ul>
 <h2>Come migliorare una landing page esistente</h2>
 <p>Parti dai dati: quante persone arrivano, quante compilano, dove abbandonano. Strumenti come le registrazioni delle sessioni e le mappe di calore mostrano dove si ferma l'attenzione. Poi testa una modifica alla volta: titolo, ordine delle sezioni, lunghezza del modulo, testo del pulsante. Piccole modifiche nella parte alta della pagina hanno spesso l'impatto maggiore.</p>
+<p>Se stai valutando se ti serve una sola pagina o un sito completo, qui trovi <a href="quanto-costa-un-sito-web.html">quanto costa un sito web</a> e cosa controllare nel preventivo.</p>
 """,
 "faq": [
   ("Quanto deve essere lunga una landing page?", "Dipende dal prezzo e dalla complessità dell'offerta. Per un'iscrizione gratuita basta una pagina breve; per un servizio costoso servono più spiegazioni, prove e risposte alle obiezioni."),
