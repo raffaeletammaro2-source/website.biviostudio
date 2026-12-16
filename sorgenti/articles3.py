@@ -6,13 +6,14 @@ ARTICLES_3 = [
 "service": "sviluppo-siti-web",
 "title": "Quanto costa un sito web per un'azienda?",
 "seo": "Quanto costa un sito web per un'azienda? | bivio.studio",
-"desc": "Da 500 a 2.000 euro per un sito vetrina, da 1.500 in su per un e-commerce. Cosa fa salire il prezzo, le spese ogni anno e come leggere un preventivo.",
-"date": "2026-12-16", "read": 6,
+"desc": "Da 500 a 2.000 euro per un sito vetrina, da 1.500 in su per un e-commerce. Le spese annuali, cosa cambia con l'AI e i rischi per la sicurezza.",
+"date": "2026-12-16", "read": 7,
 "summary": [
   "Un sito vetrina costa in genere da 500 a 2.000 euro, un e-commerce da 1.500 a oltre 4.000 euro (Cronoshare, gennaio 2026).",
   "Un progetto aziendale complesso può andare da 6.000 a 20.000 euro o più (Cronoshare, gennaio 2026).",
   "Ogni anno si pagano dominio e hosting: su Aruba il piano WordPress base si rinnova a 49,99 euro più IVA, dominio incluso (dicembre 2026).",
-  "Testi, foto, privacy e aggiornamenti sono le voci da cercare nel preventivo prima di firmare.",
+  "Con l'AI si crea un sito in pochi minuti, ma a ottobre 2026 il 38% delle prove di codice scritto dall'AI conteneva una vulnerabilità (Veracode).",
+  "Se il sito raccoglie dati sensibili o pagamenti, serve chi sa leggere e controllare il codice.",
 ],
 "body": """
 <p>Un sito web vetrina costa in genere tra 500 e 2.000 euro, mentre un e-commerce parte da circa 1.500 euro e può superare i 4.000, secondo le stime pubblicate da <a href="https://www.cronoshare.it/quanto-costa/sviluppare-pagine-web" target="_blank" rel="noopener">Cronoshare</a> a gennaio 2026. A spostare la cifra sono soprattutto il numero di pagine, le funzioni richieste e chi prepara testi e foto.</p>
@@ -55,9 +56,23 @@ ARTICLES_3 = [
 <p>Il <a href="https://www.garanteprivacy.it/faq/cookie" target="_blank" rel="noopener">Garante privacy</a> spiega che per i soli cookie tecnici il consenso non serve, ma l'informativa sì. Se il sito usa strumenti di profilazione, come quelli per la pubblicità, il consenso va chiesto prima. Fatti dire chi configura il banner e chi lo tiene aggiornato.</p>
 <h3>Proprietà e accessi</h3>
 <p>Dominio, hosting e pannello di gestione devono essere intestati a te o almeno accessibili. Se un giorno cambi fornitore, il sito deve poter venire via con te.</p>
-<h2>Il nostro parere</h2>
-<p>Con 1.000 euro faremmo poche pagine scritte bene, con un modulo che funziona e un numero di telefono che si vede. Le animazioni possono aspettare. Spenderemmo di più solo con un motivo preciso: campagne da sostenere, un catalogo da vendere, richieste da smistare ogni giorno.</p>
-<p>Se l'obiettivo è lanciare una sola offerta, può bastare una <a href="landing-page-che-converte-struttura-ed-errori.html">landing page</a>. Se invece i clienti ti confrontano con altre aziende prima di chiamare, serve un sito completo.</p>
+<h2>Con l'AI un sito costa meno?</h2>
+<p>Può costare molto meno. Oggi basta descrivere a uno strumento di intelligenza artificiale cosa fa la tua azienda e in pochi minuti hai una pagina pronta, con testi e immagini. Ci aspettiamo che i prezzi dei siti più semplici scendano parecchio.</p>
+<p>C'è però un rovescio. Se pubblicare un sito diventa facile per te, lo diventa anche per tutti i tuoi concorrenti. Più siti simili ci sono, più è difficile farsi trovare e ricordare. La parte che si paga si sposta: meno ore per costruire le pagine, più competenza per farle funzionare.</p>
+<h2>Il nostro parere: prima deve funzionare, poi essere bello</h2>
+<p>Una bella grafica ormai la ottengono tutti. A fare la differenza è il lavoro che si vede meno. Un sito utile a un'azienda deve:</p>
+<ul>
+<li>convertire, cioè portare chi visita a chiamare, scrivere o comprare;</li>
+<li><a href="tracciamento-conversioni-ga4-tag-manager-consent-mode.html">tracciare le azioni importanti</a>, nel rispetto del consenso, così sai da dove arrivano i clienti;</li>
+<li>farsi leggere bene da Google e dagli assistenti AI come ChatGPT e Gemini;</li>
+<li>proteggere i dati di chi lo usa.</li>
+</ul>
+<p>L'AI può aiutare in ognuno di questi punti. Serve però qualcuno che sappia cosa chiederle e, soprattutto, che si accorga quando sbaglia. Se ti basta lanciare una sola offerta, puoi partire da una <a href="landing-page-che-converte-struttura-ed-errori.html">landing page</a>.</p>
+<h2>Dati e pagamenti: a chi non affidare il tuo sito</h2>
+<p>Qui il consiglio è netto. Se il sito raccoglie dati sensibili o incassa pagamenti, non farlo creare da chi non ha mai programmato e non saprebbe leggere il codice che sta pubblicando. Magari spendi poche centinaia di euro, ma rischi una piattaforma con la porta aperta. E per entrare da una porta aperta non serve un hacker: basta un ragazzino curioso.</p>
+<p>I numeri invitano alla prudenza. Nei test di <a href="https://www.veracode.com/press-release/veracode-finds-first-meaningful-gain-in-ai-code-security-since-2025-as-average-pass-rate-hits-62" target="_blank" rel="noopener">Veracode</a>, società che vende servizi di sicurezza, a ottobre 2026 il 38% delle prove di programmazione affidate all'AI conteneva una vulnerabilità. A febbraio 2026 <a href="https://www.theregister.com/2026/02/27/lovable_app_vulnerabilities" target="_blank" rel="noopener">The Register</a> ha raccontato il caso di un'app costruita con l'AI: secondo il ricercatore che l'ha analizzata, aveva 16 falle ed esponeva i dati di oltre 18.000 persone.</p>
+<p>Il problema è che un sito vulnerabile sembra identico a uno sicuro. Il modulo si invia, il pagamento passa, nessuno nota niente. Se poi i dati escono, la responsabilità è anche tua: il <a href="https://www.garanteprivacy.it/data-breach" target="_blank" rel="noopener">Garante privacy</a> prevede che il titolare notifichi la violazione, ove possibile, entro 72 ore, salvo che il rischio per le persone sia improbabile.</p>
+<p>Usare l'AI va benissimo, la usano anche i programmatori esperti. Chiedi solo chi controlla il codice, chi installa gli aggiornamenti e chi risponde se qualcosa va storto. Per i pagamenti, pretendi un servizio conosciuto, così i numeri delle carte non passano dal tuo sito.</p>
 <h2>Cosa chiedere prima di firmare</h2>
 <ol>
 <li>Quante pagine sono comprese e quante revisioni?</li>
@@ -66,13 +81,15 @@ ARTICLES_3 = [
 <li>Potrò modificare il sito da solo?</li>
 <li>Dominio e accessi saranno intestati a me?</li>
 <li>Come saprò quante richieste arrivano dal sito?</li>
+<li>Chi controlla la sicurezza, prima e dopo la pubblicazione?</li>
 </ol>
-<p>Porta le stesse sei domande a ogni fornitore e confronta le risposte, prima ancora dei prezzi. Come lavoriamo noi, dai testi al lancio, è spiegato nella pagina su <a href="../servizi/sviluppo-siti-web.html">siti web e landing page</a>.</p>
+<p>Porta le stesse sette domande a ogni fornitore e confronta le risposte, prima ancora dei prezzi. Come lavoriamo noi, dai testi al lancio, è spiegato nella pagina su <a href="../servizi/sviluppo-siti-web.html">siti web e landing page</a>.</p>
 <p class="fonte">Come è nato questo articolo: i prezzi vengono dalle fonti indicate, consultate il 16 dicembre 2026, e non sono il listino di bivio.studio. Il testo è stato scritto con l'aiuto dell'intelligenza artificiale e riletto da bivio.studio.</p>
 """,
 "faq": [
   ("Quanto costa un web designer all'ora?", "Da 20 a 80 euro l'ora in Italia, secondo Cronoshare (gennaio 2026). Per un sito intero si concorda più spesso un prezzo fisso a progetto."),
   ("Si può avere un sito web gratis?", "Sì, molte piattaforme hanno una versione gratuita. Per pubblicare con un dominio tuo e usare le funzioni avanzate di solito serve un piano a pagamento."),
+  ("Posso creare il sito della mia azienda con l'AI?", "Sì, per una pagina di presentazione può bastare. Se raccogli dati sensibili o pagamenti, fai controllare il codice a un programmatore prima di pubblicare."),
   ("Quanto tempo serve per fare un sito aziendale?", "Noi indichiamo in genere una o due settimane per una landing page e da quattro a otto settimane per un sito con più pagine. Molto dipende da quando sono pronti testi e foto."),
 ],
 },
