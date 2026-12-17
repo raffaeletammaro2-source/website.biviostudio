@@ -143,6 +143,7 @@ ARTICLES_2 = [
 <p>Raddoppiare il budget da un giorno all'altro su una campagna che funziona spesso peggiora i risultati. Si scala gradualmente, oppure si duplica la campagna vincente e si allarga il pubblico, monitorando il costo per risultato.</p>
 <h2>Da dove partire</h2>
 <p>Se le campagne non rendono, controlla in quest'ordine: tracciamento, obiettivo, struttura, creatività, pagina di destinazione. Nella maggior parte dei casi il collo di bottiglia si trova in uno di questi cinque punti, e correggerlo vale più di qualsiasi impostazione avanzata.</p>
+<p>Se invece le inserzioni si sono fermate di colpo, il problema può essere un altro: ecco cosa fare con un <a href="account-pubblicitario-meta-con-restrizioni.html">account pubblicitario Meta con restrizioni</a>.</p>
 """,
 "faq": [
   ("Quanto tempo serve per valutare una campagna Meta Ads?", "Serve un numero sufficiente di risultati per uscire dalla fase di apprendimento. In genere si valuta dopo almeno una o due settimane, in base a budget e volume di conversioni."),

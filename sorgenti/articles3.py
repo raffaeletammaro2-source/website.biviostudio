@@ -2,6 +2,87 @@
 # Articoli dal 15/12/2026 in poi. Il più recente in alto.
 ARTICLES_3 = [
 {
+"slug": "account-pubblicitario-meta-con-restrizioni",
+"service": "meta-ads",
+"title": "Account pubblicitario Meta con restrizioni: cosa fare?",
+"seo": "Account pubblicitario Meta con restrizioni: cosa fare?",
+"desc": "Account pubblicitario Meta bloccato? Dove chiedere il controllo, perché servono in genere 48 ore, cosa succede dopo 6 mesi e quali errori evitare.",
+"date": "2026-12-17", "read": 6,
+"summary": [
+  "Il controllo si chiede dalla Home dell'assistenza per le aziende di Meta, e può farlo solo un amministratore dell'account.",
+  "Meta risponde in genere in 48 ore, a volte di più. I controlli disponibili sono limitati.",
+  "Se il blocco nasce da un pagamento non riuscito, di solito basta saldare l'importo dovuto.",
+  "Dopo 6 mesi un account disabilitato per violazione e non ripristinato non si recupera più.",
+  "Aprire nuovi account per ripetere le stesse violazioni può portare altre restrizioni.",
+],
+"body": """
+<p>Se il tuo account pubblicitario Meta ha delle restrizioni, apri la Home dell'assistenza per le aziende, seleziona l'account e premi "Richiedi controllo": Meta risponde in genere entro 48 ore, come spiega il suo <a href="https://www.facebook.com/business/help/530209463124901" target="_blank" rel="noopener">Centro assistenza</a>. Prima, però, leggi il motivo del blocco. Un pagamento saltato e una violazione delle regole si risolvono in modi diversi.</p>
+<h2>Cosa significa "account con restrizioni"</h2>
+<p>Una restrizione è un limite che Meta mette alla tua possibilità di fare pubblicità. Può essere leggera, come un tetto alla spesa giornaliera, oppure totale. Nel caso peggiore l'account pubblicitario viene disabilitato insieme alle sue inserzioni.</p>
+<p>Il blocco può colpire quattro cose: il portfolio business, l'account pubblicitario, la Pagina Facebook o il profilo personale di chi gestisce le campagne. Capire quale delle quattro è ferma ti evita di chiedere il controllo per quella sbagliata.</p>
+<h2>Perché Meta blocca un account pubblicitario</h2>
+<p>Ecco i motivi indicati da Meta nella pagina sulle <a href="https://www.facebook.com/business/help/975570072950669" target="_blank" rel="noopener">restrizioni pubblicitarie</a> e in quella sui pagamenti, con la prima mossa per ognuno.</p>
+<div class="tab"><table>
+<thead><tr><th scope="col">Motivo</th><th scope="col">Cosa vedi</th><th scope="col">Prima mossa</th></tr></thead>
+<tbody>
+<tr><td>Pagamento non riuscito</td><td>Inserzioni in pausa, saldo da pagare</td><td>Salda l'importo in Fatturazione e pagamenti</td></tr>
+<tr><td>Violazione delle normative</td><td>Account disabilitato, inserzioni rifiutate</td><td>Leggi la regola, poi chiedi il controllo</td></tr>
+<tr><td>Attività insolita</td><td>Spesa limitata, funzioni tolte</td><td>Segui i passaggi di verifica proposti</td></tr>
+<tr><td>Sospetto accesso di estranei</td><td>Limiti temporanei, richiesta di protezione</td><td>Metti in sicurezza gli accessi</td></tr>
+<tr><td>Autenticazione a due fattori mancante</td><td>Limiti alla pubblicità</td><td>Attivala per chi gestisce l'account</td></tr>
+</tbody></table></div>
+<p class="fonte">Fonte: Centro assistenza per le aziende di Meta, pagine consultate il 17 dicembre 2026. La colonna "Cosa vedi" è una sintesi: i messaggi possono cambiare da un account all'altro.</p>
+<h2>Come richiedere il controllo, passo per passo</h2>
+<ol>
+<li>Da computer, entra nella <a href="https://www.facebook.com/business-support-home" target="_blank" rel="noopener">Home dell'assistenza per le aziende</a>.</li>
+<li>Nel menu a sinistra apri "Panoramica stato account".</li>
+<li>Seleziona l'account con restrizioni e leggi il motivo.</li>
+<li>Vai alla sezione "Cosa puoi fare" e scegli "Richiedi controllo".</li>
+<li>Completa i passaggi sullo schermo. Meta può chiederti di confermare l'identità o di proteggere l'account.</li>
+</ol>
+<p>Serve il ruolo di amministratore. Se le campagne le segue un fornitore e l'amministratore sei tu, tocca a te premere il pulsante.</p>
+<p>Non avere fretta di inviare. Meta scrive che i controlli si possono chiedere un numero limitato di volte e che, a riesame concluso, la decisione è definitiva. Prima salva le schermate del messaggio, rileggi gli annunci rifiutati e controlla la pagina a cui portano.</p>
+<h2>Quanto tempo ci vuole per riavere l'account</h2>
+<p>In genere 48 ore, ma Meta avvisa che può volerci di più. Se la richiesta viene accolta, le inserzioni pubblicate prima del blocco restano ferme: vanno riattivate a mano in Gestione inserzioni. È un dettaglio facile da perdere, e si rischia di aspettare giorni davanti a campagne spente.</p>
+<p>C'è poi una scadenza da segnare sul calendario. Se l'account è disabilitato per una violazione e per 6 mesi non può essere ripristinato, <a href="https://www.facebook.com/business/help/422289316306981" target="_blank" rel="noopener">secondo Meta</a> non si recupera più. In certi casi la chiusura definitiva può arrivare anche prima.</p>
+<h2>Se il problema è un pagamento</h2>
+<p>È il caso più semplice. Quando la carta non funziona, Meta mette in pausa le inserzioni e disabilita l'account <a href="https://www.facebook.com/business/help/268196136699959" target="_blank" rel="noopener">finché non saldi l'importo dovuto</a>. Vai in "Fatturazione e pagamenti", scegli l'account, apri "Metodi di pagamento" e premi "Paga ora".</p>
+<p>Se le inserzioni restano ferme anche dopo il pagamento, guarda il limite di spesa giornaliero: potresti averlo raggiunto. Controlla anche scadenza, fondi e acquisti online abilitati sulla carta.</p>
+<h2>Gli errori che peggiorano la situazione</h2>
+<h3>Aprire un altro account e ripartire</h3>
+<p>È la tentazione più comune. Meta cita proprio questo tra gli <a href="https://www.facebook.com/business/help/3858246497787265" target="_blank" rel="noopener">esempi di elusione</a>: creare nuovi account pubblicitari con l'intento di ripetere le violazioni dopo un blocco. La restrizione può allargarsi al portfolio, alla Pagina e al profilo personale.</p>
+<h3>Comprare o affittare un account</h3>
+<p>Gli <a href="https://transparency.meta.com/it-it/policies/ad-standards/" target="_blank" rel="noopener">Standard pubblicitari</a> vietano di vendere, noleggiare, acquistare o scambiare gli accessi alle risorse business. Chi ti offre un account "già pronto" ti sta vendendo un secondo problema.</p>
+<h3>Affidarsi a chi promette lo sblocco garantito</h3>
+<p>La decisione spetta a Meta. Nessuno può garantirla dall'esterno, e per "aiutarti" non serve mai la tua password.</p>
+<h2>Se Meta conferma il blocco</h2>
+<p>In Europa hai qualche strumento in più. Il <a href="https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32022R2065" target="_blank" rel="noopener">regolamento sui servizi digitali</a> (articolo 20) obbliga le piattaforme ad accettare reclami gratuiti per almeno sei mesi, anche contro la sospensione di un account decisa per contenuti illegali o contrari alle condizioni. La risposta non può arrivare solo da un sistema automatico.</p>
+<p>L'articolo 21 permette anche di rivolgersi a un organismo indipendente certificato. La <a href="https://digital-strategy.ec.europa.eu/it/policies/dsa-out-court-dispute-settlement" target="_blank" rel="noopener">Commissione europea</a> ne pubblica l'elenco: Appeals Centre Europe e User Rights, per esempio, trattano casi su Facebook e Instagram e lavorano anche in italiano. Per chi fa ricorso il servizio è di norma gratuito o a basso costo, ma la decisione non è vincolante.</p>
+<p>Prima di procedere chiedi all'organismo se accetta il tuo caso, perché un account pubblicitario può avere regole diverse da un post rimosso. Se il danno economico è serio, parlane con un avvocato.</p>
+<h2>Come ridurre il rischio di un nuovo blocco</h2>
+<ul>
+<li>Attiva l'autenticazione a due fattori per tutti quelli che hanno accesso.</li>
+<li>Tieni almeno due amministratori di fiducia: se il profilo di uno si blocca, l'altro può intervenire.</li>
+<li>Aggiungi un secondo metodo di pagamento valido.</li>
+<li>Togli gli accessi a ex collaboratori e strumenti che non usi più.</li>
+<li>Se un annuncio viene rifiutato, correggilo. Ripubblicarlo uguale accumula violazioni.</li>
+<li>Controlla che la pagina di destinazione mantenga quello che l'annuncio promette.</li>
+</ul>
+<h2>Il nostro parere</h2>
+<p>Un'azienda che riceve clienti da un solo canale è fragile. Un blocco di pochi giorni, sotto Natale o durante un lancio, può pesare più di una campagna sbagliata. Per questo portfolio, Pagina e account devono essere intestati all'azienda, mai al fornitore, e i contatti raccolti devono stare in un posto tuo, come un <a href="crm-per-piccole-imprese-come-sceglierlo.html">CRM</a>.</p>
+<p>Vale meno per chi ha appena iniziato e spende poco: aprire tre canali insieme per paura di un blocco disperde tempo e budget. In quel caso bastano accessi in ordine e una lista contatti aggiornata.</p>
+<h2>Da dove ripartire dopo lo sblocco</h2>
+<p>Riattiva poche inserzioni alla volta, cominciando da quelle mai rifiutate. Verifica che il <a href="pixel-meta-api-conversioni-guida.html">Pixel e l'API Conversioni</a> registrino ancora i risultati, poi guarda i costi per qualche giorno. Se le campagne rendevano poco già prima, parti dagli <a href="campagne-meta-ads-non-funzionano-errori.html">8 errori più comuni nelle Meta Ads</a>. Come gestiamo noi account e campagne è spiegato nella pagina <a href="../servizi/meta-ads.html">Meta Ads</a>.</p>
+<p class="fonte">Come è nato questo articolo: regole e tempi vengono dalle pagine ufficiali di Meta e dell'Unione europea, consultate il 17 dicembre 2026. Meta può cambiarle, quindi fa fede quello che leggi nel tuo account. Il testo è stato scritto con l'aiuto dell'intelligenza artificiale e riletto da bivio.studio.</p>
+""",
+"faq": [
+  ("Perché non vedo il pulsante \"Richiedi controllo\"?", "Controlla prima di avere il ruolo di amministratore. Se ce l'hai, segui gli altri passaggi indicati in \"Cosa puoi fare\": a volte Meta chiede di confermare l'identità o proteggere l'account. I controlli disponibili sono comunque limitati."),
+  ("Se il mio profilo personale è bloccato, i colleghi possono fare pubblicità?", "Secondo Meta gli altri membri del portfolio, dell'account o della Pagina potrebbero ancora riuscirci. Gli account in cui sei l'unica persona collegata possono invece essere disabilitati."),
+  ("Le inserzioni ripartono da sole dopo lo sblocco?", "No, quelle pubblicate prima della restrizione vanno riattivate a mano in Gestione inserzioni."),
+  ("Un'inserzione rifiutata blocca l'account?", "Un singolo rifiuto di solito si corregge modificando l'annuncio. Le restrizioni arrivano con violazioni ripetute o gravi."),
+],
+},
+{
 "slug": "quanto-costa-un-sito-web",
 "service": "sviluppo-siti-web",
 "title": "Quanto costa un sito web per un'azienda?",
