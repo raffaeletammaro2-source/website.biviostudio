@@ -7,7 +7,7 @@ ARTICLES_3 = [
 "title": "Account pubblicitario Meta con restrizioni: cosa fare?",
 "seo": "Account pubblicitario Meta con restrizioni: cosa fare?",
 "desc": "Account pubblicitario Meta bloccato? Dove chiedere il controllo, perché servono in genere 48 ore, cosa succede dopo 6 mesi e quali errori evitare.",
-"date": "2026-12-17", "read": 6,
+"date": "2026-12-18", "read": 6,
 "summary": [
   "Il controllo si chiede dalla Home dell'assistenza per le aziende di Meta, e può farlo solo un amministratore dell'account.",
   "Meta risponde in genere in 48 ore, a volte di più. I controlli disponibili sono limitati.",
