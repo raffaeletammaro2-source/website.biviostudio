@@ -2,6 +2,80 @@
 # Articoli dal 15/12/2026 in poi. Il più recente in alto.
 ARTICLES_3 = [
 {
+"slug": "tiktok-shop-italia-come-vendere",
+"service": "ecommerce",
+"title": "TikTok Shop in Italia: come vendere con la tua azienda?",
+"seo": "TikTok Shop in Italia: come vendere con la tua azienda?",
+"desc": "Commissione del 9%, documenti per aprire il negozio e quando conviene. Come funziona il Seller Center di TikTok Shop per le aziende italiane.",
+"date": "2026-12-30", "read": 6,
+"summary": [
+  "TikTok Shop permette di vendere dentro TikTok: il cliente compra dal video, dalla diretta o dalla vetrina senza uscire dall'app.",
+  "Il negozio si apre dal Seller Center. In Italia ditte individuali e società devono avere la partita IVA.",
+  "Dall'8 gennaio 2026 la commissione standard è del 9% dell'ordine, IVA compresa. Per alcune categorie di elettronica scende al 7% (TikTok Shop).",
+  "Chi apre il primo negozio nell'Unione europea può avere il 4% per 60 giorni, completando una missione nel Seller Center.",
+  "Alla commissione si sommano le percentuali dei creator affiliati, le spedizioni, i resi e i contenuti da produrre.",
+],
+"body": """
+<p>Per vendere su TikTok Shop con la tua azienda apri un negozio dal Seller Center italiano, superi la verifica dei documenti e paghi una commissione del 9% su ogni ordine, IVA compresa, come indica la <a href="https://seller-it.tiktok.com/university/essay?knowledge_id=1743723416618774&amp;lang=it-IT" target="_blank" rel="noopener">politica delle commissioni di TikTok Shop</a>. Non c'è canone. Molti di quelli che cercano "TikTok Shop" vogliono comprare: questa guida è per chi vuole vendere, e spiega requisiti, costi e quando conviene davvero.</p>
+<h2>Come funziona TikTok Shop</h2>
+<p>TikTok Shop porta il negozio dentro l'app. Il cliente vede un prodotto in un video o in una diretta, tocca il link e paga senza uscire da TikTok. Ogni negozio ha anche una vetrina con il suo catalogo.</p>
+<p>C'è poi il programma di affiliazione. I creator possono inserire i tuoi prodotti nei loro video e nelle loro dirette e ricevere una percentuale su ogni vendita, che decidi tu. Per molte aziende è il modo più rapido di farsi vedere senza un pubblico proprio.</p>
+<h2>Chi può aprire un negozio in Italia</h2>
+<p>Il <a href="https://seller.tiktok.com/it" target="_blank" rel="noopener">Seller Center italiano</a> prevede quattro tipi di venditore: ditta individuale, venditore individuale, azienda privata e azienda quotata. Ditte individuali e società devono avere la partita IVA. Chi vende come persona fisica, senza un'impresa registrata, usa il codice fiscale.</p>
+<p>Per un'azienda la registrazione chiede, secondo la guida all'onboarding di TikTok Shop:</p>
+<ul>
+<li>nome, numero di iscrizione al registro delle imprese e indirizzo della società;</li>
+<li>partita IVA, scritta esattamente come nei documenti ufficiali;</li>
+<li>verifica dell'identità del rappresentante e una prova di domicilio di meno di tre mesi;</li>
+<li>un conto presso una banca dell'Unione europea.</li>
+</ul>
+<p>Dopo l'approvazione devi confermare l'indirizzo del magazzino, impostare spedizioni e pagamenti, pubblicare almeno un prodotto e collegare un account TikTok ufficiale. Solo allora puoi iniziare a vendere.</p>
+<h2>Quanto costa vendere su TikTok Shop</h2>
+<div class="tab"><table>
+<thead><tr><th scope="col">Voce</th><th scope="col">Quanto</th><th scope="col">Da sapere</th></tr></thead>
+<tbody>
+<tr><td>Commissione standard</td><td>9% dell'ordine</td><td>IVA compresa, dall'8 gennaio 2026. Prima era il 5%</td></tr>
+<tr><td>Elettronica e alcuni dispositivi beauty</td><td>7%</td><td>Solo per le categorie indicate da TikTok Shop</td></tr>
+<tr><td>Nuovi venditori, primo negozio nell'UE</td><td>4% per 60 giorni</td><td>Missione da accettare entro 15 giorni, con 5 prodotti disponibili</td></tr>
+<tr><td>Creator affiliati</td><td>La percentuale che scegli</td><td>Si aggiunge alla commissione</td></tr>
+</tbody></table></div>
+<p class="fonte">Fonti: TikTok Shop, <a href="https://seller-it.tiktok.com/university/essay?knowledge_id=4749658930186005&amp;lang=it-IT" target="_blank" rel="noopener">tassi di commissione per categoria</a> e politica delle commissioni UE, pagine consultate il 22 dicembre 2026.</p>
+<p>La commissione si calcola sul totale pagato dal cliente, spedizione compresa, meno gli eventuali rimborsi. Su un ordine da 40 euro, per esempio, sono 3,60 euro. Se il cliente restituisce l'ordine intero, la commissione ti viene rimborsata. Le percentuali sono cambiate più volte: prima di fissare i prezzi controlla quelle in vigore nel tuo Seller Center.</p>
+<h2>Le spese oltre alla commissione</h2>
+<ul>
+<li>le spedizioni e gli imballi, che su prodotti economici pesano molto;</li>
+<li>i resi, da mettere in conto per categorie come abbigliamento e accessori;</li>
+<li>i video e le dirette, perché senza contenuti il negozio non si vede;</li>
+<li>la percentuale ai creator, se usi l'affiliazione;</li>
+<li>la pubblicità, se vuoi spingere i prodotti oltre il pubblico che già ti segue;</li>
+<li>il tempo per gestire ordini, messaggi e recensioni ogni giorno.</li>
+</ul>
+<p>Il Seller Center italiano parla anche di incentivi fino a 300 euro per i nuovi venditori. Leggi bene le condizioni: aiutano a partire, ma non cambiano i conti dei mesi successivi.</p>
+<h2>Quando conviene</h2>
+<p>TikTok Shop funziona meglio con prodotti che si capiscono in pochi secondi di video: si vedono, si provano, mostrano un prima e un dopo. Rende con prezzi da acquisto d'impulso e margini che reggono il 9% più la quota dei creator. E serve qualcuno che produca contenuti con costanza, perché qui si vende soprattutto guardando.</p>
+<p>Conviene meno per prodotti costosi o complessi, che richiedono una consulenza prima dell'acquisto, e per chi non ha magazzino e spedizioni rapide. Se il tuo pubblico compra soprattutto da computer o in negozio, il guadagno sarà piccolo rispetto allo sforzo.</p>
+<h2>Il nostro parere</h2>
+<p>Partiremmo con pochi prodotti, scelti tra quelli che già vendono bene e si mostrano bene in video. Per ognuno calcoleremmo il margine dopo commissione, quota del creator, spedizione e resi, prima di vendere il primo pezzo. Terremmo poi il proprio sito come base: lì restano i dati dei clienti e il rapporto con loro. TikTok Shop si aggiunge, non sostituisce. Vale per chi vende prodotti di consumo. Per chi vende alle aziende o offre servizi, le energie rendono di più altrove.</p>
+<h2>Come partire</h2>
+<ol>
+<li>Scegli da 5 a 10 prodotti con buon margine e facili da mostrare.</li>
+<li>Calcola il margine per ordine con tutte le voci della tabella.</li>
+<li>Prepara i documenti e apri il negozio dal Seller Center.</li>
+<li>Se sei al primo negozio nell'UE, accetta la missione per la commissione ridotta.</li>
+<li>Pubblica video ogni settimana e prova l'affiliazione con pochi creator.</li>
+<li>Dopo un mese guarda vendite, resi e margine reale, poi decidi se allargare.</li>
+</ol>
+<p>Per i video che funzionano c'è la guida ai <a href="contenuti-ugc-cosa-sono-come-usarli-ads.html">contenuti UGC</a> e quella sulla <a href="reel-aziendali-struttura-video-che-trattiene.html">struttura dei reel aziendali</a>. Se il negozio principale è ancora da costruire, parti da <a href="shopify-o-woocommerce-quale-scegliere.html">Shopify o WooCommerce</a>. Cosa facciamo noi lo trovi nella pagina sull'<a href="../servizi/ecommerce.html">e-commerce</a>.</p>
+<p class="fonte">Come è nato questo articolo: commissioni e requisiti vengono dalle pagine ufficiali di TikTok Shop indicate, consultate il 22 dicembre 2026. Il testo è stato scritto con l'aiuto dell'intelligenza artificiale e riletto da bivio.studio.</p>
+""",
+"faq": [
+  ("Si può vendere su TikTok Shop senza partita IVA?", "Sì, come venditore individuale con il codice fiscale, se non hai un'impresa registrata. Ditte individuali e società devono invece avere la partita IVA."),
+  ("Quanto prende TikTok su ogni vendita?", "Il 9% del totale pagato dal cliente, spedizione e IVA comprese, dall'8 gennaio 2026. Per alcune categorie di elettronica il 7%."),
+  ("Si paga un abbonamento per aprire il negozio?", "No. TikTok Shop non chiede un canone: guadagna con la commissione sugli ordini."),
+  ("Devo avere molti follower per vendere?", "No. Con il programma di affiliazione i creator possono mostrare i tuoi prodotti ai loro follower in cambio di una percentuale sulle vendite."),
+],
+},
+{
 "slug": "account-pubblicitario-meta-con-restrizioni",
 "service": "meta-ads",
 "title": "Account pubblicitario Meta con restrizioni: cosa fare?",
