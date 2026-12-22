@@ -203,7 +203,7 @@ ARTICLES_2 = [
   "YouTube e Demand Gen servono a creare domanda e fare remarketing.",
 ],
 "body": """
-<p>Google Ads offre diversi tipi di campagna, ognuno pensato per un obiettivo e un momento diverso del percorso d'acquisto. Scegliere quello sbagliato è uno dei motivi più comuni per cui il budget non rende. Ecco come orientarsi.</p>
+<p>Google Ads offre diversi tipi di campagna, ognuno pensato per un obiettivo e un momento diverso del percorso d'acquisto. Scegliere quello sbagliato è uno dei motivi più comuni per cui il budget non rende. Se vuoi prima capire quanto mettere a budget, leggi <a href="quanto-costa-google-ads-al-mese.html">quanto costa Google Ads al mese</a>. Ecco come orientarsi.</p>
 <h2>Campagne sulla rete di ricerca (Search)</h2>
 <p>Mostrano annunci testuali nei risultati di Google quando qualcuno cerca parole chiave legate alla tua offerta. Sono le campagne con l'intento più alto: chi cerca "commercialista per partite IVA a Torino" ha un bisogno preciso e immediato.</p>
 <p><strong>Ideali per</strong>: servizi locali, professionisti, B2B, prodotti con ricerche specifiche.</p>
