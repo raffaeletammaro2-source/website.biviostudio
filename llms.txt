@@ -23,6 +23,7 @@ Contatti: tel. 081 185 22008, info@biviostudio.it. Area servita: tutta Italia.
 
 ## Blog
 
+- [WhatsApp Business API: quanto costa e quando serve un chatbot?](https://biviostudio.it/blog/whatsapp-business-api-quanto-costa): L'app è gratis, l'API si paga a messaggio: in Italia da 0,0248 a 0,0658 euro. Cosa è cambiato nel 2026 e quando un chatbot vale la spesa.
 - [Account pubblicitario Meta con restrizioni: cosa fare?](https://biviostudio.it/blog/account-pubblicitario-meta-con-restrizioni): Account pubblicitario Meta bloccato? Dove chiedere il controllo, perché servono in genere 48 ore, cosa succede dopo 6 mesi e quali errori evitare.
 - [Quanto costa un sito web per un'azienda?](https://biviostudio.it/blog/quanto-costa-un-sito-web): Da 500 a 2.000 euro per un sito vetrina, da 1.500 in su per un e-commerce. Le spese annuali, cosa cambia con l'AI e i rischi per la sicurezza.
 - [Quanto costa un social media manager al mese?](https://biviostudio.it/blog/quanto-costa-un-social-media-manager): Da 300 a 1.500 euro al mese per un freelance, da 2.000 in su per un'agenzia. Cosa comprende il prezzo, le spese escluse e come confrontare i preventivi.

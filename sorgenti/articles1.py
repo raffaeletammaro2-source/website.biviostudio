@@ -64,7 +64,7 @@ ARTICLES_1 = [
 "body": """
 <p>Molte aziende hanno provato ChatGPT o strumenti simili, ma pochi li hanno inseriti nei processi quotidiani. La differenza tra uso occasionale e vantaggio reale sta nel collegare l'intelligenza artificiale ai flussi di lavoro esistenti, su attività precise. Ecco sei casi d'uso che funzionano bene nelle PMI.</p>
 <h2>1. Prima risposta ai clienti su sito e WhatsApp</h2>
-<p>Un assistente AI addestrato su listini, orari, servizi e domande frequenti può rispondere in qualsiasi momento, anche di notte e nei weekend. Quando la richiesta è complessa raccoglie i dati principali e la passa a una persona. Il cliente riceve una risposta immediata e il team trova la richiesta già organizzata.</p>
+<p>Un assistente AI addestrato su listini, orari, servizi e domande frequenti può rispondere in qualsiasi momento, anche di notte e nei weekend. Quando la richiesta è complessa raccoglie i dati principali e la passa a una persona. Il cliente riceve una risposta immediata e il team trova la richiesta già organizzata. Se pensi di farlo su WhatsApp, guarda prima <a href="whatsapp-business-api-quanto-costa.html">quanto costa la WhatsApp Business API</a>.</p>
 <h2>2. Qualifica dei contatti in entrata</h2>
 <p>L'AI può leggere il messaggio lasciato in un modulo o in una email, capire di cosa ha bisogno il contatto, stimare quanto è in target e assegnarlo al commerciale giusto con una priorità. Così chi vende si concentra sulle richieste con più probabilità di chiudersi.</p>
 <h2>3. Bozze di contenuti per social, blog e newsletter</h2>
