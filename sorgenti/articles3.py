@@ -2,6 +2,82 @@
 # Articoli dal 15/12/2026 in poi. Il più recente in alto.
 ARTICLES_3 = [
 {
+"slug": "agenti-ai-per-aziende-cosa-fanno-quanto-costano",
+"service": "automazione-processi-ai",
+"title": "Agenti AI per aziende: cosa fanno e quanto costano?",
+"seo": "Agenti AI per aziende: cosa fanno e quanto costano?",
+"desc": "Un agente AI risponde, smista e aggiorna dati al posto tuo. Cosa sa fare davvero in una piccola azienda, cosa no e da cosa dipende il costo.",
+"date": "2026-12-28", "read": 6,
+"summary": [
+  "Un agente AI legge una richiesta, decide il passo successivo e lo esegue con gli strumenti a cui ha accesso: rispondere, cercare un dato, aggiornare il CRM.",
+  "Nel 2025 usava almeno una tecnologia di intelligenza artificiale il 16,4% delle imprese italiane con almeno 10 addetti, il doppio del 2024 (Istat).",
+  "Il costo dipende soprattutto da quante conversazioni gestisce, da quanto sono lunghe e da quanti sistemi deve collegare.",
+  "Su WhatsApp l'agente di Meta costa circa 4-5 centesimi di dollaro a messaggio: una domanda semplice costa in tutto 16-20 centesimi (Meta).",
+  "Dal 2 agosto 2026 un chatbot deve far sapere alle persone che stanno parlando con un'intelligenza artificiale (AI Act, articolo 50).",
+],
+"body": """
+<p>Un agente AI per aziende è un assistente che non si limita a rispondere: legge una richiesta, decide cosa fare e lo fa con gli strumenti che gli dai, come la casella email, WhatsApp o il CRM. Il costo dipende da quante conversazioni gestisce e da quanti sistemi deve collegare. Su WhatsApp, per esempio, l'agente di Meta costa circa 4-5 centesimi di dollaro a messaggio, secondo la <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages" target="_blank" rel="noopener">documentazione di Meta</a>. Qui vediamo cosa fa davvero in una piccola azienda, cosa no e come stimare la spesa.</p>
+<h2>Agente AI, chatbot e automazione: la differenza</h2>
+<p>Un chatbot classico segue un percorso fisso, fatto di menu e pulsanti. Un'automazione applica una regola: se succede A, fai B. Nessuno dei due capisce davvero un messaggio scritto a parole libere.</p>
+<p>Un agente sì. Capisce la richiesta, sceglie tra più azioni e usa gli strumenti che ha a disposizione: calendario, catalogo, gestionale. Quando non è sicuro, si ferma e passa la richiesta a una persona. Resta comunque un software: può fare solo quello a cui gli dai accesso.</p>
+<h2>Cosa può fare in una piccola azienda</h2>
+<ul>
+<li>su WhatsApp e nella chat del sito, rispondere su orari, disponibilità e prezzi di listino, fissare appuntamenti e raccogliere i dati per un preventivo;</li>
+<li>nella posta, leggere le richieste in arrivo, smistarle e preparare una bozza di risposta da approvare;</li>
+<li>nel CRM, inserire il contatto con il motivo della richiesta e una priorità;</li>
+<li>nei follow-up, ricontattare chi non ha risposto, nei limiti del consenso che ha dato;</li>
+<li>negli ordini, dire a che punto è una spedizione leggendo il gestionale.</li>
+</ul>
+<p>Molte di queste attività le trovi anche tra i <a href="intelligenza-artificiale-in-azienda-attivita-da-automatizzare.html">casi d'uso dell'intelligenza artificiale in azienda</a>. La differenza è che l'agente le porta fino in fondo, invece di fermarsi a un suggerimento.</p>
+<h2>Cosa non deve fare da solo</h2>
+<ul>
+<li>promettere sconti, tempi di consegna o condizioni che non sono scritte da nessuna parte;</li>
+<li>dare pareri medici, legali o fiscali;</li>
+<li>gestire un reclamo delicato senza che intervenga una persona;</li>
+<li>inviare comunicazioni importanti o pagamenti senza un controllo.</li>
+</ul>
+<p>Un agente può sbagliare con molta sicurezza. Se non trova un dato, a volte ne inventa uno plausibile. Per questo servono informazioni aggiornate e una regola semplice: se non sa, passa a una persona.</p>
+<h2>Quante aziende italiane usano l'intelligenza artificiale</h2>
+<p>Secondo <a href="https://www.istat.it/comunicato-stampa/imprese-e-ict-anno-2025/" target="_blank" rel="noopener">Istat</a> (15 dicembre 2025), nel 2025 il 16,4% delle imprese con almeno 10 addetti usava almeno una tecnologia di intelligenza artificiale. Erano l'8,2% nel 2024 e il 5,0% nel 2023. Tra le piccole e medie imprese la quota è passata dal 7,7% al 15,7%, tra le grandi supera la metà.</p>
+<p>Più della metà delle imprese sotto i 250 addetti che ci hanno pensato senza adottarla indica come ostacolo principale la mancanza di competenze, scrive l'Istat nel Rapporto annuale 2026. Il problema, insomma, raramente è lo strumento. Più spesso manca chi sa impostarlo.</p>
+<h2>Da cosa dipende il costo</h2>
+<div class="tab"><table>
+<thead><tr><th scope="col">Voce</th><th scope="col">Come si paga</th><th scope="col">Cosa la fa salire</th></tr></thead>
+<tbody>
+<tr><td>Modello di intelligenza artificiale</td><td>A consumo o in abbonamento</td><td>Conversazioni lunghe e numerose</td></tr>
+<tr><td>Messaggi sul canale, come WhatsApp</td><td>A messaggio</td><td>Volumi alti, messaggi promozionali</td></tr>
+<tr><td>Piattaforma che collega i sistemi</td><td>Canone mensile</td><td>Più canali, più utenti</td></tr>
+<tr><td>Configurazione iniziale</td><td>Una tantum</td><td>Numero di sistemi da collegare e di regole</td></tr>
+<tr><td>Controllo e aggiornamento</td><td>Ore di lavoro al mese</td><td>Prezzi, orari e servizi che cambiano spesso</td></tr>
+</tbody></table></div>
+<p>Il consumo si misura in token, cioè pezzi di testo. Per il suo agente su WhatsApp, Meta stima 20.000-25.000 token a messaggio, con una tariffa di 2 dollari per milione: circa 4-5 centesimi a messaggio, consegna compresa. Una domanda semplice come "a che ora apri?", con quattro risposte, costa 16-20 centesimi. Un problema che richiede dieci messaggi ne costa 40-50. Con un'intelligenza artificiale di terzi, Meta stima da 2 a 9 centesimi a messaggio per l'AI, a cui si aggiunge la consegna.</p>
+<h2>Un esempio di calcolo</h2>
+<p>Prendiamo 1.000 domande semplici al mese gestite dall'agente di Meta su WhatsApp. Con le stime di Meta fanno 160-200 dollari al mese. Restano fuori configurazione e controllo.</p>
+<p>Ora l'altro lato dei conti. Ipotizziamo che ogni risposta porti via tre minuti a una persona: 1.000 risposte valgono 50 ore al mese. Il confronto vero è tra queste due cifre, più i contatti che oggi perdi perché nessuno risponde la sera o nel fine settimana.</p>
+<h2>Le regole da rispettare</h2>
+<p>Dal 2 agosto 2026 si applica l'articolo 50 dell'AI Act: chi parla con un sistema di intelligenza artificiale deve saperlo, al più tardi al primo contatto. Le <a href="https://eur-lex.europa.eu/eli/C/2026/6005/oj/eng/pdf" target="_blank" rel="noopener">linee guida della Commissione europea</a> del 12 novembre 2026 citano come esempio un messaggio di apertura del chatbot. Il rinvio deciso nel 2026 per altre parti della legge non riguarda questo obbligo.</p>
+<p>C'è poi la privacy. I messaggi dei clienti passano dal fornitore dell'intelligenza artificiale: controlla dove vengono trattati i dati e aggiorna l'informativa.</p>
+<h2>Il nostro parere</h2>
+<p>Partiremmo da un solo processo, frequente, misurabile e a basso rischio. Per esempio la prima risposta su WhatsApp o lo smistamento delle email. Poi guarderemmo tre numeri: quante richieste l'agente chiude bene da solo, in quanto tempo arriva la risposta e quanti contatti diventano clienti. Il passaggio a una persona deve esserci sempre. Vale per chi riceve molte richieste simili. Con pochi contatti al giorno rendono di più un buon modello di risposta e una persona veloce.</p>
+<h2>Come partire senza sprecare</h2>
+<ol>
+<li>Scegli un processo ripetitivo e conta quante volte succede in un mese.</li>
+<li>Scrivi le informazioni giuste: listino, orari, regole e casi in cui passare a una persona.</li>
+<li>Prova l'agente su conversazioni vere, con qualcuno che controlla.</li>
+<li>Misura per un mese risposte corrette, tempi e contatti persi.</li>
+<li>Solo dopo collega altri canali o altri processi.</li>
+</ol>
+<p>Per scegliere il primo processo c'è la guida <a href="automazione-processi-aziendali-da-dove-iniziare.html">automazione dei processi aziendali: da dove iniziare</a>. Se i contatti finiscono in un foglio Excel, prima ancora dell'agente serve un <a href="crm-per-piccole-imprese-come-sceglierlo.html">CRM</a>. Cosa facciamo noi lo trovi nella pagina su <a href="../servizi/automazione-processi-ai.html">automazione dei processi e AI</a>.</p>
+<p class="fonte">Come è nato questo articolo: dati e regole vengono dalle fonti indicate, consultate il 22 dicembre 2026. Il testo è stato scritto con l'aiuto dell'intelligenza artificiale e riletto da bivio.studio.</p>
+""",
+"faq": [
+  ("Un agente AI può sostituire una persona?", "Può togliere a una persona le domande ripetitive. Le richieste nuove, delicate o di valore alto restano a chi lavora in azienda."),
+  ("Serve un programmatore per usare un agente AI?", "Per un agente su un solo canale spesso basta una piattaforma già pronta. Per collegarlo a gestionale e CRM di solito serve qualcuno che configuri le integrazioni."),
+  ("Devo dire ai clienti che risponde un'intelligenza artificiale?", "Sì. Dal 2 agosto 2026 l'AI Act chiede che le persone sappiano di parlare con un'intelligenza artificiale, al più tardi al primo contatto."),
+  ("Quanto costa un agente AI al mese?", "Dipende dai volumi. Con le stime di Meta, 1.000 domande semplici su WhatsApp costano 160-200 dollari di agente, a cui si aggiungono configurazione e controllo."),
+],
+},
+{
 "slug": "account-pubblicitario-meta-con-restrizioni",
 "service": "meta-ads",
 "title": "Account pubblicitario Meta con restrizioni: cosa fare?",
