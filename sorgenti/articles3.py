@@ -2,6 +2,86 @@
 # Articoli dal 15/12/2026 in poi. Il più recente in alto.
 ARTICLES_3 = [
 {
+"slug": "whatsapp-business-api-quanto-costa",
+"service": "automazione-processi-ai",
+"title": "WhatsApp Business API: quanto costa e quando serve un chatbot?",
+"seo": "WhatsApp Business API: quanto costa e quando serve un chatbot?",
+"desc": "L'app è gratis, l'API si paga a messaggio: in Italia da 0,0248 a 0,0658 euro. Cosa è cambiato nel 2026 e quando un chatbot vale la spesa.",
+"date": "2026-12-23", "read": 6,
+"summary": [
+  "L'app WhatsApp Business è gratuita. La piattaforma per le aziende, l'API, si paga per ogni messaggio consegnato.",
+  "In Italia un messaggio di marketing costa 0,0658 euro, uno di utility, autenticazione o servizio 0,0248 euro (listino Meta in vigore dal 1° ottobre 2026).",
+  "Dal 1° ottobre 2026 si pagano anche le risposte ai clienti, ma i primi 1.000 messaggi di servizio al mese per numero restano gratis.",
+  "Chi scrive da un'inserzione che rimanda a WhatsApp apre una finestra gratuita che può durare fino a 7 giorni.",
+  "Al costo di Meta si aggiungono il fornitore della piattaforma e, se c'è, l'intelligenza artificiale del chatbot.",
+],
+"body": """
+<p>WhatsApp Business costa zero se usi l'app, mentre la piattaforma per le aziende (la cosiddetta API) si paga a messaggio: in Italia da 0,0248 a 0,0658 euro, secondo il <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener">listino ufficiale di Meta</a> in vigore dal 1° ottobre 2026. A questo si sommano il software che usi per gestire le chat e, se lo vuoi, un chatbot. Qui trovi le tariffe, le novità del 2026 e quando un chatbot ripaga la spesa.</p>
+<h2>App WhatsApp Business e API: la differenza</h2>
+<p>L'app WhatsApp Business è gratuita e nasce per i piccoli imprenditori, come spiega il <a href="https://faq.whatsapp.com/641572844337957" target="_blank" rel="noopener">Centro assistenza di WhatsApp</a>. Hai profilo aziendale, catalogo, risposte rapide e messaggi di benvenuto. Per molte attività basta e avanza.</p>
+<p>La piattaforma WhatsApp Business, che tutti chiamano API, è pensata da Meta per aziende medie e grandi. Non ha un'app da aprire: si collega a un software, come un CRM, una piattaforma di chat condivisa o un chatbot. Diventa utile quando i messaggi crescono, quando più persone rispondono dallo stesso numero o quando vuoi mandare conferme e promemoria in automatico.</p>
+<h2>Come si paga l'API: le quattro categorie</h2>
+<p>Meta divide i messaggi che l'azienda invia in quattro categorie, più una quinta per il suo assistente con intelligenza artificiale:</p>
+<ul>
+<li>marketing: offerte, novità, promemoria del carrello abbandonato;</li>
+<li>utility: conferme d'ordine, avvisi di spedizione, promemoria di appuntamento;</li>
+<li>autenticazione: codici di verifica per accedere o confermare un'operazione;</li>
+<li>servizio: risposte libere a chi ti ha scritto, entro 24 ore dal suo ultimo messaggio.</li>
+</ul>
+<p>Marketing, utility e autenticazione usano modelli approvati da Meta e si possono inviare in qualsiasi momento. Le risposte libere invece valgono solo dentro la finestra di 24 ore, che si riapre a ogni messaggio del cliente. Meta addebita solo i messaggi consegnati. Quelli che i clienti mandano a te non costano nulla.</p>
+<h2>Le tariffe per l'Italia</h2>
+<div class="tab"><table>
+<thead><tr><th scope="col">Categoria</th><th scope="col">Costo per messaggio</th><th scope="col">Da sapere</th></tr></thead>
+<tbody>
+<tr><td>Marketing</td><td>0,0658 euro</td><td>Gratis solo nella finestra delle inserzioni</td></tr>
+<tr><td>Utility</td><td>0,0248 euro</td><td>Prezzo più basso oltre certi volumi mensili</td></tr>
+<tr><td>Autenticazione</td><td>0,0248 euro</td><td>Prezzo più basso oltre certi volumi mensili</td></tr>
+<tr><td>Servizio</td><td>0,0248 euro</td><td>Primi 1.000 al mese gratis per ogni numero</td></tr>
+</tbody></table></div>
+<p class="fonte">Fonte: listino in euro di Meta in vigore dal 1° ottobre 2026, pagina aggiornata il 15 dicembre 2026 e consultata il 22 dicembre 2026. Gli aggiornamenti annunciati per il 1° gennaio 2027 non riguardano l'Italia nel listino in euro.</p>
+<p>Un esempio con queste tariffe: una promozione a 1.000 clienti costa 65,80 euro di messaggi. Mille conferme d'ordine inviate fuori dalla finestra di 24 ore costano 24,80 euro.</p>
+<h2>Cosa è cambiato nel 2026</h2>
+<p>Il 2026 ha cambiato i conti, soprattutto per chi risponde molto. Secondo la pagina di Meta sugli <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages" target="_blank" rel="noopener">aggiornamenti dei prezzi</a>:</p>
+<ul>
+<li>dal 1° luglio 2026 esiste Meta Business Agent, l'assistente con intelligenza artificiale di Meta che risponde ai clienti;</li>
+<li>dal 1° agosto 2026 i suoi messaggi si pagano a consumo: 2 dollari per milione di token, circa 4-5 centesimi di dollaro a messaggio;</li>
+<li>dal 1° ottobre 2026 si pagano anche le risposte di servizio, gratuite dal novembre 2024, e i messaggi di utility inviati in risposta al cliente.</li>
+</ul>
+<p>Resta un margine gratuito: per ogni numero aziendale i primi 1.000 messaggi di servizio del mese non si pagano. C'è poi una voce che molti non vedono. Le campagne che portano su WhatsApp e i messaggi di marketing fatturati insieme alle inserzioni pagano anche la commissione italiana del 3% sulla pubblicità Meta, come indica il <a href="https://business.facebook.com/help/1238737454289085" target="_blank" rel="noopener">Centro assistenza per le aziende</a>.</p>
+<h2>La finestra gratuita delle inserzioni</h2>
+<p>Se un cliente ti scrive toccando un'inserzione che rimanda a WhatsApp e tu rispondi entro 24 ore, si apre una finestra gratuita. Può restare aperta fino a 7 giorni e in quel periodo i messaggi di marketing, utility, autenticazione e servizio non si pagano. Fanno eccezione i messaggi di Meta Business Agent, che restano a pagamento. Vale solo per chi scrive dall'app sul telefono, non dalla versione web o desktop.</p>
+<h2>Le spese oltre a Meta</h2>
+<ul>
+<li>il fornitore della piattaforma, cioè il software da cui gestisci le chat: di solito un canone mensile, a volte con un ricarico sui messaggi;</li>
+<li>l'intelligenza artificiale di terzi, se il chatbot non è quello di Meta, che si paga a parte;</li>
+<li>la configurazione: modelli da far approvare, collegamento al CRM, percorsi del chatbot;</li>
+<li>il tempo di chi risponde quando il chatbot passa la conversazione a una persona.</li>
+</ul>
+<p>Nei preventivi chiedi sempre se i messaggi sono fatturati al prezzo di Meta o con un ricarico. Su volumi alti la differenza si sente.</p>
+<h2>Quando serve un chatbot</h2>
+<p>Un chatbot ha senso quando arrivano tante domande simili: orari, disponibilità, prezzi di base, stato dell'ordine, prenotazioni semplici. Rende anche quando molte richieste arrivano di sera o nel fine settimana, e quando serve raccogliere i dati prima di passare il cliente a una persona. Ne parliamo anche tra le <a href="intelligenza-artificiale-in-azienda-attivita-da-automatizzare.html">attività da affidare all'intelligenza artificiale</a>.</p>
+<p>Serve meno se ricevi pochi messaggi al giorno, se ogni richiesta è diversa e delicata, o se nessuno ha tempo di controllare cosa risponde il bot. In questi casi una persona veloce sull'app gratuita porta più risultati.</p>
+<h2>Il nostro parere</h2>
+<p>Resteremmo sull'app finché regge. Il passaggio all'API ha senso quando WhatsApp diventa un canale di vendita da misurare, collegato al <a href="crm-per-piccole-imprese-come-sceglierlo.html">CRM</a>, con più persone che rispondono. Un chatbot, per noi, deve sempre poter passare la chat a una persona, e va giudicato su un numero: quante conversazioni chiude bene da solo. Vale per chi riceve molti messaggi simili. Chi vende servizi su misura, con richieste lunghe e diverse, ottiene di più da risposte umane rapide.</p>
+<h2>Come stimare la spesa mensile</h2>
+<ol>
+<li>Conta i messaggi di un mese tipo, divisi per categoria.</li>
+<li>Togli quelli nella finestra gratuita delle inserzioni e i primi 1.000 di servizio.</li>
+<li>Moltiplica il resto per le tariffe della tabella.</li>
+<li>Aggiungi canone del fornitore e costo dell'intelligenza artificiale.</li>
+<li>Confronta il totale con il tempo risparmiato e con le vendite in più.</li>
+</ol>
+<p>Se vuoi capire da dove partire con le automazioni, leggi <a href="automazione-processi-aziendali-da-dove-iniziare.html">automazione dei processi aziendali: da dove iniziare</a>. Per i messaggi che seguono un contatto nel tempo c'è la guida al <a href="lead-nurturing-follow-up-contatti.html">lead nurturing</a>. Cosa facciamo noi lo trovi nella pagina su <a href="../servizi/automazione-processi-ai.html">automazione dei processi e AI</a>.</p>
+<p class="fonte">Come è nato questo articolo: tariffe e regole vengono dalle pagine ufficiali di Meta e WhatsApp indicate, consultate il 22 dicembre 2026. Il testo è stato scritto con l'aiuto dell'intelligenza artificiale e riletto da bivio.studio.</p>
+""",
+"faq": [
+  ("L'app WhatsApp Business costa qualcosa?", "No, si scarica gratis. Si paga solo la piattaforma per le aziende, per i messaggi che invii."),
+  ("I messaggi che mi mandano i clienti si pagano?", "No. Meta addebita solo i messaggi che l'azienda invia e che vengono consegnati."),
+  ("Quanto costa mandare una promozione a 1.000 clienti?", "Con le tariffe italiane di Meta, 65,80 euro di messaggi, più il costo del fornitore della piattaforma. Servono il consenso dei clienti e un modello approvato."),
+  ("Il chatbot di Meta costa meno di uno esterno?", "Dipende dalla complessità delle risposte. Meta stima circa 4-5 centesimi di dollaro a messaggio per il suo Business Agent. Con un'intelligenza artificiale di terzi paghi a parte l'AI e la consegna dei messaggi."),
+],
+},
+{
 "slug": "account-pubblicitario-meta-con-restrizioni",
 "service": "meta-ads",
 "title": "Account pubblicitario Meta con restrizioni: cosa fare?",
