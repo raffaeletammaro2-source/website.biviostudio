@@ -73,7 +73,7 @@ ARTICLES_2 = [
   "Il valore sta nel testare molte varianti, soprattutto negli hook.",
 ],
 "body": """
-<p>UGC sta per User Generated Content, contenuti creati dagli utenti. In origine erano recensioni, foto e video pubblicati spontaneamente dai clienti. Oggi il termine indica anche i video realizzati su commissione da creator che parlano del prodotto in modo naturale, come farebbe un cliente. Sono tra i formati più usati nelle campagne su Meta e TikTok.</p>
+<p>UGC sta per User Generated Content, contenuti creati dagli utenti. In origine erano recensioni, foto e video pubblicati spontaneamente dai clienti. Oggi il termine indica anche i video realizzati su commissione da creator che parlano del prodotto in modo naturale, come farebbe un cliente. Sono tra i formati più usati nelle campagne su Meta e TikTok, e anche per vendere su <a href="tiktok-shop-italia-come-vendere.html">TikTok Shop</a>.</p>
 <h2>Perché funzionano</h2>
 <ul>
 <li><strong>Sembrano contenuti organici</strong>: nel feed si confondono con i video degli amici e dei creator seguiti, quindi vengono scrollati meno.</li>
