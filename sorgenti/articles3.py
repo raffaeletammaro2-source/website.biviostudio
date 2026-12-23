@@ -2,6 +2,78 @@
 # Articoli dal 15/12/2026 in poi. Il più recente in alto.
 ARTICLES_3 = [
 {
+"slug": "quanto-costa-pubblicita-facebook-instagram",
+"service": "meta-ads",
+"title": "Quanto costa fare pubblicità su Facebook e Instagram?",
+"seo": "Quanto costa fare pubblicità su Facebook e Instagram?",
+"desc": "Il budget lo decidi tu, ma in Italia Meta aggiunge il 3%. Quanto costano clic e visualizzazioni, da quanto partire e le spese oltre al budget.",
+"date": "2026-12-22", "read": 6,
+"summary": [
+  "Meta non ha un listino: decidi tu il budget e l'asta stabilisce quanto paghi ogni risultato.",
+  "Dal 1° luglio 2026 Meta aggiunge il 3% sugli annunci mostrati in Italia, fuori dal budget (Centro assistenza Meta).",
+  "In Italia mille visualizzazioni sono costate in media circa 7 euro tra dicembre 2025 e novembre 2026, un clic circa 0,50 (Superads).",
+  "Per imparare a chi mostrare l'annuncio, Meta indica circa 50 risultati in una settimana: il budget di partenza dipende da quanto costa il tuo risultato.",
+  "Creatività, gestione delle campagne e pagina di arrivo restano fuori dal budget.",
+],
+"body": """
+<p>Fare pubblicità su Facebook e Instagram costa quanto decidi tu: non c'è un listino, imposti un budget giornaliero o totale e l'asta di Meta stabilisce quanto paghi ogni visualizzazione o clic. In Italia, dal 1° luglio 2026, al budget si aggiunge una commissione del 3% sugli annunci mostrati nel Paese, come spiega il <a href="https://business.facebook.com/help/1238737454289085" target="_blank" rel="noopener">Centro assistenza per le aziende di Meta</a>. Qui trovi le cifre di mercato, come scegliere il budget di partenza e le spese che restano fuori.</p>
+<h2>Come si forma la spesa</h2>
+<p>Facebook e Instagram si comprano dallo stesso account pubblicitario e passano per la stessa asta. Ogni volta che una persona può vedere un annuncio, Meta sceglie quale mostrare. Tiene conto dell'offerta, della probabilità di ottenere il risultato e della qualità dell'annuncio. Per questo due aziende con lo stesso budget possono pagare un clic in modo molto diverso.</p>
+<p>Il prezzo dipende soprattutto da tre cose. La prima è il pubblico: più è conteso, più costa. La seconda è il periodo dell'anno. La terza è l'obiettivo: pagare per farsi vedere costa meno che pagare per un contatto o una vendita, ma porta meno risultati concreti.</p>
+<h2>Quanto costano visualizzazioni e clic in Italia</h2>
+<p>Meta non pubblica un costo medio per Paese. I dati più vicini all'Italia vengono da Superads, uno strumento per inserzionisti che aggrega le campagne dei suoi utenti. Sono indicazioni di mercato, non tariffe.</p>
+<div class="tab"><table>
+<thead><tr><th scope="col">Cosa paghi</th><th scope="col">Costo indicativo</th><th scope="col">Dove e quando</th></tr></thead>
+<tbody>
+<tr><td>Mille visualizzazioni (CPM)</td><td>Circa 7 euro in media</td><td>Italia, dicembre 2025-novembre 2026</td></tr>
+<tr><td>Mille visualizzazioni, media mondiale</td><td>Circa 19,60 euro</td><td>Stesso periodo</td></tr>
+<tr><td>Un clic (CPC)</td><td>Circa 0,50 in media</td><td>Italia, stesso periodo</td></tr>
+<tr><td>Un clic, campagne traffico</td><td>0,60 dollari</td><td>Stati Uniti, aprile 2025-giugno 2026</td></tr>
+<tr><td>Un contatto, campagne contatti</td><td>27,39 dollari</td><td>Stati Uniti, aprile 2025-giugno 2026</td></tr>
+</tbody></table></div>
+<p class="fonte">Fonti: <a href="https://superads-meta-ads-tool.superside.dev/facebook-ads-costs/cpm-cost-per-mille/italy" target="_blank" rel="noopener">Superads</a>, consultato il 22 dicembre 2026, per l'Italia (la pagina del CPC non indica la valuta). <a href="https://www.wordstream.com/blog/facebook-ads-benchmarks-2026" target="_blank" rel="noopener">WordStream</a>, 15 settembre 2026, per gli Stati Uniti.</p>
+<p>I numeri cambiano molto da un mese all'altro. Secondo Superads, in Italia mille visualizzazioni sono costate 4,44 euro a marzo 2026 e 10,24 euro a febbraio. Per il costo di un contatto non esiste un dato italiano pubblico. Il riferimento più usato è lo studio di WordStream e LocaliQ su campagne statunitensi, e varia parecchio per settore: da 12,30 dollari per lavoro e selezione del personale a 61,56 dollari per gli studi dentistici.</p>
+<h2>La commissione del 3% sugli annunci mostrati in Italia</h2>
+<p>Dal 1° luglio 2026 Meta applica una commissione per coprire le imposte sui servizi digitali di alcuni Paesi. In Italia è del 3%. Conta dove viene mostrato l'annuncio, non dove ha sede la tua azienda.</p>
+<p>L'esempio di Meta: 100 dollari di annunci mostrati in Italia diventano 103 dollari. La commissione non rientra nel budget né nel limite di spesa. Si aggiunge dopo e compare come voce separata in fattura, non nei report di Gestione inserzioni. Negli altri Paesi interessati è del 5% in Austria, del 3% in Francia e Spagna, del 2% nel Regno Unito.</p>
+<h2>Budget giornaliero o budget totale</h2>
+<p>Puoi scegliere un budget giornaliero oppure un budget totale per tutta la durata della campagna. Quello giornaliero è una media sulla settimana. Nei giorni migliori Meta può spendere fino al 75% in più, ma non supera mai 7 volte il budget giornaliero in una settimana, come spiega la pagina sui <a href="https://business.facebook.com/business/help/190490051321426" target="_blank" rel="noopener">budget giornalieri</a>.</p>
+<p>Il minimo tecnico cambia con Paese, valuta e obiettivo. Lo vedi in Gestione inserzioni quando crei la campagna.</p>
+<h2>Da quanto partire</h2>
+<p>Nei primi giorni il sistema di Meta impara a chi mostrare l'annuncio. Secondo Meta un gruppo di inserzioni esce da questa <a href="https://www.facebook.com/business/help/112167992830700" target="_blank" rel="noopener">fase di apprendimento</a> dopo circa 50 risultati nella settimana che segue l'ultima modifica importante. Se non ci arriva, compare la scritta "Apprendimento limitato".</p>
+<p>Da qui nasce un calcolo semplice: costo del risultato per 50, a settimana. Con un clic a 0,50, servono circa 25 a settimana. Con un contatto vicino ai 27,39 dollari del dato WordStream, ne servono circa 1.370. Chi ha un budget piccolo può puntare su un risultato che costa poco e arriva spesso, oppure accettare che la campagna impari più lentamente.</p>
+<h2>Le spese oltre al budget</h2>
+<ul>
+<li>la commissione del 3% sugli annunci mostrati in Italia;</li>
+<li>l'IVA, se dovuta in base al tuo profilo fiscale;</li>
+<li>foto, video e grafiche degli annunci;</li>
+<li>la gestione delle campagne, se la affidi a qualcuno;</li>
+<li>la pagina di arrivo e il tracciamento delle conversioni.</li>
+</ul>
+<p>L'ultima voce si dimentica spesso. Senza <a href="pixel-meta-api-conversioni-guida.html">pixel e API Conversioni</a> Meta non sa chi ha comprato o chiesto un preventivo, e ottimizza alla cieca.</p>
+<h2>Instagram costa più di Facebook?</h2>
+<p>Non si comprano separatamente. Stesso account, stessa asta: con i posizionamenti automatici Meta distribuisce il budget tra feed, storie e reel dove trova risultati al costo più basso. Puoi scegliere a mano dove comparire, ma così riduci le occasioni tra cui l'asta può scegliere.</p>
+<h2>Il nostro parere</h2>
+<p>Il costo per clic, da solo, dice poco. Conta quanto paghi un contatto o una vendita e quanto vale per te un cliente. Prima di alzare il budget controlleremmo due cose: che il tracciamento registri i risultati giusti e che la <a href="landing-page-che-converte-struttura-ed-errori.html">pagina di arrivo</a> converta. Spendere di più su una pagina lenta porta solo più clic persi. Vale soprattutto per chi vende servizi con un prezzo alto. Per un e-commerce con molti prodotti contano anche il catalogo e il valore medio dell'ordine.</p>
+<h2>Come capire se la spesa rende</h2>
+<ol>
+<li>Scegli un solo risultato da misurare: contatto, chiamata o acquisto.</li>
+<li>Controlla che pixel e API Conversioni lo registrino davvero.</li>
+<li>Lascia lavorare la campagna almeno una settimana senza grandi modifiche.</li>
+<li>Calcola il costo per risultato e confrontalo con quanto ti porta un cliente.</li>
+<li>Aggiungi il 3% e le altre spese, così vedi il costo reale.</li>
+</ol>
+<p>Per leggere i numeri giusti c'è la guida ai <a href="kpi-marketing-cac-ltv-roas.html">KPI di marketing: CAC, LTV e ROAS</a>. Se le campagne girano ma non portano clienti, parti dagli <a href="campagne-meta-ads-non-funzionano-errori.html">errori più comuni nelle campagne Meta</a>. Cosa comprende il nostro lavoro lo trovi nella pagina su <a href="../servizi/meta-ads.html">Meta Ads</a>.</p>
+<p class="fonte">Come è nato questo articolo: cifre e regole vengono dalle fonti indicate, consultate il 22 dicembre 2026. Il testo è stato scritto con l'aiuto dell'intelligenza artificiale e riletto da bivio.studio.</p>
+""",
+"faq": [
+  ("Qual è il budget minimo per una campagna su Facebook?", "Meta chiede un minimo che cambia con Paese, valuta e obiettivo, e lo mostra in Gestione inserzioni. Più utile del minimo tecnico è il budget che porta circa 50 risultati a settimana."),
+  ("La commissione del 3% si paga anche se l'azienda non è in Italia?", "Sì, se gli annunci sono mostrati a persone in Italia. Conta dove viene vista l'inserzione, non la sede di chi la paga."),
+  ("Si può evitare la commissione del 3%?", "Solo escludendo l'Italia dagli annunci, cosa che Meta permette a livello di account. Per chi vende in Italia non ha senso."),
+  ("Mettere in evidenza un post costa meno?", "Il post in evidenza è un'inserzione come le altre: passa per la stessa asta e paga la stessa commissione. Cambiano solo le opzioni a disposizione."),
+],
+},
+{
 "slug": "account-pubblicitario-meta-con-restrizioni",
 "service": "meta-ads",
 "title": "Account pubblicitario Meta con restrizioni: cosa fare?",
@@ -221,7 +293,7 @@ ARTICLES_3 = [
 <p>Un servizio completo ha almeno una strategia scritta, un <a href="piano-editoriale-social-come-costruirlo.html">piano editoriale mensile</a> da approvare, testi e grafiche, pubblicazione e un report che puoi leggere da solo. Chiedi che nel preventivo compaia il numero di contenuti per tipo: "12 contenuti" può voler dire 12 foto già pronte o 12 video girati da zero.</p>
 <h2>Le spese che restano spesso fuori</h2>
 <h3>Il budget delle inserzioni</h3>
-<p>I soldi per le campagne vanno a Meta, Google o TikTok e si aggiungono al compenso di chi le gestisce. Dal 1° luglio 2026 Meta applica anche un supplemento del 3% sugli annunci mostrati in Italia, come riporta <a href="https://www.partitaiva.it/meta-aumenta-costo-pubblicita-strategie-2026/" target="_blank" rel="noopener">Partitaiva.it</a>: 500 euro di inserzioni ne costano 515.</p>
+<p>I soldi per le campagne vanno a Meta, Google o TikTok e si aggiungono al compenso di chi le gestisce. Dal 1° luglio 2026 Meta applica anche un supplemento del 3% sugli annunci mostrati in Italia, come riporta <a href="https://www.partitaiva.it/meta-aumenta-costo-pubblicita-strategie-2026/" target="_blank" rel="noopener">Partitaiva.it</a>: 500 euro di inserzioni ne costano 515. Come si forma quella spesa lo spieghiamo in <a href="quanto-costa-pubblicita-facebook-instagram.html">quanto costa fare pubblicità su Facebook e Instagram</a>.</p>
 <h3>Le riprese</h3>
 <p>Una giornata con fotografo o videomaker può essere una voce a parte. Fatti scrivere quante uscite sono previste e chi paga eventuali spostamenti.</p>
 <h3>I messaggi dei clienti</h3>
