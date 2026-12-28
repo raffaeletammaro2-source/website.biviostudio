@@ -2,6 +2,72 @@
 # Articoli dal 15/12/2026 in poi. Il più recente in alto.
 ARTICLES_3 = [
 {
+"slug": "quanto-costa-shopify",
+"service": "ecommerce",
+"title": "Quanto costa aprire un e-commerce con Shopify?",
+"seo": "Quanto costa Shopify? Piani, commissioni e costi in un anno",
+"desc": "Shopify costa da 19 a 384 euro al mese, più l'1,9% + 0,25 euro su ogni pagamento con carta. Tema, app, dominio e il conto di un negozio in un anno.",
+"date": "2026-12-28", "read": 6,
+"summary": [
+  "Il piano Basic costa 19 euro al mese pagando l'anno e 27 euro pagando mese per mese. Grow costa 56 o 74 euro, Advanced 289 o 384 (listino Shopify Italia, dicembre 2026).",
+  "Su ogni pagamento con carta online Shopify Payments trattiene dall'1,9% + 0,25 euro del Basic all'1,4% + 0,25 euro del Plus.",
+  "Con un sistema di pagamento esterno Shopify aggiunge una sua commissione: 2% sul Basic, 1% su Grow, 0,6% su Advanced.",
+  "Nel negozio dei temi ci sono 24 temi gratuiti; quelli a pagamento si comprano una volta sola. Le app si pagano ogni 30 giorni.",
+  "Passare da Basic a Grow per risparmiare sulle commissioni conviene solo sopra circa 37.000 euro di vendite con carta al mese.",
+],
+"body": """
+<p>Aprire un e-commerce con Shopify costa da 19 euro al mese con il piano Basic pagato per un anno, oppure 27 euro pagando mese per mese, secondo la <a href="https://www.shopify.com/it/prezzi" target="_blank" rel="noopener">pagina dei prezzi di Shopify Italia</a> letta il 28 dicembre 2026. A questo si aggiunge una commissione su ogni vendita: con il Basic l'1,9% più 25 centesimi per ogni pagamento con carta online. Tema, app e dominio completano il conto. Qui trovi tutte le voci, al mese e all'anno, con un esempio pratico.</p>
+<h2>I piani di Shopify e i prezzi in Italia</h2>
+<p>I piani per vendere online sono quattro. Il canone scende se lo paghi per un anno intero. Shopify non chiede spese di attivazione e offre una prova gratuita di 3 giorni. Poi la maggior parte dei piani parte da 1 euro al mese per i primi 3 mesi.</p>
+<div class="tab"><table>
+<thead><tr><th scope="col">Piano</th><th scope="col">Pagando l'anno</th><th scope="col">Pagando ogni mese</th><th scope="col">Carte online</th></tr></thead>
+<tbody>
+<tr><td>Basic</td><td>19 euro al mese</td><td>27 euro al mese</td><td>1,9% + 0,25 euro</td></tr>
+<tr><td>Grow</td><td>56 euro al mese</td><td>74 euro al mese</td><td>1,8% + 0,25 euro</td></tr>
+<tr><td>Advanced</td><td>289 euro al mese</td><td>384 euro al mese</td><td>1,6% + 0,25 euro</td></tr>
+<tr><td>Plus</td><td colspan="2">da 2.100 euro al mese</td><td>1,4% + 0,25 euro</td></tr>
+</tbody></table></div>
+<p class="fonte">Fonte: <a href="https://www.shopify.com/it/prezzi" target="_blank" rel="noopener">Shopify, pagina Prezzi</a>, consultata il 28 dicembre 2026. "Carte online" è la tariffa standard di Shopify Payments per ogni pagamento.</p>
+<p>In un anno il Basic costa 228 euro pagando in anticipo e 324 euro pagando ogni mese. Per Grow la differenza è tra 672 e 888 euro. La pagina dei prezzi non dice se l'IVA è compresa: controllalo sulla prima fattura.</p>
+<h2>Quale piano scegliere</h2>
+<p>Basic basta a chi apre e lavora da solo: non comprende account in più per collaboratori. Grow arriva a 5 account per il personale, Advanced a 15. Plus è pensato per aziende con grandi volumi e prevede un contratto di uno o tre anni.</p>
+<p>C'è un calcolo che pochi fanno. Tra Basic e Grow la commissione sulle carte scende di 0,1 punti. Con il pagamento annuale Grow costa 37 euro al mese in più. Per recuperarli con le commissioni devi incassare con carta circa 37.000 euro al mese. Sotto quella cifra si passa a Grow per gli account del personale o per altre funzioni, non per risparmiare.</p>
+<h2>Le commissioni su ogni vendita</h2>
+<p>Per un negozio piccolo le commissioni pesano spesso più del canone. Su un ordine da 40 euro pagato con carta europea il Basic trattiene 1,01 euro. Con 50 ordini al mese fanno circa 50 euro, il doppio del canone mensile.</p>
+<p>Alcune tariffe sono più alte. Con il Basic le carte American Express e le carte internazionali online costano il 3,6% + 0,25 euro. Klarna, il pagamento a rate, costa il 4,99% + 0,35 euro sui piani Basic, Grow e Advanced. Chi vende abbigliamento, dove le rate sono richieste spesso, deve tenerne conto nel margine.</p>
+<p>Se usi un sistema di pagamento esterno al posto di Shopify Payments, Shopify aggiunge la sua commissione di transazione. Sul Basic è il 2%: su 2.000 euro di vendite al mese sono 40 euro, più del canone. Su Grow scende all'1%, su Advanced allo 0,6%, su Plus allo 0,2%. Questa voce si somma a quanto ti chiede il fornitore dei pagamenti.</p>
+<h2>Tema, app e dominio</h2>
+<h3>Il tema</h3>
+<p>Nel <a href="https://themes.shopify.com/themes?price%5B%5D=paid" target="_blank" rel="noopener">negozio dei temi di Shopify</a>, il 28 dicembre 2026, c'erano 24 temi gratuiti e 1.396 a pagamento. Quelli in prima pagina costavano da 110 a 500 dollari. Secondo il <a href="https://help.shopify.com/it/manual/your-account/manage-billing/your-invoice/charges" target="_blank" rel="noopener">Centro assistenza di Shopify</a> l'acquisto di un tema è un addebito una tantum.</p>
+<h3>Le app</h3>
+<p>Recensioni, filtri del catalogo, email, traduzioni: molte funzioni arrivano dalle app. Il Centro assistenza spiega che i canoni delle app sono addebiti ricorrenti ogni 30 giorni, su un ciclo diverso da quello del piano. Molte hanno una versione gratuita. Il prezzo è sulla scheda di ogni app, spesso in dollari.</p>
+<h3>Il dominio</h3>
+<p>Il <a href="https://www.shopify.com/it/blog/quanto-costa-un-sito-web" target="_blank" rel="noopener">blog di Shopify</a> (23 settembre 2026) indica tra 10 e 30 euro all'anno per un nome di dominio. Si rinnova ogni anno.</p>
+<h3>Il negozio fisico</h3>
+<p>Se vendi anche in negozio, POS Pro costa 79 euro al mese per ogni sede. I pagamenti con carta nazionale di persona costano dall'1,05% + 0,10 euro del Basic in giù.</p>
+<h2>Quanto costa Shopify in un anno: un esempio</h2>
+<p>Prendiamo un negozio sul piano Basic pagato ogni mese, con 50 ordini al mese da 40 euro, tutti pagati con carta europea tramite Shopify Payments.</p>
+<ul>
+<li>Canone: 3 mesi a 1 euro e 9 mesi a 27 euro, cioè 246 euro il primo anno.</li>
+<li>Commissioni: 1,01 euro per 600 ordini, cioè 606 euro.</li>
+<li>Dominio: tra 10 e 30 euro.</li>
+</ul>
+<p>Il totale supera di poco gli 860 euro, senza app e con un tema gratuito. Ogni app da 10 euro al mese aggiunge circa 120 euro all'anno. Dal secondo anno il canone sale a 324 euro, o 228 se scegli il pagamento annuale. Nel conto mancano foto dei prodotti, pubblicità e il tempo per gestire ordini e resi.</p>
+<h2>Gestire il negozio: il costo che non vedi in fattura</h2>
+<p>Shopify ti dà il negozio, ma qualcuno deve caricare i prodotti, scrivere le schede, rispondere ai clienti e spedire. Poi bisogna portare visite e trasformarle in ordini. È il lavoro che decide se il canone si ripaga. Per la parte tecnica e di design, i costi di realizzazione sono nella guida su <a href="quanto-costa-un-sito-web.html">quanto costa un sito web</a>. Per le vendite, ci sono i consigli per <a href="aumentare-tasso-conversione-ecommerce.html">aumentare il tasso di conversione</a>.</p>
+<h2>Il nostro parere</h2>
+<p>Per chi apre, il piano conta meno delle commissioni e delle app. Partiremmo dal Basic con un tema gratuito e Shopify Payments, aggiungendo app solo quando risolvono un problema reale. Un'app al mese in più sembra poco, dieci pesano quanto un piano superiore. Il passaggio di piano ha senso quando servono più account o quando le vendite con carta rendono la commissione più bassa davvero conveniente. Se stai ancora decidendo la piattaforma, leggi il confronto tra <a href="shopify-o-woocommerce-quale-scegliere.html">Shopify e WooCommerce</a>.</p>
+<p>Se vuoi capire cosa comprende il nostro lavoro sui negozi online, trovi tutto nella pagina sull'<a href="../servizi/ecommerce.html">e-commerce</a>.</p>
+<p class="fonte">Come è nato questo articolo: prezzi, commissioni e numero di temi vengono dalle pagine di Shopify indicate, consultate il 28 dicembre 2026. Possono cambiare con la sede dell'attività e nel tempo. L'esempio annuale è un nostro calcolo su quelle tariffe. Il testo è stato scritto con l'aiuto dell'intelligenza artificiale e riletto da bivio.studio.</p>
+""",
+"faq": [
+  ("Quanto costa Shopify al mese?", "Da 19 euro al mese per il Basic con pagamento annuale a 384 euro per Advanced con pagamento mensile. Shopify Plus parte da 2.100 euro al mese. A questo si aggiungono le commissioni sui pagamenti e le app."),
+  ("Quanto costa Shopify all'anno?", "Il canone del Basic costa 228 euro all'anno pagando in anticipo e 324 euro pagando ogni mese. Grow costa 672 o 888 euro, Advanced 3.468 o 4.608 euro."),
+  ("Shopify si può provare gratis?", "Sì, per 3 giorni senza carta di credito. Dopo, la maggior parte dei piani costa 1 euro al mese per i primi 3 mesi."),
+  ("Conviene usare Shopify Payments?", "Se non lo usi Shopify aggiunge una commissione dal 2% del Basic allo 0,2% del Plus, oltre ai costi del fornitore esterno. Per la maggior parte dei negozi Shopify Payments costa meno."),
+],
+},
+{
 "slug": "account-pubblicitario-meta-con-restrizioni",
 "service": "meta-ads",
 "title": "Account pubblicitario Meta con restrizioni: cosa fare?",

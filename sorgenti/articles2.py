@@ -302,7 +302,7 @@ ARTICLES_2 = [
 <h2>Personalizzazione</h2>
 <p>WooCommerce offre la massima libertà: si può modificare qualsiasi parte del codice e integrare praticamente tutto. Shopify è molto personalizzabile tramite temi e app, ma alcune modifiche al checkout o a funzioni di base sono limitate o disponibili solo su piani superiori.</p>
 <h2>Costi</h2>
-<p>Shopify ha un abbonamento mensile, a cui si aggiungono le app a pagamento e le commissioni sulle transazioni se non si usa il suo sistema di pagamento. WooCommerce è gratuito, ma servono hosting di qualità, eventuali plugin premium, tema e manutenzione periodica. Nel confronto vanno considerati tutti questi costi, non solo il prezzo di partenza.</p>
+<p>Shopify ha un abbonamento mensile, a cui si aggiungono le app a pagamento e le commissioni sulle transazioni se non si usa il suo sistema di pagamento. WooCommerce è gratuito, ma servono hosting di qualità, eventuali plugin premium, tema e manutenzione periodica. Nel confronto vanno considerati tutti questi costi, non solo il prezzo di partenza. Piani, commissioni e un esempio di spesa annuale sono nella guida su <a href="quanto-costa-shopify.html">quanto costa Shopify</a>.</p>
 <h2>SEO</h2>
 <p>Entrambe le piattaforme permettono di ottimizzare titoli, descrizioni, URL e dati strutturati. WooCommerce, grazie a WordPress, è particolarmente forte quando il blog e i contenuti sono parte importante della strategia. Shopify ha una struttura degli URL meno flessibile, ma copre bene le esigenze della maggior parte dei negozi.</p>
 <h2>Integrazioni</h2>
