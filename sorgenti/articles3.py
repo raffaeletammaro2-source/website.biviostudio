@@ -2,6 +2,70 @@
 # Articoli dal 15/12/2026 in poi. Il più recente in alto.
 ARTICLES_3 = [
 {
+"slug": "come-comparire-su-chatgpt",
+"service": "sviluppo-siti-web",
+"title": "Come comparire su ChatGPT con la tua azienda?",
+"seo": "Come comparire su ChatGPT con la tua azienda: cosa fare",
+"desc": "Per comparire su ChatGPT il sito deve essere leggibile da OAI-SearchBot, rispondere a domande precise ed essere citato altrove. Cosa conta e cosa ignorare.",
+"date": "2027-01-04", "read": 6,
+"summary": [
+  "Per comparire nelle ricerche di ChatGPT il sito deve lasciar passare OAI-SearchBot, il programma di OpenAI che lo legge. Chi lo blocca non compare nelle risposte (OpenAI, dicembre 2026).",
+  "OpenAI dice che ChatGPT valuta quanto una pagina risponde alla domanda, quanto è recente e cosa cerca chi chiede. Nessuna posizione è garantita.",
+  "Il 79% delle pagine citate da ChatGPT non era nella prima pagina né di Google né di Bing per le stesse ricerche (High Salience, 200 risposte, ottobre 2026).",
+  "Le menzioni del marchio su YouTube e sul web sono i segnali più legati alla visibilità nelle AI, con correlazioni tra 0,66 e 0,74 (Ahrefs, 75.000 marchi).",
+  "Il file llms.txt e i testi spezzettati non servono per Google, che lo scrive nella sua guida aggiornata il 2 dicembre 2026.",
+],
+"body": """
+<p>Per comparire su ChatGPT con la tua azienda servono tre cose: un sito che il programma di ricerca di OpenAI può leggere, pagine che rispondono in modo chiaro alle domande dei clienti e un nome citato anche fuori dal tuo sito. OpenAI lo dice in modo diretto: per essere tra i risultati bisogna lasciare entrare il suo crawler, e la posizione <a href="https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt" target="_blank" rel="noopener">non è garantita</a>. Qui trovi cosa controllare subito, cosa scrivere e cosa puoi lasciar perdere.</p>
+<h2>Come ChatGPT sceglie le aziende da consigliare</h2>
+<p>Quando qualcuno chiede "un'agenzia di viaggi a Caserta" o "il miglior gestionale per un ristorante", ChatGPT può rispondere in due modi. Può usare quello che ha imparato durante l'addestramento, oppure cercare sul web in quel momento. Secondo OpenAI, quando servono informazioni aggiornate, come prezzi, orari o aziende di una zona, può decidere da solo di cercare.</p>
+<p>Nella ricerca trasforma la domanda in una o più frasi da cercare, legge i risultati e cita le pagine che gli sembrano più adatte. Secondo il centro assistenza di OpenAI, ChatGPT guarda quanto una pagina corrisponde alla domanda, quanto è recente l'informazione e cosa sta cercando di fare chi chiede. Anche la memoria delle conversazioni passate può cambiare la ricerca. Per questo due persone possono ricevere aziende diverse alla stessa domanda.</p>
+<h2>Primo controllo: ChatGPT riesce a leggere il tuo sito?</h2>
+<p>È il controllo più semplice e quello che si salta più spesso. OpenAI usa diversi programmi per visitare i siti, e ognuno si gestisce a parte nel file robots.txt.</p>
+<div class="tab"><table>
+<thead><tr><th scope="col">Programma</th><th scope="col">A cosa serve</th><th scope="col">Se lo blocchi</th></tr></thead>
+<tbody>
+<tr><td>OAI-SearchBot</td><td>Mostrare i siti nei risultati di ricerca di ChatGPT</td><td>Il sito non compare nelle risposte, al massimo come semplice link</td></tr>
+<tr><td>GPTBot</td><td>Raccogliere testi per addestrare i modelli</td><td>I testi non vengono usati per l'addestramento, la ricerca resta possibile</td></tr>
+<tr><td>ChatGPT-User</td><td>Aprire una pagina quando un utente lo chiede</td><td>OpenAI avverte che robots.txt potrebbe non valere per queste visite</td></tr>
+</tbody></table></div>
+<p class="fonte">Fonte: <a href="https://developers.openai.com/api/docs/bots" target="_blank" rel="noopener">OpenAI, Overview of OpenAI Crawlers</a>, consultata il 28 dicembre 2026.</p>
+<p>Le due scelte sono indipendenti: puoi tenere fuori GPTBot e far entrare OAI-SearchBot. Dopo una modifica a robots.txt OpenAI indica circa 24 ore perché il cambio abbia effetto. Controlla anche il servizio che protegge il sito, come un firewall o una CDN: OpenAI chiede di accettare le visite dai suoi indirizzi IP pubblicati. Un blocco messo lì per fermare i bot cattivi può fermare anche lui.</p>
+<h2>Essere primi su Google non basta</h2>
+<p>Molti pensano che ChatGPT copi i primi risultati di Google o di Bing. I numeri dicono altro. High Salience ha fatto 100 domande a ChatGPT, due volte ciascuna, il 21 ottobre 2026. Nelle risposte controllate su entrambi i motori, il <a href="https://highsalience.com/research/where-chatgpt-gets-its-information/" target="_blank" rel="noopener">79% delle pagine citate</a> non era nella prima pagina né di Google né di Bing per le stesse ricerche.</p>
+<p>Lo stesso studio ha notato che le ricerche fatte da ChatGPT erano lunghe in media 11 parole e mettevano insieme anno, marchi e termini di confronto. Una pagina che risponde a tutta la domanda in un posto solo ha più probabilità di essere scelta. Resta un limite: è un solo giorno, in inglese e negli Stati Uniti.</p>
+<p>La SEO non diventa inutile. Una pagina veloce e ben indicizzata parte comunque avvantaggiata, come spieghiamo nella guida su <a href="velocita-sito-core-web-vitals-seo-vendite.html">velocità del sito e Core Web Vitals</a>. Ma conta anche cosa c'è scritto e chi parla di te.</p>
+<h2>Cosa scrivere sulle pagine del sito</h2>
+<p>Le AI pescano frasi che stanno in piedi da sole. Una pagina che dice "siamo leader del settore" non dà niente da citare. Una che dice cosa fai, dove, per chi e a quali condizioni, sì.</p>
+<ul>
+<li>Scrivi in chiaro servizi, zona, orari e contatti, uguali su sito, scheda Google e profili social.</li>
+<li>Apri ogni pagina con la risposta alla domanda che la pagina affronta.</li>
+<li>Usa le parole dei clienti: "quanto costa", "quanto tempo serve", "si può fare se".</li>
+<li>Metti date e numeri veri, e aggiornali quando cambiano: OpenAI conta la recentezza tra i criteri.</li>
+<li>Aggiungi una pagina di domande frequenti con le risposte che dai ogni giorno al telefono.</li>
+</ul>
+<h2>Le menzioni fuori dal tuo sito</h2>
+<p>ChatGPT non si fida solo di quello che dici di te. Ahrefs ha studiato 75.000 marchi e le loro menzioni nelle risposte di ChatGPT, AI Mode e AI Overviews. Il segnale più legato alla visibilità erano le <a href="https://ahrefs.com/blog/ai-brand-visibility-correlations/" target="_blank" rel="noopener">menzioni su YouTube</a>, con una correlazione di circa 0,74. Seguivano le menzioni del marchio sul web, tra 0,66 e 0,71. Il numero di pagine del sito pesava poco: 0,19.</p>
+<p>Correlazione non vuol dire causa, e lo studio lo dice. Il senso però è chiaro: un'azienda di cui si parla in video, recensioni, articoli locali e guide di settore ha più occasioni di essere nominata. Se fai video, i consigli per i <a href="reel-aziendali-struttura-video-che-trattiene.html">reel aziendali</a> valgono anche per YouTube.</p>
+<h2>Cosa puoi ignorare</h2>
+<p>Girano molte ricette per "piacere all'AI". Google, nella sua <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">guida per le funzioni AI della ricerca</a> aggiornata il 2 dicembre 2026, ne smonta tre. Il file llms.txt e altri marcatori speciali non servono, perché la Ricerca Google non li usa. Spezzettare i testi in piccoli blocchi non è necessario. Riscrivere le pagine solo per l'AI nemmeno.</p>
+<p>Quella guida vale per Google. Nelle pagine di OpenAI che abbiamo letto, comunque, l'unica richiesta tecnica per la ricerca è lasciar passare OAI-SearchBot. Prima di pagare per file o strumenti "per l'AI", chiedi quale documento ufficiale dice che servono.</p>
+<h2>Come capire se ChatGPT ti manda clienti</h2>
+<p>Secondo le domande frequenti di OpenAI per editori e sviluppatori (ottobre 2026), i link nelle risposte di ChatGPT portano il parametro utm_source=chatgpt.com. In Google Analytics 4 trovi quindi queste visite tra le sorgenti di traffico. Per sapere cosa fanno dopo, serve un <a href="tracciamento-conversioni-ga4-tag-manager-consent-mode.html">tracciamento delle conversioni</a> fatto bene.</p>
+<p>Poi fai una prova a mano, una volta al mese. Scrivi cinque domande che farebbe un tuo cliente, sempre le stesse, e annota se compari e chi compare al posto tuo. Le risposte cambiano da una volta all'altra: guarda la tendenza, non il singolo giorno.</p>
+<h2>Il nostro parere</h2>
+<p>Comparire su ChatGPT oggi dipende più dalla chiarezza che dai trucchi. Partiremmo sempre dal controllo tecnico, che richiede pochi minuti e a volte risolve tutto. Poi lavoreremmo sulle pagine dei servizi, perché sono quelle che rispondono alle domande con cui un cliente sceglie. Per ultime le menzioni esterne: sono le più lente da costruire e le più difficili da copiare. Diffida di chi promette di metterti "primo su ChatGPT": OpenAI stessa scrive che nessuna posizione è garantita.</p>
+<p>Se il tuo sito è da rifare o da sistemare, trovi come lavoriamo nella pagina su <a href="../servizi/sviluppo-siti-web.html">siti web e landing page</a>. Per i costi di partenza c'è la guida su <a href="quanto-costa-un-sito-web.html">quanto costa un sito web</a>.</p>
+<p class="fonte">Come è nato questo articolo: le regole di OpenAI e Google vengono dalle loro pagine ufficiali, i dati dagli studi di High Salience (ottobre 2026) e Ahrefs (dicembre 2025, aggiornato ad agosto 2026), consultati il 28 dicembre 2026. Il testo è stato scritto con l'aiuto dell'intelligenza artificiale e riletto da bivio.studio.</p>
+""",
+"faq": [
+  ("Si può pagare per comparire nelle risposte di ChatGPT?", "Le risposte con le fonti non si comprano: OpenAI scrive che la posizione nei risultati non è garantita a nessuno. Per entrare nella ricerca il sito deve lasciar passare OAI-SearchBot."),
+  ("Se blocco GPTBot sparisco da ChatGPT?", "No. GPTBot serve all'addestramento dei modelli, OAI-SearchBot alla ricerca. OpenAI li tratta in modo indipendente: puoi bloccare il primo e lasciare entrare il secondo."),
+  ("Serve il file llms.txt?", "Per Google no: la sua guida del 2 dicembre 2026 dice che la Ricerca non lo usa. OpenAI, nelle pagine sulla ricerca, chiede solo di non bloccare OAI-SearchBot."),
+  ("Perché ChatGPT consiglia aziende diverse a persone diverse?", "Perché la ricerca dipende anche dalla conversazione e dalla memoria di chi chiede, come spiega OpenAI. Per questo conviene controllare la presenza nel tempo, con le stesse domande."),
+],
+},
+{
 "slug": "account-pubblicitario-meta-con-restrizioni",
 "service": "meta-ads",
 "title": "Account pubblicitario Meta con restrizioni: cosa fare?",
@@ -145,7 +209,7 @@ ARTICLES_3 = [
 <ul>
 <li>convertire, cioè portare chi visita a chiamare, scrivere o comprare;</li>
 <li><a href="tracciamento-conversioni-ga4-tag-manager-consent-mode.html">tracciare le azioni importanti</a>, nel rispetto del consenso, così sai da dove arrivano i clienti;</li>
-<li>farsi leggere bene da Google e dagli assistenti AI come ChatGPT e Gemini;</li>
+<li>farsi leggere bene da Google e dagli assistenti AI come ChatGPT e Gemini (vedi <a href="come-comparire-su-chatgpt.html">come comparire su ChatGPT</a>);</li>
 <li>proteggere i dati di chi lo usa.</li>
 </ul>
 <p>L'AI può aiutare in ognuno di questi punti. Serve però qualcuno che sappia cosa chiederle e, soprattutto, che si accorga quando sbaglia. Se ti basta lanciare una sola offerta, puoi partire da una <a href="landing-page-che-converte-struttura-ed-errori.html">landing page</a>.</p>
