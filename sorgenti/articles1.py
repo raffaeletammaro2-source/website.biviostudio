@@ -80,7 +80,7 @@ ARTICLES_1 = [
 <li><strong>Parti da un solo caso d'uso</strong>, con un obiettivo misurabile come tempo di risposta o ore risparmiate.</li>
 <li><strong>Prevedi un controllo umano</strong> sulle comunicazioni ai clienti, almeno nelle prime settimane.</li>
 <li><strong>Dai all'AI fonti affidabili</strong>: documenti aggiornati, listini, procedure. Risponde bene solo se ha le informazioni giuste.</li>
-<li><strong>Verifica la privacy</strong>: scegli servizi conformi al GDPR, limita i dati personali condivisi e informa i clienti quando parlano con un assistente automatico.</li>
+<li><strong>Verifica la privacy</strong>: scegli servizi conformi al GDPR, limita i dati personali condivisi e informa i clienti quando parlano con un assistente automatico. Quale piano di ChatGPT protegge meglio i dati lo spieghiamo in <a href="chatgpt-per-aziende-quale-piano.html">ChatGPT per aziende</a>.</li>
 </ul>
 <h2>Cosa l'AI non fa</h2>
 <p>L'intelligenza artificiale non sostituisce strategia, relazione con il cliente e decisioni. Può sbagliare, soprattutto quando le mancano informazioni, e per questo va inserita in processi con regole chiare. Usata così, permette a un team piccolo di gestire volumi che prima richiedevano più persone.</p>
