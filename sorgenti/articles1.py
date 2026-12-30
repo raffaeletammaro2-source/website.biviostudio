@@ -211,7 +211,7 @@ ARTICLES_1 = [
 <h3>4. Come funziona</h3>
 <p>Tre o quattro passaggi che spiegano cosa accade dopo il clic riducono l'incertezza.</p>
 <h3>5. Prove sociali</h3>
-<p>Recensioni reali, loghi di clienti, numeri verificabili, casi studio. Sono la risposta alla domanda "perché dovrei fidarmi?".</p>
+<p>Recensioni reali, loghi di clienti, numeri verificabili, casi studio. Sono la risposta alla domanda "perché dovrei fidarmi?". Per raccoglierne di più trovi i passaggi in <a href="come-avere-recensioni-su-google.html">come avere più recensioni su Google</a>.</p>
 <h3>6. Risposte alle obiezioni</h3>
 <p>Una sezione di domande frequenti affronta prezzo, tempi, garanzie e dubbi tipici. Ogni obiezione non risolta è un motivo per uscire dalla pagina.</p>
 <h3>7. Modulo essenziale</h3>
