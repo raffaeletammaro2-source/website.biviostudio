@@ -2,6 +2,72 @@
 # Articoli dal 15/12/2026 in poi. Il più recente in alto.
 ARTICLES_3 = [
 {
+"slug": "meta-verified-per-aziende-quanto-costa",
+"service": "gestione-social-media",
+"title": "Meta Verified per aziende: quanto costa e conviene?",
+"seo": "Meta Verified per aziende: costi e novità di Meta One",
+"desc": "Meta Verified per aziende parte da 14,99 dollari al mese per profilo. Da settembre 2026 arriva Meta One: piani, cosa include e quando conviene pagarlo.",
+"date": "2027-01-08", "read": 6,
+"summary": [
+  "Meta Verified per le aziende costa da 14,99 dollari al mese per ogni Pagina Facebook, account Instagram o numero WhatsApp. I piani più alti costano 49,99, 149,99 e 499,99 dollari.",
+  "Dal 15 settembre 2026 Meta ha lanciato Meta One, che parte dallo stesso prezzo e aggiunge strumenti di gestione e risposte automatiche su WhatsApp.",
+  "Chi ha già Meta Verified per ora non deve fare nulla: Meta avviserà quando si potrà passare a Meta One.",
+  "Le pagine ufficiali mostrano i prezzi in dollari e avvisano che piani e disponibilità cambiano per Paese e account: il prezzo esatto si vede al momento dell'iscrizione.",
+  "Conviene soprattutto a chi subisce profili falsi o ha bisogno di un'assistenza Meta più rapida. Il badge da solo non porta clienti.",
+],
+"body": """
+<p>Meta Verified per le aziende costa da 14,99 dollari al mese per ogni profilo: una Pagina Facebook, un account Instagram o un numero WhatsApp, secondo la <a href="https://www.facebook.com/business/tools/meta-verified-for-business" target="_blank" rel="noopener">pagina ufficiale di Meta</a>. I piani superiori arrivano a 499,99 dollari. Da settembre 2026 però Meta ha lanciato Meta One, un abbonamento più ampio che parte dallo stesso prezzo. Qui vediamo cosa paghi, cosa cambia con Meta One e quando ha senso.</p>
+<h2>Cos'è Meta Verified per le aziende</h2>
+<p>Meta Verified è l'abbonamento che dà la spunta blu a un profilo aziendale dopo un controllo dei dati. Oltre al badge include la protezione contro chi si spaccia per te, un'assistenza via chat ed email attiva 24 ore su 24 e alcune funzioni in più sul profilo. Meta controlla la candidatura e risponde entro 3 giorni lavorativi. Può chiedere nome, indirizzo, sito web e telefono dell'azienda.</p>
+<p>Il punto da ricordare: i vantaggi valgono solo per il profilo incluso nell'abbonamento. Se vuoi la spunta su Facebook e su Instagram paghi due abbonamenti. Meta indica uno sconto del 20% sul totale quando li prendi insieme.</p>
+<h2>Quanto costa: i quattro piani</h2>
+<p>Meta pubblica quattro piani di Meta Verified per le aziende, con prezzi in dollari per singolo profilo:</p>
+<ul>
+<li>Standard, 14,99 dollari al mese: badge, protezione contro i profili falsi, assistenza migliorata;</li>
+<li>Plus, 49,99 dollari al mese: più indirizzi e profili collegati, link nei reel, più canali verificati su WhatsApp;</li>
+<li>Premium, 149,99 dollari al mese: limiti più alti e protezione anche per 2 dipendenti;</li>
+<li>Max, 499,99 dollari al mese: protezione per 5 dipendenti e monitoraggio attivo delle richieste di assistenza.</li>
+</ul>
+<p>La pagina avvisa che piani, vantaggi e disponibilità possono variare in base al Paese, all'app e all'account. Meta decide anche quali piani mostrarti in base all'attività del profilo, come visite, interazioni e visualizzazioni delle storie. Per questo il prezzo finale in Italia, in euro e con le tasse, lo vedi solo nella schermata di iscrizione.</p>
+<h2>Cosa cambia con Meta One</h2>
+<p>Il 15 settembre 2026 Meta ha presentato <a href="https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/" target="_blank" rel="noopener">Meta One</a>, un servizio in abbonamento per persone, creator e aziende. Le app restano gratuite. Per le aziende ci sono quattro piani, anche qui con prezzo per profilo, come spiega l'<a href="https://business.meta.com/news/introducing-meta-one-plans-for-businesses/" target="_blank" rel="noopener">annuncio di Meta per le aziende</a>.</p>
+<div class="tab"><table>
+<thead><tr><th scope="col">Piano Meta One</th><th scope="col">Prezzo al mese</th><th scope="col">Cosa aggiunge</th></tr></thead>
+<tbody>
+<tr><td>Essential</td><td>da 14,99 dollari</td><td>Badge dopo la verifica, protezione dai profili falsi, 1 canale verificato su WhatsApp, più risposte dell'assistente AI di Meta su WhatsApp</td></tr>
+<tr><td>Advanced</td><td>da 49,99 dollari</td><td>Storie programmate fino a 30 giorni, link nei post e nei reel, statistiche esportabili, 1 ticket di assistenza al mese, 500 crediti per i messaggi broadcast</td></tr>
+<tr><td>Expert</td><td>da 149 dollari</td><td>5 ticket di assistenza al mese, 5 canali verificati, 10 account business protetti</td></tr>
+<tr><td>Max</td><td>da 499 dollari</td><td>Ticket di assistenza senza limiti mensili e la capacità più alta dell'assistente AI</td></tr>
+</tbody></table></div>
+<p class="fonte">Fonti: annuncio di Meta del 15 settembre 2026 e pagina italiana di Meta One per le aziende, consultate il 30 dicembre 2026. Prezzi in dollari, come li pubblica Meta.</p>
+<p>Meta scrive che Meta One "builds on Meta Verified", cioè lo amplia. Per chi è già abbonato a Meta Verified non cambia nulla per ora: Meta avviserà quando si potrà passare al nuovo piano. Su WhatsApp Business i nuovi abbonati idonei possono avere 7 giorni di prova gratuita, poi l'abbonamento si rinnova se non lo annulli.</p>
+<h2>La spunta blu porta più clienti?</h2>
+<p>No, non da sola. Il badge dice che il profilo è davvero tuo. Non migliora i contenuti, non abbassa il costo delle inserzioni e non garantisce più follower. Le funzioni che possono aiutare la visibilità, come i link nei reel o la programmazione, sono nei piani più cari.</p>
+<p>Il valore vero sta in due punti. Il primo è la protezione: se qualcuno apre un profilo falso con il tuo nome per truffare i clienti, hai un canale diretto per farlo togliere. Il secondo è l'assistenza: quando un profilo viene bloccato, parlare con una persona di Meta può far risparmiare giorni. Ne abbiamo parlato nella guida all'<a href="account-pubblicitario-meta-con-restrizioni.html">account pubblicitario Meta con restrizioni</a>.</p>
+<h2>Quando conviene e quando no</h2>
+<p>Conviene se il tuo marchio è conosciuto e qualcuno ha già creato profili falsi, se ricevi molti messaggi dai clienti e un blocco ti fermerebbe le vendite, o se investi in pubblicità e ti serve un'assistenza più rapida.</p>
+<p>Può aspettare se il profilo è nuovo e pubblica poco, se il problema è che i contenuti non funzionano, o se nessuno ha mai tentato di impersonarti. In questi casi conviene prima lavorare su un <a href="piano-editoriale-social-come-costruirlo.html">piano editoriale</a> e su <a href="reel-aziendali-struttura-video-che-trattiene.html">reel che trattengono</a>.</p>
+<h2>Come attivarlo</h2>
+<ol>
+<li>Controlla che il profilo sia aziendale o professionale e collegato al portfolio aziendale di Meta.</li>
+<li>Attiva l'autenticazione a due fattori per tutti gli amministratori.</li>
+<li>Prepara nome, indirizzo, sito e telefono uguali a quelli dei documenti dell'azienda.</li>
+<li>Apri la sezione Meta Verified o Meta One da Meta Business Suite, dall'app Instagram o da WhatsApp Business.</li>
+<li>Scegli il piano, controlla il prezzo in euro mostrato e invia la candidatura.</li>
+</ol>
+<p>Se un piano non compare, può dipendere dal Paese o dall'attività del profilo: Meta non mostra a tutti le stesse offerte.</p>
+<h2>Il nostro parere</h2>
+<p>Per la maggior parte delle piccole aziende il piano di partenza basta, e solo sul profilo dove arrivano più clienti. I piani da 149 e 499 dollari hanno senso per chi gestisce molti profili, molti dipendenti esposti o grandi volumi di messaggi. Prima di pagare chiediti quale problema vuoi risolvere: se è la fiducia o l'assistenza, l'abbonamento aiuta; se è la crescita, serve altro. Se vuoi capire cosa comprende una gestione professionale dei profili, trovi tutto nella pagina sulla <a href="../servizi/gestione-social-media.html">gestione dei social media</a>.</p>
+<p class="fonte">Come è nato questo articolo: prezzi e funzioni vengono dalle pagine ufficiali di Meta su Meta Verified e Meta One, consultate il 30 dicembre 2026. Il testo è stato scritto con l'aiuto dell'intelligenza artificiale e riletto da bivio.studio.</p>
+""",
+"faq": [
+  ("Meta Verified si paga in euro?", "Le pagine ufficiali di Meta mostrano i prezzi in dollari e avvisano che cambiano per Paese e account. Il prezzo che pagherai, in euro, lo vedi nella schermata di iscrizione prima di confermare."),
+  ("Con un abbonamento ho la spunta su Facebook e Instagram?", "No. Il prezzo vale per un solo profilo: una Pagina Facebook, un account Instagram o un numero WhatsApp. Per due profili servono due abbonamenti, con lo sconto del 20% che Meta indica per Facebook e Instagram insieme."),
+  ("Se ho già Meta Verified devo passare a Meta One?", "Per ora no. Meta scrive che per gli abbonati attuali non cambia nulla e che li avviserà quando potranno passare a Meta One."),
+  ("Si può disdire?", "Sì. Meta indica che puoi annullare l'abbonamento in qualsiasi momento."),
+],
+},
+{
 "slug": "quanto-costa-google-ads-al-mese",
 "service": "google-ads",
 "title": "Quanto costa Google Ads al mese?",
@@ -197,6 +263,7 @@ ARTICLES_3 = [
 <p>Non avere fretta di inviare. Meta scrive che i controlli si possono chiedere un numero limitato di volte e che, a riesame concluso, la decisione è definitiva. Prima salva le schermate del messaggio, rileggi gli annunci rifiutati e controlla la pagina a cui portano.</p>
 <h2>Quanto tempo ci vuole per riavere l'account</h2>
 <p>In genere 48 ore, ma Meta avvisa che può volerci di più. Se la richiesta viene accolta, le inserzioni pubblicate prima del blocco restano ferme: vanno riattivate a mano in Gestione inserzioni. È un dettaglio facile da perdere, e si rischia di aspettare giorni davanti a campagne spente.</p>
+<p>Chi ha Meta Verified o un piano Meta One ha accesso a un'assistenza più diretta: costi e piani sono nella guida a <a href="meta-verified-per-aziende-quanto-costa.html">Meta Verified per aziende</a>.</p>
 <p>C'è poi una scadenza da segnare sul calendario. Se l'account è disabilitato per una violazione e per 6 mesi non può essere ripristinato, <a href="https://www.facebook.com/business/help/422289316306981" target="_blank" rel="noopener">secondo Meta</a> non si recupera più. In certi casi la chiusura definitiva può arrivare anche prima.</p>
 <h2>Se il problema è un pagamento</h2>
 <p>È il caso più semplice. Quando la carta non funziona, Meta mette in pausa le inserzioni e disabilita l'account <a href="https://www.facebook.com/business/help/268196136699959" target="_blank" rel="noopener">finché non saldi l'importo dovuto</a>. Vai in "Fatturazione e pagamenti", scegli l'account, apri "Metodi di pagamento" e premi "Paga ora".</p>
