@@ -2,6 +2,67 @@
 # Articoli dal 15/12/2026 in poi. Il più recente in alto.
 ARTICLES_3 = [
 {
+"slug": "chatgpt-per-aziende-quale-piano",
+"service": "consulenza-formazione-marketing",
+"title": "ChatGPT per aziende: quale piano scegliere e quanto costa?",
+"seo": "ChatGPT per aziende: quale piano scegliere e quanto costa",
+"desc": "ChatGPT Business costa 21 euro al mese a utente con pagamento annuale. Differenze con Plus, Pro ed Enterprise e cosa cambia per i dati aziendali.",
+"date": "2027-01-13", "read": 6,
+"summary": [
+  "ChatGPT Business costa 21 euro al mese per utente con pagamento annuale, 26 euro con pagamento mensile (listino OpenAI, posto Standard).",
+  "I piani personali costano 8 euro (Go), 23 euro (Plus) e da 103 euro (Pro) al mese. Enterprise ha un prezzo su richiesta.",
+  "Nei piani Free, Plus e Pro le conversazioni servono a migliorare i modelli, salvo che tu lo disattivi. In Business ed Enterprise OpenAI non le usa per l'addestramento.",
+  "Business si attiva anche con un solo utente e arriva a 200. La residenza dei dati in Europa c'è solo in Enterprise.",
+  "Per un professionista da solo può bastare Plus con le impostazioni giuste. Quando più persone condividono documenti dei clienti, conviene Business.",
+],
+"body": """
+<p>ChatGPT per le aziende costa 21 euro al mese per utente con il piano Business pagato ogni anno, o 26 euro con pagamento mensile, secondo il <a href="https://openai.com/business/chatgpt-pricing/" target="_blank" rel="noopener">listino di OpenAI</a>. Per un solo professionista può bastare anche il piano personale Plus, a 23 euro. La scelta dipende soprattutto da chi lo usa e da quali dati ci metti dentro. Qui confrontiamo i piani e vediamo quando conviene passare a quello aziendale.</p>
+<h2>I piani di ChatGPT a confronto</h2>
+<div class="tab"><table>
+<thead><tr><th scope="col">Piano</th><th scope="col">Prezzo al mese</th><th scope="col">Per chi è pensato</th></tr></thead>
+<tbody>
+<tr><td>Free</td><td>0 euro</td><td>Uso occasionale, con limiti su file, immagini e ricerche</td></tr>
+<tr><td>Go</td><td>8 euro</td><td>Uso personale più frequente; può includere annunci</td></tr>
+<tr><td>Plus</td><td>23 euro</td><td>Uso personale intenso, con progetti e modelli più avanzati</td></tr>
+<tr><td>Pro</td><td>da 103 euro</td><td>Uso molto intenso, con tre livelli di utilizzo</td></tr>
+<tr><td>Business, posto Standard</td><td>21 euro annuale, 26 mensile, per utente</td><td>Gruppi da 1 a 200 persone</td></tr>
+<tr><td>Business, posto Premium</td><td>105 euro annuale, 130 mensile, per utente</td><td>Chi nel gruppo lo usa molto</td></tr>
+<tr><td>Enterprise</td><td>su richiesta</td><td>Aziende grandi con esigenze di sicurezza e controllo</td></tr>
+</tbody></table></div>
+<p class="fonte">Fonti: pagine prezzi di <a href="https://chatgpt.com/it-IT/pricing" target="_blank" rel="noopener">ChatGPT</a> e di ChatGPT Business, consultate il 30 dicembre 2026. Le pagine non dicono se l'IVA è compresa: controlla il totale al momento del pagamento.</p>
+<p>Le pagine di assistenza di OpenAI riportano gli stessi piani anche in dollari e avvisano che i prezzi possono cambiare per Paese e valuta. Il prezzo da considerare è quello che vedi alla cassa.</p>
+<h2>La differenza che conta: i dati</h2>
+<p>Il punto che distingue davvero i piani è cosa succede a ciò che scrivi. Nella <a href="https://help.openai.com/en/articles/7730893-data-controls-faq" target="_blank" rel="noopener">guida ai controlli dei dati</a> OpenAI scrive che nei piani personali Free, Plus e Pro la condivisione dei dati per migliorare i modelli è attiva per impostazione predefinita. Si spegne da Impostazioni, Controlli dati, voce "Migliora il modello per tutti".</p>
+<p>Nei piani Business, Enterprise ed Edu invece OpenAI non usa i contenuti per addestrare i modelli, salvo scelta diversa dell'azienda. La pagina sulla <a href="https://openai.com/enterprise-privacy/" target="_blank" rel="noopener">privacy per le aziende</a>, aggiornata l'8 gennaio 2026, aggiunge che input e risposte restano tuoi, che gli amministratori decidono per quanto tempo conservare i dati e che per Business si può firmare un accordo sul trattamento dei dati per il GDPR.</p>
+<p>Attenzione a un dettaglio: anche con l'addestramento spento, se lasci un pollice su o giù a una risposta, quella conversazione può essere usata per addestrare i modelli. Lo scrive la stessa guida.</p>
+<h2>Cosa aggiunge ChatGPT Business</h2>
+<ul>
+<li>uno spazio di lavoro condiviso, con fattura unica e gestione degli utenti;</li>
+<li>accesso con il sistema aziendale di login (SSO) e verifica in due passaggi;</li>
+<li>collegamenti a Google Workspace, Microsoft 365, Slack e GitHub;</li>
+<li>crediti mensili per usare i modelli anche da altri programmi: 20 dollari per ogni posto Standard, fino a 500 dollari per spazio di lavoro;</li>
+<li>un audit di sicurezza SOC 2 Type 2 completato.</li>
+</ul>
+<p>Si parte anche con un solo utente pagante. Dal 24 agosto 2026 il massimo è di 200 posti per abbonamento, come indicano le <a href="https://help.openai.com/en/articles/8542115-chatgpt-business-general-faq" target="_blank" rel="noopener">domande frequenti su Business</a>. Un limite da sapere prima: in Business non c'è l'esportazione autonoma dei dati.</p>
+<h2>Quando serve Enterprise</h2>
+<p>Enterprise aggiunge controlli che a una piccola azienda di solito non servono: gestione automatica degli utenti, chiavi di cifratura proprie, liste di indirizzi autorizzati, regole di conservazione su misura. Soprattutto offre la residenza dei dati in dieci regioni, tra cui l'Unione europea, che in Business non c'è. Se un cliente o un regolamento di settore ti chiede che i dati restino in Europa, è questo il piano da valutare. Il prezzo si concorda con OpenAI.</p>
+<h2>Un esempio di calcolo</h2>
+<p>Un ufficio con 5 persone che usano ChatGPT ogni giorno. Con Business Standard annuale spende 105 euro al mese, cioè 1.260 euro l'anno, secondo il listino. Con cinque Plus personali spenderebbe 115 euro al mese, senza spazio condiviso e con le chat sparse in cinque account privati. Se una persona usa ChatGPT molto più delle altre, può avere un posto Premium mentre il resto del gruppo resta su Standard.</p>
+<h2>Quando basta il piano personale</h2>
+<p>Plus può bastare a un professionista che lavora da solo, se spegne l'opzione di addestramento e non inserisce dati sensibili dei clienti. Diventa stretto quando più persone devono condividere documenti, progetti o istruzioni, quando qualcuno lascia l'azienda con le chat nel suo account privato, o quando un cliente chiede garanzie scritte sul trattamento dei dati.</p>
+<p>Prima di scegliere il piano chiarisci a cosa ti serve. Trovi qualche idea nella guida alle <a href="intelligenza-artificiale-in-azienda-attivita-da-automatizzare.html">attività da affidare all'intelligenza artificiale</a>. Se ti serve qualcosa che lavora da solo, per esempio rispondere ai clienti su WhatsApp, è un altro discorso: lo spieghiamo nell'articolo sugli <a href="agenti-ai-per-aziende-cosa-fanno-quanto-costano.html">agenti AI per aziende</a>.</p>
+<h2>Il nostro parere</h2>
+<p>Il piano conta meno di come lo usa il gruppo. Abbonamenti costosi restano inutili se ognuno improvvisa le richieste e nessuno controlla le risposte. Partiremmo con pochi posti, due o tre usi precisi e regole chiare su quali dati si possono inserire. Poi, dopo un mese, guarderemmo chi lo usa davvero prima di aggiungere persone. Per organizzare questo passaggio può servire un <a href="formazione-team-marketing-piano-90-giorni.html">piano di formazione di 90 giorni</a>, e nella pagina su <a href="../servizi/consulenza-formazione-marketing.html">consulenza e formazione</a> trovi come lavoriamo con i gruppi interni.</p>
+<p class="fonte">Come è nato questo articolo: prezzi e regole vengono dalle pagine ufficiali di OpenAI su prezzi, privacy per le aziende e controlli dei dati, consultate il 30 dicembre 2026. Il testo è stato scritto con l'aiuto dell'intelligenza artificiale e riletto da bivio.studio.</p>
+""",
+"faq": [
+  ("ChatGPT Business ha un numero minimo di utenti?", "No. Secondo le domande frequenti di OpenAI si può aprire uno spazio Business con un solo posto pagato, Standard o Premium, fino a un massimo di 200."),
+  ("Con ChatGPT Plus i miei dati addestrano i modelli?", "Per impostazione predefinita sì, nei piani Free, Plus e Pro. Puoi spegnerlo da Impostazioni, Controlli dati, voce “Migliora il modello per tutti”. In Business ed Enterprise l'addestramento è spento di base."),
+  ("I dati di ChatGPT Business restano in Europa?", "Non necessariamente. Nella tabella di OpenAI la residenza dei dati, anche nell'Unione europea, è prevista solo per Enterprise."),
+  ("Conviene il pagamento annuale?", "Per Business sì, se sei sicuro di usarlo: il posto Standard costa 21 euro al mese invece di 26. I posti aggiunti durante l'anno si pagano in proporzione."),
+],
+},
+{
 "slug": "quanto-costa-google-ads-al-mese",
 "service": "google-ads",
 "title": "Quanto costa Google Ads al mese?",
