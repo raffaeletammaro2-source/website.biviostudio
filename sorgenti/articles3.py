@@ -2,6 +2,80 @@
 # Articoli dal 15/12/2026 in poi. Il più recente in alto.
 ARTICLES_3 = [
 {
+"slug": "come-avere-recensioni-su-google",
+"service": "automazione-processi-ai",
+"title": "Come avere più recensioni su Google per la tua attività?",
+"seo": "Come avere più recensioni su Google: metodi e regole",
+"desc": "Per avere più recensioni su Google devi chiederle a tutti, con il link o il QR del tuo profilo. Cosa vietano Google e la legge 34/2026, e come rispondere.",
+"date": "2027-01-04", "read": 6,
+"summary": [
+  "Il modo più semplice per avere più recensioni su Google è chiederle a ogni cliente, con il link o il codice QR che Google crea dal Profilo dell'attività.",
+  "Google vieta sconti, omaggi o altri vantaggi in cambio di una recensione, e vieta di chiederle solo ai clienti contenti.",
+  "Per ristoranti, hotel e attrazioni turistiche, dal 7 aprile 2026 la legge 34/2026 rende illecita una recensione scritta oltre 30 giorni dopo l'esperienza o ottenuta con uno sconto.",
+  "Nell'indagine BrightLocal 2026 su 1.002 consumatori statunitensi, l'89% si aspetta che il titolare risponda alle recensioni.",
+  "La richiesta si può automatizzare: un messaggio dopo l'acquisto o la visita, con il link diretto.",
+],
+"body": """
+<p>Per avere più recensioni su Google devi chiederle a ogni cliente, nel momento giusto, con il link o il codice QR che Google crea per il tuo Profilo dell'attività. Lo indica la stessa <a href="https://support.google.com/business/answer/3474122?hl=it" target="_blank" rel="noopener">guida di Google</a>, che però mette anche dei paletti: niente sconti in cambio e niente richieste fatte solo ai clienti soddisfatti. Qui vediamo come chiederle, cosa non fare e come rispondere.</p>
+<h2>Perché le recensioni contano ancora</h2>
+<p>Chi cerca un'attività vicina guarda le stelle prima del sito. Secondo il <a href="https://www.brightlocal.com/research/local-consumer-review-survey/" target="_blank" rel="noopener">Local Consumer Review Survey 2026 di BrightLocal</a>, il 97% dei consumatori legge recensioni online e il 74% considera solo quelle degli ultimi tre mesi. Il 47% non sceglie un'attività con meno di 20 recensioni. Il campione è statunitense, quindi prendilo come una tendenza e non come un dato italiano.</p>
+<p>Lo stesso studio mostra un calo: Google resta la piattaforma più usata per le recensioni locali, ma è passata dall'83% del 2025 al 71% del 2026. Facebook e ChatGPT si prendono una parte delle ricerche. Le recensioni su Google restano comunque quelle che compaiono su Maps, accanto al tuo nome.</p>
+<h2>Come creare il link e il codice QR</h2>
+<p>Google ha una funzione apposta, descritta nella pagina su come <a href="https://support.google.com/business/answer/16816815?hl=it" target="_blank" rel="noopener">creare un link o un codice QR per le recensioni</a>:</p>
+<ol>
+<li>apri il tuo Profilo dell'attività su Google;</li>
+<li>scegli "Leggi recensioni" e poi "Ottieni più recensioni";</li>
+<li>copia il link, oppure scarica il codice QR con il tasto destro del mouse.</li>
+</ol>
+<p>Il codice QR si genera solo da computer, non da telefono. Chi lascia la recensione deve avere un account Google: per un cliente con Gmail o un telefono Android è già così.</p>
+<h2>Dove e quando chiederle</h2>
+<p>La richiesta funziona quando arriva subito dopo un buon momento: la consegna, la fine di un trattamento, il pagamento del conto. Google stesso suggerisce di stampare il QR in negozio, di metterlo sugli scontrini e nelle email di ringraziamento. Puoi mandare il link anche su WhatsApp.</p>
+<div class="tab"><table>
+<thead><tr><th scope="col">Canale</th><th scope="col">Quando usarlo</th><th scope="col">Cosa scrivere</th></tr></thead>
+<tbody>
+<tr><td>Codice QR sul bancone o sul conto</td><td>Ristoranti, negozi, studi con sala d'attesa</td><td>Una riga: "Com'è andata? Raccontalo su Google"</td></tr>
+<tr><td>WhatsApp o SMS</td><td>Dopo un appuntamento o una consegna</td><td>Grazie, una domanda e il link diretto</td></tr>
+<tr><td>Email dopo l'acquisto</td><td>E-commerce e servizi su prenotazione</td><td>Il link in alto, non in fondo al messaggio</td></tr>
+<tr><td>Firma delle email</td><td>Studi professionali e aziende B2B</td><td>"Ti siamo stati utili? Lasciaci una recensione"</td></tr>
+</tbody></table></div>
+<p class="fonte">Canali suggeriti dalla guida di Google sulle richieste di recensioni, consultata il 30 dicembre 2026.</p>
+<p>Se hai un CRM o un gestionale delle prenotazioni, il messaggio può partire da solo qualche ora dopo la visita. È lo stesso principio del <a href="lead-nurturing-follow-up-contatti.html">follow-up dei contatti</a>: chiedere al momento giusto, senza dover ricordarsene ogni volta.</p>
+<h2>Cosa vietano le regole di Google</h2>
+<p>Le <a href="https://support.google.com/contributionpolicy/answer/7400114?hl=it" target="_blank" rel="noopener">norme sui contenuti di Google Maps</a> trattano come "coinvolgimento fasullo" diverse pratiche comuni. I commercianti non possono:</p>
+<ul>
+<li>offrire pagamenti, sconti o omaggi in cambio di una recensione, o della rimozione di una recensione negativa;</li>
+<li>scoraggiare le recensioni negative o chiedere le recensioni solo ai clienti soddisfatti;</li>
+<li>chiedere al personale di raccogliere un certo numero di recensioni;</li>
+<li>fare pressione sui clienti mentre sono nel locale, o chiedere di scrivere contenuti precisi.</li>
+</ul>
+<p>Chiedere una recensione resta permesso, purché racconti un'esperienza vera e non ci sia nulla in cambio. Le recensioni che violano le norme vengono rimosse, e Google può limitare o chiudere gli account coinvolti.</p>
+<h2>Cosa dice la legge italiana dal 2026</h2>
+<p>La <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-03-11;34!vig=2026-04-07;34~art19" target="_blank" rel="noopener">legge 11 marzo 2026, n. 34</a>, la legge annuale sulle piccole e medie imprese, ha un capo intero contro le false recensioni. È in vigore dal 7 aprile 2026 e riguarda ristorazione, strutture ricettive e termali e attrazioni turistiche in Italia.</p>
+<p>Per queste attività una recensione è lecita solo se arriva da chi ha usato davvero il servizio, entro 30 giorni, e se non è il frutto di sconti, benefici o altre utilità. Dopo due anni dalla pubblicazione non è più lecita. Una recensione accompagnata dalla prova di uno scontrino o di una fattura si presume autentica. Comprare o vendere recensioni è vietato, e i controlli spettano all'Autorità garante della concorrenza e del mercato.</p>
+<p>Per un ristorante questo cambia il tempismo: il messaggio con il link va mandato nei giorni subito dopo la cena, non un mese dopo.</p>
+<h2>Come rispondere, anche alle negative</h2>
+<p>Nello studio BrightLocal l'89% dei consumatori si aspetta una risposta dal titolare, e il 42% evita un'attività che ignora del tutto le sue recensioni. Le risposte con lo stampino invece allontanano: il 50% dice che lo rendono meno propenso a scegliere quell'attività.</p>
+<p>Google consiglia risposte brevi, gentili e senza tono di vendita. Davanti a una critica:</p>
+<ol>
+<li>ringrazia e scusati se c'è stato un problema vero;</li>
+<li>spiega cosa è successo, senza dati personali del cliente;</li>
+<li>indica come rimedierai o come ricontattarti;</li>
+<li>firma con il tuo nome.</li>
+</ol>
+<p>Prima di poter rispondere devi aver verificato l'attività. Google controlla le risposte prima di pubblicarle: di solito servono pochi minuti, a volte fino a 30 giorni.</p>
+<h2>Il nostro parere</h2>
+<p>Il punto debole di quasi tutte le attività è la costanza: si chiedono recensioni per una settimana e poi ci si dimentica. Per questo conviene un sistema che chieda a tutti, ogni volta, con lo stesso messaggio. Una recensione negativa tra tante positive non fa danni, e Google stesso scrive che un mix di giudizi sembra più affidabile. Fanno danni invece le stelle ferme da un anno o una critica rimasta senza risposta. Se hai un sito, mostra le recensioni vicino al pulsante di contatto, come spieghiamo nella guida alla <a href="landing-page-che-converte-struttura-ed-errori.html">landing page che converte</a>.</p>
+<p>Il messaggio automatico dopo la visita è uno dei primi lavori che facciamo nelle <a href="../servizi/automazione-processi-ai.html">automazioni per le aziende</a>. Per sceglierne lo strumento può servirti anche la guida al <a href="crm-per-piccole-imprese-come-sceglierlo.html">CRM per piccole imprese</a>.</p>
+<p class="fonte">Come è nato questo articolo: regole e cifre vengono dalle pagine ufficiali di Google, dal testo della legge 34/2026 su Normattiva e dallo studio BrightLocal, consultati il 30 dicembre 2026. Il testo è stato scritto con l'aiuto dell'intelligenza artificiale e riletto da bivio.studio.</p>
+""",
+"faq": [
+  ("Si possono comprare recensioni su Google?", "No. Google rimuove le recensioni pagate e può chiudere gli account coinvolti. In Italia la legge 34/2026 vieta anche l'acquisto e la vendita di recensioni per ristoranti, hotel e attrazioni turistiche."),
+  ("Posso offrire uno sconto a chi lascia una recensione?", "No, nemmeno se la recensione è sincera. Per Google è coinvolgimento fasullo, e per ristorazione e turismo la legge rende illecita la recensione ottenuta con sconti o benefici."),
+  ("Si può cancellare una recensione negativa?", "Solo se viola le norme di Google, per esempio se è falsa, offensiva o scritta da chi non è mai stato cliente. In quel caso la segnali dal Profilo dell'attività. Una critica sincera resta: la cosa migliore è rispondere bene."),
+  ("Quante recensioni servono?", "Non c'è un numero fisso. Nello studio BrightLocal 2026 il 47% dei consumatori non sceglie un'attività con meno di 20 recensioni, e il 74% guarda solo quelle degli ultimi tre mesi: conta anche la continuità."),
+],
+},
+{
 "slug": "quanto-costa-google-ads-al-mese",
 "service": "google-ads",
 "title": "Quanto costa Google Ads al mese?",
