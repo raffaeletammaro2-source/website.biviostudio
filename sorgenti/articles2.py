@@ -352,7 +352,7 @@ ARTICLES_2 = [
 <h2>6. Metodi di pagamento diffusi</h2>
 <p>Carte, PayPal, Apple Pay e Google Pay e, dove ha senso, pagamenti rateali. I pagamenti rapidi da smartphone riducono i passaggi e gli abbandoni.</p>
 <h2>7. Fiducia e garanzie</h2>
-<p>Politica di reso chiara, contatti visibili, assistenza raggiungibile anche via chat o WhatsApp, pagamenti sicuri. Per un negozio poco conosciuto questi elementi fanno spesso la differenza.</p>
+<p>Politica di reso chiara, contatti visibili, assistenza raggiungibile anche via chat o WhatsApp, pagamenti sicuri. Per un negozio poco conosciuto questi elementi fanno spesso la differenza. Se hai più di 10 persone o superi i 2 milioni di fatturato, controlla anche gli obblighi dell'<a href="european-accessibility-act-sito-obbligato.html">European Accessibility Act</a>.</p>
 <h2>8. Email di recupero del carrello</h2>
 <p>Una sequenza automatica di email, inviata a chi ha lasciato i prodotti nel carrello, recupera una parte delle vendite perse. Funziona meglio con un primo promemoria dopo poche ore, senza sconto, e un eventuale incentivo solo nei messaggi successivi.</p>
 <h2>9. Ricerca interna e navigazione</h2>

@@ -2,6 +2,77 @@
 # Articoli dal 15/12/2026 in poi. Il più recente in alto.
 ARTICLES_3 = [
 {
+"slug": "european-accessibility-act-sito-obbligato",
+"service": "sviluppo-siti-web",
+"title": "European Accessibility Act: il tuo sito è obbligato?",
+"seo": "European Accessibility Act: il tuo sito è obbligato?",
+"desc": "Dal 28 giugno 2025 e-commerce, banche e trasporti devono avere siti e app accessibili. Chi è obbligato, chi è esentato e quali sanzioni si rischiano.",
+"date": "2027-01-15", "read": 6,
+"summary": [
+  "In Italia l'European Accessibility Act è il decreto legislativo 82/2022: si applica ai servizi forniti dal 28 giugno 2025.",
+  "Riguarda tra gli altri e-commerce, servizi bancari per consumatori, trasporto passeggeri, e-book e comunicazioni elettroniche.",
+  "Sono esentate le microimprese che forniscono servizi: meno di 10 persone e fatturato o bilancio annuo fino a 2 milioni di euro.",
+  "Vigila AgID. Le sanzioni vanno da 5.000 a 40.000 euro per chi non rispetta i requisiti.",
+  "La norma tecnica di riferimento indicata da AgID è la EN 301 549 v.3.2.1, che ha molti elementi in comune con le WCAG 2.1.",
+],
+"body": """
+<p>Il tuo sito è obbligato dall'European Accessibility Act se vendi online ai consumatori, o offri servizi bancari, di trasporto passeggeri o e-book, e non sei una microimpresa. In Italia la regola è il <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2022-05-27;82" target="_blank" rel="noopener">decreto legislativo 82/2022</a>, che si applica ai servizi forniti dal 28 giugno 2025. Qui vediamo chi rientra, chi è esentato, cosa rischia chi non si adegua e da dove partire.</p>
+<h2>Cos'è l'European Accessibility Act</h2>
+<p>È la direttiva europea 2019/882, che chiede a una serie di prodotti e servizi di essere utilizzabili anche dalle persone con disabilità. Per un sito questo vuol dire, per esempio, poter navigare con la sola tastiera, leggere le pagine con un lettore vocale, avere testi con contrasto sufficiente e moduli comprensibili.</p>
+<p>L'Italia l'ha recepita con il decreto legislativo 27 maggio 2022, n. 82. I requisiti valgono per prodotti e servizi immessi sul mercato dal 28 giugno 2025.</p>
+<h2>Quali servizi sono coinvolti</h2>
+<p>L'articolo 1 del decreto elenca i servizi interessati:</p>
+<ul>
+<li>commercio elettronico, cioè la vendita online ai consumatori;</li>
+<li>servizi bancari per i consumatori;</li>
+<li>trasporto passeggeri aereo, in autobus, ferroviario e per vie navigabili, con i relativi siti, app e biglietti elettronici;</li>
+<li>e-book e software dedicati;</li>
+<li>servizi di comunicazione elettronica e servizi che danno accesso ai media audiovisivi.</li>
+</ul>
+<p>Un sito vetrina che presenta l'azienda, senza vendita online ai consumatori, di norma non rientra tra questi servizi. Lo stesso vale per molti siti di professionisti. Se però sul sito si compra, si prenota un viaggio o si apre un conto, il discorso cambia.</p>
+<h2>Chi è esentato: le microimprese</h2>
+<p>L'articolo 3 dice che "le microimprese che forniscono servizi sono esentate" dai requisiti di accessibilità. Per il decreto una microimpresa occupa meno di 10 persone e ha un fatturato annuo, oppure un totale di bilancio annuo, non superiore a 2 milioni di euro.</p>
+<div class="tab"><table>
+<thead><tr><th scope="col">La tua azienda</th><th scope="col">Vende online ai consumatori?</th><th scope="col">Cosa succede</th></tr></thead>
+<tbody>
+<tr><td>Meno di 10 persone e fino a 2 milioni di fatturato o bilancio</td><td>Sì</td><td>Esentata dai requisiti per i servizi</td></tr>
+<tr><td>10 persone o più, oppure oltre 2 milioni</td><td>Sì</td><td>Obbligata: sito, app e checkout accessibili</td></tr>
+<tr><td>Qualsiasi dimensione</td><td>No, sito solo di presentazione</td><td>Di norma fuori da questi servizi</td></tr>
+<tr><td>Fatturato medio oltre 500 milioni</td><td>Indifferente</td><td>Valgono anche gli obblighi della legge 4/2004 su siti e app</td></tr>
+</tbody></table></div>
+<p class="fonte">Fonte: decreto legislativo 82/2022, articoli 1, 2 e 3, e nota all'articolo 24 su Normattiva, consultati il 30 dicembre 2026. La tabella è una semplificazione: per i casi dubbi serve un parere legale.</p>
+<p>Le esenzioni non finiscono qui. Il decreto prevede anche i casi in cui adeguarsi richiederebbe una modifica sostanziale del servizio o un onere sproporzionato: vanno però motivati e comunicati ad AgID, non decisi da soli.</p>
+<h2>Chi controlla e cosa si rischia</h2>
+<p>Per i servizi vigila l'Agenzia per l'Italia Digitale, che gestisce anche i reclami. Un consumatore che trova un servizio non utilizzabile può segnalarlo ad AgID indicando il sito o l'app.</p>
+<p>L'articolo 24 del decreto fissa sanzioni da 5.000 a 40.000 euro per chi non rispetta i requisiti, tenendo conto di quanto è grave la non conformità e di quanti utenti coinvolge. Chi non esegue gli ordini dell'autorità o non collabora ai controlli rischia da 2.500 a 30.000 euro. Per i soggetti privati con fatturato medio oltre 500 milioni la legge 4/2004 prevede sanzioni fino al 5% del fatturato.</p>
+<h2>Cosa chiedono le linee guida AgID</h2>
+<p>A marzo 2026 AgID ha pubblicato le <a href="https://www.agid.gov.it/en/news/european-accessibility-act-eaa-agid-publishes-guidelines-digital-accessibility" target="_blank" rel="noopener">linee guida sull'accessibilità dei servizi</a>. Tre punti utili per chi ha un e-commerce.</p>
+<ol>
+<li>La norma tecnica armonizzata di riferimento è la EN 301 549 v.3.2.1. Chi la rispetta si presume conforme. La norma ha molti elementi in comune con le WCAG 2.1 del W3C.</li>
+<li>Nelle condizioni generali, o in un documento equivalente, vanno spiegati il funzionamento del servizio e come soddisfa i requisiti di accessibilità.</li>
+<li>Se emergono non conformità, il fornitore deve comunicarle ad AgID con le misure correttive. Su richiesta deve mandare la documentazione, firmata digitalmente.</li>
+</ol>
+<h2>Da dove partire, in pratica</h2>
+<ol>
+<li>Verifica se rientri: vendita ai consumatori, numero di persone, fatturato o bilancio.</li>
+<li>Fai un controllo del sito con un esperto, partendo dal percorso più importante: dalla scheda prodotto al pagamento.</li>
+<li>Correggi prima ciò che blocca: pulsanti senza nome, moduli senza etichette, contrasto basso, menu che non si usano da tastiera.</li>
+<li>Controlla tema e app di terze parti. Su Shopify e WooCommerce molti problemi arrivano da lì.</li>
+<li>Aggiorna le condizioni generali con le informazioni sull'accessibilità e prevedi un contatto accessibile.</li>
+</ol>
+<p>Molte correzioni migliorano anche la velocità e la conversione su smartphone: ne parliamo nella guida per <a href="aumentare-tasso-conversione-ecommerce.html">aumentare il tasso di conversione di un e-commerce</a> e in quella sui <a href="velocita-sito-core-web-vitals-seo-vendite.html">Core Web Vitals</a>.</p>
+<h2>Il nostro parere</h2>
+<p>Un plugin che promette accessibilità con un clic non basta. Aggiunge una barra di strumenti, ma non sistema il codice del tema, le immagini senza testo alternativo o un checkout che non si usa da tastiera. Conviene invece trattare l'accessibilità come la sicurezza: si sceglie bene la piattaforma, si controlla a ogni aggiornamento importante e si documenta. Chi sta per rifare il sito ha il momento migliore per farlo, perché costa meno progettare bene che correggere dopo. Per il confronto tra piattaforme c'è la guida <a href="shopify-o-woocommerce-quale-scegliere.html">Shopify o WooCommerce</a>, e il nostro metodo è nella pagina sullo <a href="../servizi/sviluppo-siti-web.html">sviluppo di siti web</a>.</p>
+<p class="fonte">Come è nato questo articolo: regole e cifre vengono dal testo del decreto legislativo 82/2022 su Normattiva e dalle linee guida AgID di marzo 2026, consultati il 30 dicembre 2026. Non è una consulenza legale. Il testo è stato scritto con l'aiuto dell'intelligenza artificiale e riletto da bivio.studio.</p>
+""",
+"faq": [
+  ("Un sito vetrina deve essere accessibile per l'EAA?", "Di norma no, se non vende ai consumatori e non offre uno dei servizi elencati dal decreto, come banca, trasporti o e-book. Renderlo accessibile resta comunque una buona idea."),
+  ("Da quando valgono gli obblighi?", "Dal 28 giugno 2025 per i servizi forniti da quella data. I contratti firmati prima possono restare invariati fino alla scadenza, ma non oltre il 28 giugno 2030."),
+  ("Ho un e-commerce con 6 dipendenti: devo adeguarmi?", "Se hai meno di 10 persone e fatturato o bilancio annuo fino a 2 milioni di euro, sei una microimpresa e il decreto ti esenta dai requisiti per i servizi."),
+  ("Basta installare un plugin di accessibilità?", "No. Le linee guida AgID indicano come riferimento la norma EN 301 549, che riguarda il funzionamento reale del sito: codice, contenuti, moduli e pagamento."),
+],
+},
+{
 "slug": "quanto-costa-google-ads-al-mese",
 "service": "google-ads",
 "title": "Quanto costa Google Ads al mese?",
