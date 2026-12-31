@@ -7,7 +7,7 @@ ARTICLES_3 = [
 "title": "Quanto costa aprire un e-commerce con Shopify?",
 "seo": "Quanto costa Shopify? Piani, commissioni e costi in un anno",
 "desc": "Shopify costa da 19 a 384 euro al mese, più l'1,9% + 0,25 euro su ogni pagamento con carta. Tema, app, dominio e il conto di un negozio in un anno.",
-"date": "2026-12-28", "read": 6,
+"date": "2026-12-31", "read": 6,
 "summary": [
   "Il piano Basic costa 19 euro al mese pagando l'anno e 27 euro pagando mese per mese. Grow costa 56 o 74 euro, Advanced 289 o 384 (listino Shopify Italia, dicembre 2026).",
   "Su ogni pagamento con carta online Shopify Payments trattiene dall'1,9% + 0,25 euro del Basic all'1,4% + 0,25 euro del Plus.",
@@ -65,6 +65,159 @@ ARTICLES_3 = [
   ("Quanto costa Shopify all'anno?", "Il canone del Basic costa 228 euro all'anno pagando in anticipo e 324 euro pagando ogni mese. Grow costa 672 o 888 euro, Advanced 3.468 o 4.608 euro."),
   ("Shopify si può provare gratis?", "Sì, per 3 giorni senza carta di credito. Dopo, la maggior parte dei piani costa 1 euro al mese per i primi 3 mesi."),
   ("Conviene usare Shopify Payments?", "Se non lo usi Shopify aggiunge una commissione dal 2% del Basic allo 0,2% del Plus, oltre ai costi del fornitore esterno. Per la maggior parte dei negozi Shopify Payments costa meno."),
+],
+},
+{
+"slug": "quanto-costa-google-ads-al-mese",
+"service": "google-ads",
+"title": "Quanto costa Google Ads al mese?",
+"seo": "Quanto costa Google Ads al mese? Budget, clic e costi extra",
+"desc": "Il budget lo decidi tu, ma Google può spendere il doppio in un giorno e in Italia aggiunge il 3% dal 2027. Da quanto partire e come capire se rende.",
+"date": "2026-12-30", "read": 6,
+"summary": [
+  "Google Ads non ha un canone: paghi i clic all'asta, entro il budget giornaliero medio che scegli.",
+  "In un giorno Google può spendere fino al doppio del budget, ma in un mese non addebita più di 30,4 volte il budget giornaliero (Google).",
+  "Negli Stati Uniti un clic sulla rete di ricerca costa in media 5,42 dollari e un contatto 66,69 (WordStream, 2026). Per l'Italia la stima migliore viene dallo Strumento di pianificazione delle parole chiave.",
+  "Dal 1° gennaio 2027 Google aggiunge il 3% sugli annunci mostrati in Italia. Oggi è il 2,5%.",
+  "Per giudicare una campagna Google indica almeno due cicli di conversione o due settimane, contando il ritardo delle conversioni.",
+],
+"body": """
+<p>Google Ads costa al mese quanto decidi tu: imposti un budget giornaliero medio e paghi i clic all'asta, senza canone. In un mese Google non addebita più di 30,4 volte quel budget, come spiega il <a href="https://support.google.com/google-ads/answer/10486637?hl=it" target="_blank" rel="noopener">Centro assistenza di Google Ads</a>. Per gli annunci mostrati in Italia si aggiunge un costo del 2,5%, che dal 1° gennaio 2027 sale al 3%. Qui vediamo come si forma la spesa, da quanto partire e come capire se la campagna rende.</p>
+<h2>Come si forma la spesa</h2>
+<p>Ogni volta che qualcuno fa una ricerca, Google decide quali annunci mostrare e in che ordine. Conta quanto offri, ma contano anche la qualità dell'annuncio e della pagina di destinazione. Per questo chi ha un annuncio più pertinente può pagare meno di un concorrente e comparire più in alto.</p>
+<p>Nelle campagne sulla rete di ricerca di solito paghi solo quando qualcuno clicca. Il budget che imposti è una media giornaliera. In un giorno di traffico alto la campagna può spendere fino al doppio, ma nel mese il conto non supera 30,4 volte il budget giornaliero. Con 20 euro al giorno, per esempio, il massimo in un mese è 608 euro. Se i clic ricevuti costano di più, la differenza la copre Google.</p>
+<h2>Quanto costa un clic</h2>
+<p>Google non pubblica un costo medio per Paese. Il riferimento più citato è lo studio annuale di WordStream e LocaliQ su oltre 13.000 campagne statunitensi.</p>
+<div class="tab"><table>
+<thead><tr><th scope="col">Cosa paghi</th><th scope="col">Costo medio</th><th scope="col">Settore</th></tr></thead>
+<tbody>
+<tr><td>Un clic</td><td>5,42 dollari</td><td>Media di tutti i settori</td></tr>
+<tr><td>Un contatto</td><td>66,69 dollari</td><td>Media di tutti i settori</td></tr>
+<tr><td>Un clic</td><td>9,87 dollari</td><td>Studi legali, il più caro</td></tr>
+<tr><td>Un clic</td><td>1,63 dollari</td><td>Arte e intrattenimento, il meno caro</td></tr>
+<tr><td>Un contatto</td><td>72,97 dollari</td><td>Studi dentistici</td></tr>
+</tbody></table></div>
+<p class="fonte">Fonte: <a href="https://www.wordstream.com/blog/2026-google-ads-benchmarks" target="_blank" rel="noopener">WordStream</a>, campagne sulla rete di ricerca negli Stati Uniti tra aprile 2025 e marzo 2026, studio pubblicato a maggio 2026.</p>
+<p>Sono dati americani e servono a capire le differenze tra settori, non il prezzo in Italia. Per una stima sul tuo mercato usa lo Strumento di pianificazione delle parole chiave dentro Google Ads. Per ogni parola mostra l'offerta per la parte superiore della pagina, in una fascia bassa e una alta: più o meno il 20° e l'80° percentile di quanto hanno pagato gli inserzionisti negli ultimi 30 giorni, secondo la <a href="https://support.google.com/google-ads/answer/3022575?hl=it" target="_blank" rel="noopener">guida di Google</a>. Per usarlo devi completare la configurazione dell'account con i dati di fatturazione.</p>
+<h2>Il costo in più per gli annunci in Italia</h2>
+<p>Google aggiunge un "costo operativo normativo" per coprire parte dell'imposta italiana sui servizi digitali. Oggi è il 2,5%. Dal 1° gennaio 2027 sale al 3%, come indica la pagina sui <a href="https://support.google.com/google-ads/answer/9750227?hl=it" target="_blank" rel="noopener">supplementi per Paese</a>. Conta dove viene mostrato l'annuncio, non dove ha sede la tua azienda.</p>
+<p>Il supplemento si somma anche al budget dell'account, se ne hai impostato uno, e l'IVA eventualmente dovuta si calcola sopra. Lo trovi come voce separata in fattura e nella sezione Transazioni. Da gennaio anche Meta applica il 3% sugli annunci mostrati in Italia: su questo punto le due piattaforme si allineano.</p>
+<h2>Da quanto partire</h2>
+<p>Il budget deve comprare abbastanza clic da capire se la campagna funziona. Il calcolo di partenza è semplice: clic al giorno che vuoi ricevere per il costo di un clic stimato dal Keyword Planner.</p>
+<p>Un esempio con cifre ipotetiche. Se un clic costa 1,50 euro e ne vuoi 10 al giorno, servono 15 euro al giorno, cioè circa 456 euro al mese. Se il tuo sito trasforma in contatto 5 visite su 100, quei 300 clic portano circa 15 contatti. Cambia il costo del clic, o la pagina che converte, e cambia tutto il conto.</p>
+<p>Serve anche pazienza. Quando crei una campagna con offerte automatiche, Google mostra lo stato "Apprendimento" per al massimo 7 giorni, ma i risultati si assestano in uno o due cicli di conversione. Per valutarli Google consiglia di guardare almeno due cicli di conversione o due settimane, il periodo più lungo tra i due, come spiega la pagina sull'<a href="https://support.google.com/google-ads/answer/13020501?hl=it" target="_blank" rel="noopener">apprendimento delle Smart Bidding</a>.</p>
+<h2>Le spese oltre al budget</h2>
+<ul>
+<li>il costo operativo per gli annunci in Italia, 2,5% oggi e 3% dal 2027;</li>
+<li>l'IVA, se dovuta in base al tuo profilo fiscale;</li>
+<li>la gestione delle campagne, se la affidi a qualcuno;</li>
+<li>la pagina di destinazione, se quella attuale non converte;</li>
+<li>il tracciamento delle conversioni, senza il quale le offerte automatiche lavorano alla cieca.</li>
+</ul>
+<p>Per l'ultima voce trovi i passaggi nella guida al <a href="tracciamento-conversioni-ga4-tag-manager-consent-mode.html">tracciamento delle conversioni con GA4 e Tag Manager</a>.</p>
+<h2>Gli errori che fanno salire il conto</h2>
+<ul>
+<li>parole chiave troppo generiche, senza un elenco di parole escluse;</li>
+<li>annunci mostrati anche a chi è fuori dalla tua zona, per un'impostazione della località lasciata com'è;</li>
+<li>un budget piccolo diviso su troppe campagne, che così non raccolgono dati;</li>
+<li>campagne giudicate dopo pochi giorni e cambiate di continuo;</li>
+<li>conversioni non registrate, o registrate due volte.</li>
+</ul>
+<p>Sul primo punto c'è una guida dedicata alle <a href="parole-chiave-negative-google-ads.html">parole chiave negative</a>.</p>
+<h2>Il nostro parere</h2>
+<p>Partiremmo dalla rete di ricerca, con poche parole chiave di chi è pronto a comprare e un buon elenco di parole escluse. Meglio una campagna con dati sufficienti che cinque campagne affamate. Prima di alzare il budget controlleremmo che il tracciamento sia corretto e che la pagina di destinazione converta. Vale soprattutto per chi offre un servizio che le persone cercano già, come un dentista o un'impresa di ristrutturazioni. Per un prodotto nuovo, che nessuno cerca ancora, possono rendere di più altri tipi di campagna o altri canali: ne parliamo in <a href="google-ads-search-performance-max-shopping.html">Search, Performance Max o Shopping</a>.</p>
+<h2>Come capire se rende</h2>
+<ol>
+<li>Decidi qual è il risultato che conta: una chiamata, un modulo, un acquisto.</li>
+<li>Controlla che Google Ads lo registri una volta sola, nel momento giusto.</li>
+<li>Calcola quanto ti costa ogni risultato, supplemento compreso.</li>
+<li>Confronta quel costo con quanto ti porta un cliente nel tempo.</li>
+<li>Giudica dopo almeno due cicli di conversione, non dopo tre giorni.</li>
+</ol>
+<p>Per fare questi conti c'è la guida ai <a href="kpi-marketing-cac-ltv-roas.html">KPI di marketing: CAC, LTV e ROAS</a>. Cosa comprende il nostro lavoro lo trovi nella pagina su <a href="../servizi/google-ads.html">Google Ads</a>.</p>
+<p class="fonte">Come è nato questo articolo: cifre e regole vengono dalle fonti indicate, consultate il 22 dicembre 2026. Il testo è stato scritto con l'aiuto dell'intelligenza artificiale e riletto da bivio.studio.</p>
+""",
+"faq": [
+  ("Qual è il budget minimo per Google Ads?", "Il budget lo scegli tu. Più utile del minimo è chiedersi quanti clic al giorno compra quel budget al costo stimato dal Keyword Planner, e se bastano per capire se la campagna funziona."),
+  ("Si paga anche se nessuno clicca?", "Nelle campagne sulla rete di ricerca di solito paghi solo i clic. Altri tipi di campagna, come quelle video, possono essere pagati a visualizzazione."),
+  ("Google Ads costa più di Facebook e Instagram?", "Un clic di solito sì: nei dati WordStream un clic sulla rete di ricerca costa in media 5,42 dollari, uno su Facebook con obiettivo traffico 0,60. Su Google però clicca spesso chi sta già cercando quello che vendi."),
+  ("Il 3% si paga anche se l'azienda non è in Italia?", "Sì, se gli annunci vengono mostrati in Italia. Il supplemento dipende da dove compare l'annuncio, non dalla sede dell'inserzionista."),
+],
+},
+{
+"slug": "agenti-ai-per-aziende-cosa-fanno-quanto-costano",
+"service": "automazione-processi-ai",
+"title": "Agenti AI per aziende: cosa fanno e quanto costano?",
+"seo": "Agenti AI per aziende: cosa fanno e quanto costano?",
+"desc": "Un agente AI risponde, smista e aggiorna dati al posto tuo. Cosa sa fare davvero in una piccola azienda, cosa no e da cosa dipende il costo.",
+"date": "2026-12-31", "read": 6,
+"summary": [
+  "Un agente AI legge una richiesta, decide il passo successivo e lo esegue con gli strumenti a cui ha accesso: rispondere, cercare un dato, aggiornare il CRM.",
+  "Nel 2025 usava almeno una tecnologia di intelligenza artificiale il 16,4% delle imprese italiane con almeno 10 addetti, il doppio del 2024 (Istat).",
+  "Il costo dipende soprattutto da quante conversazioni gestisce, da quanto sono lunghe e da quanti sistemi deve collegare.",
+  "Su WhatsApp l'agente di Meta costa circa 4-5 centesimi di dollaro a messaggio: una domanda semplice costa in tutto 16-20 centesimi (Meta).",
+  "Dal 2 agosto 2026 un chatbot deve far sapere alle persone che stanno parlando con un'intelligenza artificiale (AI Act, articolo 50).",
+],
+"body": """
+<p>Un agente AI per aziende è un assistente che non si limita a rispondere: legge una richiesta, decide cosa fare e lo fa con gli strumenti che gli dai, come la casella email, WhatsApp o il CRM. Il costo dipende da quante conversazioni gestisce e da quanti sistemi deve collegare. Su WhatsApp, per esempio, l'agente di Meta costa circa 4-5 centesimi di dollaro a messaggio, secondo la <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages" target="_blank" rel="noopener">documentazione di Meta</a>. Qui vediamo cosa fa davvero in una piccola azienda, cosa no e come stimare la spesa.</p>
+<h2>Agente AI, chatbot e automazione: la differenza</h2>
+<p>Un chatbot classico segue un percorso fisso, fatto di menu e pulsanti. Un'automazione applica una regola: se succede A, fai B. Nessuno dei due capisce davvero un messaggio scritto a parole libere.</p>
+<p>Un agente sì. Capisce la richiesta, sceglie tra più azioni e usa gli strumenti che ha a disposizione: calendario, catalogo, gestionale. Quando non è sicuro, si ferma e passa la richiesta a una persona. Resta comunque un software: può fare solo quello a cui gli dai accesso.</p>
+<h2>Cosa può fare in una piccola azienda</h2>
+<ul>
+<li>su WhatsApp e nella chat del sito, rispondere su orari, disponibilità e prezzi di listino, fissare appuntamenti e raccogliere i dati per un preventivo;</li>
+<li>nella posta, leggere le richieste in arrivo, smistarle e preparare una bozza di risposta da approvare;</li>
+<li>nel CRM, inserire il contatto con il motivo della richiesta e una priorità;</li>
+<li>nei follow-up, ricontattare chi non ha risposto, nei limiti del consenso che ha dato;</li>
+<li>negli ordini, dire a che punto è una spedizione leggendo il gestionale.</li>
+</ul>
+<p>Molte di queste attività le trovi anche tra i <a href="intelligenza-artificiale-in-azienda-attivita-da-automatizzare.html">casi d'uso dell'intelligenza artificiale in azienda</a>. La differenza è che l'agente le porta fino in fondo, invece di fermarsi a un suggerimento.</p>
+<h2>Cosa non deve fare da solo</h2>
+<ul>
+<li>promettere sconti, tempi di consegna o condizioni che non sono scritte da nessuna parte;</li>
+<li>dare pareri medici, legali o fiscali;</li>
+<li>gestire un reclamo delicato senza che intervenga una persona;</li>
+<li>inviare comunicazioni importanti o pagamenti senza un controllo.</li>
+</ul>
+<p>Un agente può sbagliare con molta sicurezza. Se non trova un dato, a volte ne inventa uno plausibile. Per questo servono informazioni aggiornate e una regola semplice: se non sa, passa a una persona.</p>
+<h2>Quante aziende italiane usano l'intelligenza artificiale</h2>
+<p>Secondo <a href="https://www.istat.it/comunicato-stampa/imprese-e-ict-anno-2025/" target="_blank" rel="noopener">Istat</a> (15 dicembre 2025), nel 2025 il 16,4% delle imprese con almeno 10 addetti usava almeno una tecnologia di intelligenza artificiale. Erano l'8,2% nel 2024 e il 5,0% nel 2023. Tra le piccole e medie imprese la quota è passata dal 7,7% al 15,7%, tra le grandi supera la metà.</p>
+<p>Più della metà delle imprese sotto i 250 addetti che ci hanno pensato senza adottarla indica come ostacolo principale la mancanza di competenze, scrive l'Istat nel Rapporto annuale 2026. Il problema, insomma, raramente è lo strumento. Più spesso manca chi sa impostarlo.</p>
+<h2>Da cosa dipende il costo</h2>
+<div class="tab"><table>
+<thead><tr><th scope="col">Voce</th><th scope="col">Come si paga</th><th scope="col">Cosa la fa salire</th></tr></thead>
+<tbody>
+<tr><td>Modello di intelligenza artificiale</td><td>A consumo o in abbonamento</td><td>Conversazioni lunghe e numerose</td></tr>
+<tr><td>Messaggi sul canale, come WhatsApp</td><td>A messaggio</td><td>Volumi alti, messaggi promozionali</td></tr>
+<tr><td>Piattaforma che collega i sistemi</td><td>Canone mensile</td><td>Più canali, più utenti</td></tr>
+<tr><td>Configurazione iniziale</td><td>Una tantum</td><td>Numero di sistemi da collegare e di regole</td></tr>
+<tr><td>Controllo e aggiornamento</td><td>Ore di lavoro al mese</td><td>Prezzi, orari e servizi che cambiano spesso</td></tr>
+</tbody></table></div>
+<p>Il consumo si misura in token, cioè pezzi di testo. Per il suo agente su WhatsApp, Meta stima 20.000-25.000 token a messaggio, con una tariffa di 2 dollari per milione: circa 4-5 centesimi a messaggio, consegna compresa. Una domanda semplice come "a che ora apri?", con quattro risposte, costa 16-20 centesimi. Un problema che richiede dieci messaggi ne costa 40-50. Con un'intelligenza artificiale di terzi, Meta stima da 2 a 9 centesimi a messaggio per l'AI, a cui si aggiunge la consegna.</p>
+<h2>Un esempio di calcolo</h2>
+<p>Prendiamo 1.000 domande semplici al mese gestite dall'agente di Meta su WhatsApp. Con le stime di Meta fanno 160-200 dollari al mese. Restano fuori configurazione e controllo.</p>
+<p>Ora l'altro lato dei conti. Ipotizziamo che ogni risposta porti via tre minuti a una persona: 1.000 risposte valgono 50 ore al mese. Il confronto vero è tra queste due cifre, più i contatti che oggi perdi perché nessuno risponde la sera o nel fine settimana.</p>
+<h2>Le regole da rispettare</h2>
+<p>Dal 2 agosto 2026 si applica l'articolo 50 dell'AI Act: chi parla con un sistema di intelligenza artificiale deve saperlo, al più tardi al primo contatto. Le <a href="https://eur-lex.europa.eu/eli/C/2026/6005/oj/eng/pdf" target="_blank" rel="noopener">linee guida della Commissione europea</a> del 12 novembre 2026 citano come esempio un messaggio di apertura del chatbot. Il rinvio deciso nel 2026 per altre parti della legge non riguarda questo obbligo.</p>
+<p>C'è poi la privacy. I messaggi dei clienti passano dal fornitore dell'intelligenza artificiale: controlla dove vengono trattati i dati e aggiorna l'informativa.</p>
+<h2>Il nostro parere</h2>
+<p>Partiremmo da un solo processo, frequente, misurabile e a basso rischio. Per esempio la prima risposta su WhatsApp o lo smistamento delle email. Poi guarderemmo tre numeri: quante richieste l'agente chiude bene da solo, in quanto tempo arriva la risposta e quanti contatti diventano clienti. Il passaggio a una persona deve esserci sempre. Vale per chi riceve molte richieste simili. Con pochi contatti al giorno rendono di più un buon modello di risposta e una persona veloce.</p>
+<h2>Come partire senza sprecare</h2>
+<ol>
+<li>Scegli un processo ripetitivo e conta quante volte succede in un mese.</li>
+<li>Scrivi le informazioni giuste: listino, orari, regole e casi in cui passare a una persona.</li>
+<li>Prova l'agente su conversazioni vere, con qualcuno che controlla.</li>
+<li>Misura per un mese risposte corrette, tempi e contatti persi.</li>
+<li>Solo dopo collega altri canali o altri processi.</li>
+</ol>
+<p>Per scegliere il primo processo c'è la guida <a href="automazione-processi-aziendali-da-dove-iniziare.html">automazione dei processi aziendali: da dove iniziare</a>. Se i contatti finiscono in un foglio Excel, prima ancora dell'agente serve un <a href="crm-per-piccole-imprese-come-sceglierlo.html">CRM</a>. Cosa facciamo noi lo trovi nella pagina su <a href="../servizi/automazione-processi-ai.html">automazione dei processi e AI</a>.</p>
+<p class="fonte">Come è nato questo articolo: dati e regole vengono dalle fonti indicate, consultate il 22 dicembre 2026. Il testo è stato scritto con l'aiuto dell'intelligenza artificiale e riletto da bivio.studio.</p>
+""",
+"faq": [
+  ("Un agente AI può sostituire una persona?", "Può togliere a una persona le domande ripetitive. Le richieste nuove, delicate o di valore alto restano a chi lavora in azienda."),
+  ("Serve un programmatore per usare un agente AI?", "Per un agente su un solo canale spesso basta una piattaforma già pronta. Per collegarlo a gestionale e CRM di solito serve qualcuno che configuri le integrazioni."),
+  ("Devo dire ai clienti che risponde un'intelligenza artificiale?", "Sì. Dal 2 agosto 2026 l'AI Act chiede che le persone sappiano di parlare con un'intelligenza artificiale, al più tardi al primo contatto."),
+  ("Quanto costa un agente AI al mese?", "Dipende dai volumi. Con le stime di Meta, 1.000 domande semplici su WhatsApp costano 160-200 dollari di agente, a cui si aggiungono configurazione e controllo."),
 ],
 },
 {
