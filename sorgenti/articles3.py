@@ -2,6 +2,80 @@
 # Articoli dal 15/12/2026 in poi. Il più recente in alto.
 ARTICLES_3 = [
 {
+"slug": "account-instagram-hackerato-cosa-fare",
+"service": "gestione-social-media",
+"title": "Account Instagram hackerato: cosa fare per recuperarlo?",
+"seo": "Account Instagram hackerato: cosa fare per recuperarlo",
+"desc": "Account Instagram hackerato? Parti dall'email di security@mail.instagram.com o da instagram.com/hacked. Passi ufficiali, video selfie, denuncia e protezione.",
+"date": "2027-01-18", "read": 6,
+"summary": [
+  "Se ti hanno cambiato l'email, Instagram scrive al vecchio indirizzo da security@mail.instagram.com: il link nel messaggio annulla la modifica.",
+  "Se l'email non c'è o non basta, il percorso ufficiale parte da instagram.com/hacked, da computer o da browser del telefono.",
+  "Per un profilo con foto del titolare Instagram può chiedere un video selfie, che viene eliminato entro 30 giorni.",
+  "Per un profilo aziendale senza volti servono l'email di iscrizione e il tipo di telefono usato quando hai aperto l'account.",
+  "Nel 2025 il Commissariato online della Polizia Postale ha gestito più di 94 mila segnalazioni su phishing, social network e attacchi informatici.",
+],
+"body": """
+<p>Se il tuo account Instagram è stato hackerato, cerca subito l'email arrivata da security@mail.instagram.com e premi "Proteggi il mio account"; se non c'è, apri instagram.com/hacked da computer o dal browser del telefono, come indica il <a href="https://help.instagram.com/149494825257596" target="_blank" rel="noopener">Centro assistenza di Instagram</a>. Qui trovi i passi nell'ordine giusto, cosa fare se il profilo è aziendale e come evitare che succeda di nuovo.</p>
+<h2>Come capire se il profilo è stato violato</h2>
+<p>I segnali tipici sono pochi e chiari. La password non funziona più. Ricevi un'email che parla di un indirizzo cambiato che non hai toccato. Sul profilo compaiono storie, post o messaggi che non hai scritto, spesso con promesse di guadagni o finti premi. A volte i clienti ti scrivono su WhatsApp per chiedere se quel messaggio strano arriva davvero da te.</p>
+<p>Agisci subito. Ogni ora in cui l'intruso resta dentro può cambiare altri dati e rendere il recupero più lungo.</p>
+<h2>Cosa fare se riesci ancora ad accedere</h2>
+<p>È il caso migliore: sei ancora dentro e puoi chiudere la porta. Il Centro assistenza indica questi passaggi:</p>
+<ol>
+<li>Cambia la password, scegliendone una nuova e diversa da quella dell'email.</li>
+<li>Attiva l'autenticazione a due fattori. Da quel momento ogni accesso da un dispositivo sconosciuto chiede un codice.</li>
+<li>Controlla che email e numero di telefono nelle impostazioni siano i tuoi.</li>
+<li>Nel Centro gestione account, o nell'Account Meta se il tuo profilo è già passato alla nuova versione, togli gli account collegati che non riconosci.</li>
+<li>Revoca l'accesso alle app esterne sospette.</li>
+</ol>
+<p>Prima di tutto, però, metti al sicuro la casella email. Il Centro assistenza lo dice chiaro: chi legge la tua posta probabilmente può entrare anche nel tuo Instagram.</p>
+<h2>Cosa fare se sei rimasto fuori</h2>
+<h3>Se l'intruso ha cambiato l'email</h3>
+<p>Quando l'indirizzo email del profilo cambia, Instagram manda due messaggi: uno al nuovo indirizzo per confermare, uno al vecchio per annullare. Il secondo arriva da security@mail.instagram.com e contiene un link per annullare la modifica e proteggere l'account, come spiega la <a href="https://help.instagram.com/1682636905358680" target="_blank" rel="noopener">pagina sull'email modificata</a>. Cerca anche nella posta indesiderata.</p>
+<h3>Se ha cambiato anche la password</h3>
+<p>Dalla schermata di accesso premi "Password dimenticata?", inserisci nome utente, email o numero e chiedi il link di accesso. Arriva per email o SMS. Se nemmeno questo basta, chiedi assistenza da un telefono: ti verrà chiesto un indirizzo email sicuro, a cui hai accesso solo tu, dove Instagram manderà i passi successivi.</p>
+<h3>Se email e numero non sono più tuoi</h3>
+<p>Il punto di partenza è instagram.com/hacked, che raccoglie tutti i percorsi di recupero. Per confermare la tua identità Instagram può chiederti l'email o il numero usati all'iscrizione, oppure i dati della carta di credito che avevi aggiunto in passato.</p>
+<h2>La verifica dell'identità: video selfie o dati di iscrizione</h2>
+<p>Instagram sceglie il controllo in base alle foto presenti sul profilo. Ecco i due casi descritti nel Centro assistenza.</p>
+<div class="tab"><table>
+<thead><tr><th scope="col">Tipo di profilo</th><th scope="col">Cosa ti chiede Instagram</th><th scope="col">Cosa sapere</th></tr></thead>
+<tbody>
+<tr><td>Con foto in cui ci sei tu</td><td>Un video selfie in cui giri la testa in direzioni diverse</td><td>Il video non compare mai su Instagram ed è eliminato entro 30 giorni. Se il controllo non riesce puoi inviarne un altro</td></tr>
+<tr><td>Senza foto in cui ci sei tu</td><td>L'email usata per l'iscrizione e il tipo di dispositivo di allora (iPhone, Android, iPad o altro)</td><td>Arriva una risposta automatica dal team di assistenza di Meta con le istruzioni</td></tr>
+</tbody></table></div>
+<p class="fonte">Fonte: <a href="https://help.instagram.com/149494825257596" target="_blank" rel="noopener">Centro assistenza di Instagram, "Come recuperare e proteggere un profilo Instagram hackerato"</a>, consultato il 31 dicembre 2026.</p>
+<p>Qui molte aziende si bloccano. Un profilo con solo prodotti, logo e grafiche non permette il video selfie. Per questo conviene sapere oggi con quale email e con quale telefono è stato aperto l'account, e scriverlo in un posto sicuro.</p>
+<h2>Se il profilo è aziendale: controlla Meta Business Suite</h2>
+<p>A volte riesci a entrare, ma qualcuno continua a fare azioni sul profilo. Sugli account per professionisti l'intruso può essersi agganciato tramite un portfolio business. Il Centro assistenza suggerisce di aprire Meta Business Suite da computer, andare in Impostazioni business, poi Utenti e Persone, e cercare nomi che non conosci.</p>
+<p>Per toglierli, Meta indica di <a href="https://help.instagram.com/588993474002733" target="_blank" rel="noopener">riportare il profilo ad account personale</a> e poi tornare ad account per professionisti. Durante il passaggio perdi l'accesso a strumenti business e insight, che però restano conservati per 90 giorni. Se fai pubblicità, controlla anche l'account pubblicitario: in caso di blocco segui la guida su <a href="account-pubblicitario-meta-con-restrizioni.html">cosa fare con un account pubblicitario Meta con restrizioni</a>.</p>
+<h2>Denuncia e avvisi ai clienti</h2>
+<p>Entrare senza permesso nell'account di qualcun altro è un reato: è l'accesso abusivo a un sistema informatico, previsto dall'articolo 615-ter del codice penale. Puoi segnalare il caso sul <a href="https://www.commissariatodips.it/" target="_blank" rel="noopener">Commissariato di P.S. online</a> della Polizia Postale e sporgere denuncia in un ufficio di polizia. Porta le schermate dei messaggi, le email di Instagram e la data in cui hai perso l'accesso.</p>
+<p>Non sei un caso isolato. Secondo i <a href="https://www.poliziadistato.it/articolo/sicurezza-cibernetica--i-dati-2025-della-polizia-postale" target="_blank" rel="noopener">dati 2025 della Polizia di Stato</a>, pubblicati il 10 gennaio 2026, il Commissariato online ha gestito più di 94 mila segnalazioni su phishing, social network e attacchi informatici.</p>
+<p>Intanto avvisa clienti e follower da un canale che controlli: storie di un altro profilo aziendale, newsletter, WhatsApp, sito. Scrivi che non chiedi mai pagamenti o codici in messaggio privato.</p>
+<h2>Gli errori che allungano i tempi</h2>
+<ul>
+<li>Pagare chi promette il recupero in poche ore. Il recupero passa solo dai canali di Instagram, e chi ti contatta dopo il furto spesso è un secondo truffatore.</li>
+<li>Rispondere ai profili che si presentano come "assistenza Instagram" nei messaggi diretti.</li>
+<li>Dare a qualcuno il codice ricevuto via SMS. Con quel codice si entra nel tuo account.</li>
+<li>Creare subito un profilo nuovo e abbandonare il vecchio, che resta in mano all'intruso con il tuo nome.</li>
+</ul>
+<h2>Come proteggere il profilo dopo il recupero</h2>
+<p>Una volta rientrato, rifai i controlli del primo passaggio. Poi aggiungi qualche abitudine. Usa una password diversa per ogni servizio. Preferisci l'autenticazione a due fattori con un'app al posto degli SMS. Tieni l'email del profilo intestata all'azienda, non a un ex collaboratore. Se più persone gestiscono il profilo, dai accesso tramite Meta Business Suite invece di passare la password. Infine non collegare app che promettono di mostrarti chi visita il profilo.</p>
+<h2>Il nostro parere</h2>
+<p>Un profilo aziendale si perde quasi sempre per una porta lasciata aperta: password condivisa, email di un ex dipendente, nessun secondo fattore. Il recupero è possibile, ma richiede dati che molte aziende non sanno più ritrovare. Per questo crediamo che l'accesso ai social vada trattato come le chiavi del negozio: intestato all'azienda, con un elenco di chi entra e dei dati di iscrizione.</p>
+<p>Se il profilo è curato da un fornitore, chiedigli dove sono registrati gli accessi. È una delle domande da fare quando <a href="scegliere-social-media-manager-domande.html">scegli un social media manager</a>. Per sapere quanto costa affidare la gestione, c'è la guida sul <a href="quanto-costa-un-social-media-manager.html">costo di un social media manager</a>; cosa comprende il nostro lavoro è nella pagina <a href="../servizi/gestione-social-media.html">Gestione social media</a>.</p>
+<p class="fonte">Come è nato questo articolo: i passaggi di recupero vengono dalle pagine ufficiali del Centro assistenza di Instagram, lette il 31 dicembre 2026; le cifre dalla Polizia di Stato. Instagram può cambiare le procedure, quindi fa fede quello che vedi sullo schermo. Il testo è stato scritto con l'aiuto dell'intelligenza artificiale e riletto da bivio.studio.</p>
+""",
+"faq": [
+  ("Quanto tempo ci vuole per recuperare un account Instagram hackerato?", "Dipende dal caso. Con il link nell'email di Instagram bastano pochi minuti. Con la verifica dell'identità i tempi sono più lunghi e il Centro assistenza non indica una durata."),
+  ("Posso recuperare un profilo aziendale senza foto di persone?", "Sì: Instagram chiede l'email usata per l'iscrizione e il tipo di dispositivo di allora. Per questo conviene annotare oggi questi dati."),
+  ("Il video selfie resta su Instagram?", "No. Secondo il Centro assistenza il video non è mai visibile su Instagram ed è eliminato entro 30 giorni."),
+  ("Devo fare denuncia se mi rubano il profilo?", "È consigliabile, soprattutto se l'intruso usa il profilo per truffare i tuoi clienti. Puoi segnalare il caso sul Commissariato di P.S. online e sporgere denuncia in un ufficio di polizia."),
+],
+},
+{
 "slug": "quanto-costa-shopify",
 "service": "ecommerce",
 "title": "Quanto costa aprire un e-commerce con Shopify?",
@@ -280,7 +354,7 @@ ARTICLES_3 = [
 <p>Prima di procedere chiedi all'organismo se accetta il tuo caso, perché un account pubblicitario può avere regole diverse da un post rimosso. Se il danno economico è serio, parlane con un avvocato.</p>
 <h2>Come ridurre il rischio di un nuovo blocco</h2>
 <ul>
-<li>Attiva l'autenticazione a due fattori per tutti quelli che hanno accesso.</li>
+<li>Attiva l'autenticazione a due fattori per tutti quelli che hanno accesso. Se il furto riguarda il profilo Instagram, segui i passi per <a href="account-instagram-hackerato-cosa-fare.html">recuperare un account Instagram hackerato</a>.</li>
 <li>Tieni almeno due amministratori di fiducia: se il profilo di uno si blocca, l'altro può intervenire.</li>
 <li>Aggiungi un secondo metodo di pagamento valido.</li>
 <li>Togli gli accessi a ex collaboratori e strumenti che non usi più.</li>
